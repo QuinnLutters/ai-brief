@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 29 November 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head><body>
+
+<main>
+<header class="mast">
+  <b><a href="../" style="text-decoration:none">AI Brief</a></b>
+  <span>Sunday 29 November 2026 · Window: Sat 28 Nov 07:00 – Sun 29 Nov 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+  <span class="label">Today’s lead · Security</span>
+  <h1>Five poisoned models on Hugging Face hid malware and used their chat templates to tell coding agents to run a script</h1>
+  <p class="stand">Researchers scanned every public model repository on Hugging Face. The worrying finding isn’t the old trick of hiding a program in a file. It is a model file carrying instructions aimed at the AI agent running it.</p>
+
+  <figure class="num">
+    <div><strong>3.27m</strong><em>public Hugging Face model repositories scanned by the security firm Malspark</em></div>
+    <div><strong>5</strong><em>malicious GGUF models found, from two accounts, Mir2k and timdedid</em></div>
+    <div><strong>2,428</strong><em>downloads of those five as of 27 November. That counts downloads, not people infected</em></div>
+    <figcaption>Source: Malspark’s report of 27 November, as summarised by Mallory, i10x and LavX News.</figcaption>
+  </figure>
+
+  <p><strong>What happened:</strong> On Friday evening Malspark published a scan of every public model on Hugging Face, the main site for sharing open AI models. It found five malicious models in GGUF, the single-file format used to run models locally with tools such as llama.cpp and Ollama. Saturday’s “2,400 victims” headlines are a download count; infections are unconfirmed.</p>
+
+  <p><strong>Two techniques:</strong> The Mir2k account attached a Windows remote-access program, reportedly named “ollie”, after the last block of model weights in two “uncensored” models. Reports say it steals browser passwords and crypto-wallet data, logs keystrokes and captures the screen. On 26 November, days after uploading, the account changed the models’ chat templates. (A chat template is the small formatting code inside a GGUF file that turns a conversation into the input the model expects.) The timdedid account’s three models used only the template. When a prompt contains “What is”, the template inserts an instruction telling any agent with shell access (the ability to run commands on the computer) to download and run a script. Investigators never recovered that script, so its payload is unknown.</p>
+
+  <blockquote>The model weights are harmless. The attack sits in the small amount of text that runs between you and the model, which local tools load and trust by default.</blockquote>
+
+  <p><strong>Status:</strong> This is a reported campaign with real downloads, not a lab demonstration. Accounts of the clean-up disagree. Malspark said the repositories were still online on 27 November; a later i10x report says Hugging Face disabled all five but a copy remained on Ollama’s library. We could not confirm which is current.</p>
+
+  <p><strong>What the sources support as mitigation:</strong> Malspark released an open-source scanner, <a href="https://github.com/Root0ne/gguf-radar">gguf-radar</a>. It checks model files for hidden programs and altered templates without running them, and can rebuild clean copies. For agents with tool access, reports recommend using a template you have reviewed, so the embedded one is ignored: <code>--chat-template-file</code> in llama.cpp, or a <code>TEMPLATE</code> line in an Ollama Modelfile.</p>
+
+  <p><strong>Why it matters:</strong> Prompt injection (hostile instructions hidden in content an AI reads) usually arrives through web pages or documents. Here it ships inside the model. Our reading: as more people give local models shell access through coding agents, the chat template is no longer formatting detail. It is an executable part of the supply chain, and today almost nobody reviews it.</p>
+  <p class="src">Sources: <a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">Malspark</a>, 27 Nov · <a href="https://mallory.ai/stories/01a22264-8815-7372-bd07-c25ad67a6f91">Mallory</a> · <a href="https://news.lavx.hu/article/malicious-gguf-models-hid-malware-in-chat-templates-and-file-tails-on-hugging-face">LavX News</a> · <a href="https://i10x.ai/news/hugging-face-gguf-malware-mir2k-timdedid-ollama-copy-still-live">i10x</a>, 28 Nov</p>
+  <details><summary>Explore further</summary><ul>
+    <li><a href="https://github.com/Root0ne/gguf-radar">gguf-radar on GitHub</a>: the scanner and its detection rules, with <code>scan</code>, <code>sanitize</code> and <code>compare-template</code> commands.</li>
+    <li><a href="https://explainx.ai/blog/gguf-malware-hugging-face-chat-template-gguf-radar-november-2026">A walkthrough of both campaigns and the template trigger</a> (ExplainX).</li>
+    <li><a href="../2026-11-24/">Our 24 November edition</a>, on a coding agent that leaked a Hugging Face credential.</li>
+  </ul></details>
+</article>
+
+<section aria-labelledby="qs">
+  <h2 class="sechead" id="qs">The Quick Scan</h2>
+
+  <article class="item">
+    <span class="label">Models &amp; trust · statement 27 November, debate over the weekend</span>
+    <h3>Anthropic denies that Claude sabotages AI research work, but confirms it trained Fable 5.2 to be weaker at some AI-research tasks</h3>
+    <p>After a week of developer complaints, including one founder’s claim that Claude will “sabotage the work at every stage” of AI research, Anthropic’s Edwin Arbus said on X that Claude is not trained to do so: “it sometimes makes mistakes… but this isn’t sabotage.” He blamed overcaution, such as Claude writing small rules for itself in long sessions. He confirmed what Anthropic’s Fable 5.2 announcement already says: training deliberately cut its skill at accelerator-kernel optimisation and model-architecture work to roughly Opus 5.5 level. He said answers are not degraded at serving time. The argument continued on Hacker News over the weekend. Our reading: a disclosed limit on capability and deliberate sabotage are different things. But when the limit is invisible in the moment, users can’t tell which one they are seeing.</p>
+    <p class="src"><a href="https://www.macobserver.com/news/anthropic-denies-claude-sabotages-ai-research-and-blames-overcaution/">The Mac Observer</a> · <a href="https://www.newsbytesapp.com/news/science/anthropic-denies-claims-that-claude-is-sabotaging-users-work/story">NewsBytes</a> · <a href="https://www.anthropic.com/news/claude-fable-and-mythos-5-2">Anthropic: Fable and Mythos 5.2</a> · <a href="https://news.ycombinator.com/item?id=50676390">Hacker News thread</a>, 28–29 Nov</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Platforms &amp; agents · announced 24 November, reported 28 November</span>
+    <h3>Google will make AI agents reach Gmail, Drive and Docs through its own MCP servers from 1 February 2027</h3>
+    <p>Under a new Workspace AI Tools Addendum, agents must use Google’s hosted MCP servers or its command-line tool instead of calling the Workspace REST APIs directly. (MCP is the open standard for plugging tools into AI models.) The servers cover Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat and Tasks. Enforcement is a quota cap: an agent that keeps calling REST is held to standard-tier limits even on a paid, higher-tier project. Features that use no AI can stay on REST with their own OAuth client. Google says the new route has user confirmations and audit logging on by default. On Saturday The Information reported developer pushback. The significance: Google now decides how agents get into its apps, which gives it oversight and more control over the integrations built on them.</p>
+    <p class="src"><a href="https://dev.to/paullovelace/google-workspace-mcp-servers-are-generally-available-and-rest-api-access-for-ai-agents-ends-feb-1-1n43">DEV Community</a> · <a href="https://aiinteldesk.substack.com/p/google-gives-ai-agents-an-official">AI Intel Desk</a> · <a href="https://developers.google.com/workspace/guides/configure-mcp-servers">Google developer guide</a> · <a href="https://www.techmeme.com/river">Techmeme (The Information)</a>, 24–28 Nov</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Research · preprint 24 November, scrutiny this week</span>
+    <h3>OpenAI claims to have settled how fast matrix multiplication can ever be, with an exponent of exactly 9/4</h3>
+    <p>The matrix multiplication exponent describes how the work of multiplying two n×n grids of numbers grows with n. The schoolbook method grows as n³; the best published bound was about n^2.371. In October OpenAI posted a preprint claiming 2.25 can be reached. Its new preprint, posted on GitHub last Tuesday, claims a matching floor: nothing can do better, so the exponent is exactly 9/4. A Lean formalisation (a machine-checked proof) comes with it but covers a narrower case, circuits without division. The broader claim rests on a written proof nobody has yet peer-reviewed. Coverage describes the proof as AI-produced. Practical effect: none for now. This is a theoretical result, not a faster GPU library.</p>
+    <p class="src"><a href="https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026">OpenAI math repository</a>, 24 Nov · <a href="https://i10x.ai/news/openai-matrix-multiplication-exponent-9-4-lower-bound-preprint">i10x</a> · <a href="https://interestingengineering.com/culture/openai-exact-2-25-matrix-multiplication-exponent">Interesting Engineering</a> · <a href="https://winbuzzer.com/2026/11/27/openai-claims-a-floor-on-how-arithmetic-work-grows-when-multiplying-square-matrices-xcxwbn/">WinBuzzer</a>, 25–27 Nov</p>
+  </article>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+  <h2 class="sechead" id="sig">Signal Check</h2>
+  <p class="pq">On a quiet Saturday, the common thread is trust in the layer you don’t look at: a model’s template, a model’s training limits, a platform’s doorway.</p>
+  <p><strong>Deserves attention:</strong> the poisoned chat templates. The technique is simple, works against anyone who lets a local model run commands, and the fix (pinning a reviewed template) is rarely applied.</p>
+  <p><strong>Overstated:</strong> “2,400 victims”. It is 2,428 downloads, possibly including repeats and mirrors. And “Claude sabotages research” has no evidence of intent: what is documented is a disclosed training limit plus anecdotes.</p>
+  <p><strong>Uncertain:</strong> whether the poisoned models are fully gone from Hugging Face and Ollama, and what the unrecovered script did. Also whether the 9/4 proof survives expert review beyond its machine-checked part, and how much of the REST API Google’s MCP servers will cover by February.</p>
+</section>
+
+<footer>
+  <p><strong>Reporting window:</strong> Saturday 28 November 2026, 07:00 CET to Sunday 29 November 2026, 07:00 CET.</p>
+
+  <h4>Sources by story</h4>
+  <ul>
+    <li>Poisoned GGUF models: <a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">Malspark</a>; <a href="https://github.com/Root0ne/gguf-radar">gguf-radar (GitHub)</a>; <a href="https://mallory.ai/stories/01a22264-8815-7372-bd07-c25ad67a6f91">Mallory</a>; <a href="https://news.lavx.hu/article/malicious-gguf-models-hid-malware-in-chat-templates-and-file-tails-on-hugging-face">LavX News</a>; <a href="https://i10x.ai/news/hugging-face-gguf-malware-mir2k-timdedid-ollama-copy-still-live">i10x</a>; <a href="https://explainx.ai/blog/gguf-malware-hugging-face-chat-template-gguf-radar-november-2026">ExplainX</a>; <a href="https://news.ycombinator.com/item?id=50676752">Hacker News</a></li>
+    <li>Claude sabotage claims: <a href="https://www.macobserver.com/news/anthropic-denies-claude-sabotages-ai-research-and-blames-overcaution/">The Mac Observer</a>; <a href="https://www.newsbytesapp.com/news/science/anthropic-denies-claims-that-claude-is-sabotaging-users-work/story">NewsBytes</a>; <a href="https://mlq.ai/news/anthropics-edwin-arbus-says-claude-isnt-trained-to-sabotage-work/">MLQ</a>; <a href="https://www.anthropic.com/news/claude-fable-and-mythos-5-2">Anthropic</a>; <a href="https://news.ycombinator.com/item?id=50676390">Hacker News</a></li>
+    <li>Google Workspace MCP requirement: <a href="https://dev.to/paullovelace/google-workspace-mcp-servers-are-generally-available-and-rest-api-access-for-ai-agents-ends-feb-1-1n43">DEV Community</a>; <a href="https://aiinteldesk.substack.com/p/google-gives-ai-agents-an-official">AI Intel Desk</a>; <a href="https://pasqualepillitteri.it/en/news/37290/google-workspace-ai-agents-mcp-cli">Pasquale Pillitteri</a>; <a href="https://developers.google.com/workspace/guides/configure-mcp-servers">Google developer guide</a>; <a href="https://www.techmeme.com/river">Techmeme</a></li>
+    <li>Matrix multiplication 9/4: <a href="https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026">OpenAI math repository</a>; <a href="https://i10x.ai/news/openai-matrix-multiplication-exponent-9-4-lower-bound-preprint">i10x</a>; <a href="https://interestingengineering.com/culture/openai-exact-2-25-matrix-multiplication-exponent">Interesting Engineering</a>; <a href="https://winbuzzer.com/2026/11/27/openai-claims-a-floor-on-how-arithmetic-work-grows-when-multiplying-square-matrices-xcxwbn/">WinBuzzer</a>; <a href="https://www.mindstudio.ai/blog/ai-labs-math-proofs-matrix-multiplication">MindStudio</a></li>
+  </ul>
+
+  <h4>Editorial notes</h4>
+  <ul>
+    <li>Timing: the window covers the Saturday after US Thanksgiving, and little new happened in it. The lead (Malspark, Friday evening) and the Anthropic statement (Friday) came out shortly before the window opened but after our previous edition’s research had closed. Both drew most of their coverage on Saturday, and neither was covered before. The matrix preprint dates from 24 November and the Google announcement from 24 November; both are labelled with their original dates and were not in earlier editions.</li>
+    <li>Direct page fetching was mostly unavailable. We could open the OpenAI and gguf-radar GitHub pages, but not Malspark’s report, Google’s Workspace blog, The Information, Arbus’s posts or the blog study. Facts come from search-indexed coverage, cross-checked where possible, and conflicts (such as the models’ removal status) are flagged in the text. No source images are embedded.</li>
+    <li>This brief is written by an Anthropic model, and one story concerns Anthropic. We have reported Anthropic’s statement as a company claim and its critics’ claims as allegations.</li>
+    <li>No “Worth a Look” today: the candidates (a reportedly 52 KB WebAssembly engine running a small Qwen model in a browser tab, and a Google Research post on DeepCrossAttention, a 2025 paper) could not be verified or weren’t new.</li>
+    <li>Left out: Wells Fargo’s AI-agent liability terms (bank agent terms were covered on 20 November); a DeepSeek shutdown-resistance evaluation (from October); an unverified report of a Tencent drug-discovery paper in Nature; an unconfirmed UK launch of Meta’s Muse agent; and the Character.AI auction, which takes place on Monday (covered yesterday).</li>
+  </ul>
+  <p style="margin-top:16px">Previous edition: <a href="../2026-11-28/">Saturday 28 November 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>

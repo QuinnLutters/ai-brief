@@ -358,5 +358,18 @@
    "OpenAI says it under-counted GPT-6.2 usage at launch; after the fix, ChatGPT subscribers hit Astra limits about 40% sooner",
    "Character.AI’s user chats, including those of about 2.1 million minors, are due at a bankruptcy auction on Monday as dozens of states object"
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "label": "Sunday 29 November 2026",
+  "headline": "Five poisoned models on Hugging Face hid malware and used their chat templates to tell coding agents to run a script",
+  "category": "Security",
+  "minutes": 5,
+  "window_end": "2026-11-29T07:00+01:00",
+  "teasers": [
+   "Anthropic denies that Claude sabotages AI research work, but confirms it trained Fable 5.2 to be weaker at some AI-research tasks",
+   "Google will make AI agents reach Gmail, Drive and Docs through its own MCP servers from 1 February 2027",
+   "OpenAI claims to have settled how fast matrix multiplication can ever be, with an exponent of exactly 9/4"
+  ]
  }
 ]
