@@ -371,5 +371,19 @@
    "Google will make AI agents reach Gmail, Drive and Docs through its own MCP servers from 1 February 2027",
    "OpenAI claims to have settled how fast matrix multiplication can ever be, with an exponent of exactly 9/4"
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "label": "Monday 30 November 2026",
+  "headline": "The US spent the week closing AI chips’ routes into China, and by Friday Chinese paperwork showed banned Nvidia servers already running in Shanghai",
+  "category": "Chips & policy",
+  "minutes": 7,
+  "window_end": "2026-11-30T07:00+01:00",
+  "teasers": [
+   "AI agents were an attacker’s tool, the cause of a leak and the target of malware, all in one week",
+   "Google and Anthropic started setting the terms for how agents get in, and a viral ban showed what automated enforcement can cost",
+   "Lab staff doubted their unreleased models, users doubted the released ones, and both disputes turned on what outsiders cannot see",
+   "The money behind AI looked less certain: Anthropic slipped below its IPO price and the Bank of England called the financing “circular and opaque”"
+  ]
  }
 ]
