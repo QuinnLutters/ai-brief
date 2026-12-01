@@ -385,5 +385,19 @@
    "Lab staff doubted their unreleased models, users doubted the released ones, and both disputes turned on what outsiders cannot see",
    "The money behind AI looked less certain: Anthropic slipped below its IPO price and the Bank of England called the financing “circular and opaque”"
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "label": "Tuesday 1 December 2026",
+  "headline": "Anthropic pushes back training its next model to January and asks Congress for a legal speed limit on AI that builds AI",
+  "category": "Frontier policy",
+  "minutes": 5,
+  "window_end": "2026-12-01T07:00+01:00",
+  "teasers": [
+   "Anthropic publishes a theoretical quantum attack on the maths behind two new encryption standards, and says deployed encryption is not at risk",
+   "Canada says attackers using AI-enabled tools were inside federal networks for weeks, and an export-permit system was breached",
+   "Cursor is now Grok Build: SpaceX folds the popular AI code editor into its Grok brand",
+   "EU: tomorrow, generative AI systems launched before August must start marking their output as AI-made in a machine-readable way"
+  ]
  }
 ]

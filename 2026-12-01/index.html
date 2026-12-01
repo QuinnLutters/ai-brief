@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 1 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head><body>
+
+<main>
+<header class="mast">
+  <b><a href="../" style="text-decoration:none">AI Brief</a></b>
+  <span>Tuesday 1 December 2026 · Window: Mon 30 Nov 07:00 – Tue 1 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+  <span class="label">Today’s lead · Frontier policy</span>
+  <h1>Anthropic pushes back training its next model to January and asks Congress for a legal speed limit on AI that builds AI</h1>
+  <p class="stand">The delay is small and voluntary. The proposal is the bigger story: government testers who could block a training run, and a mandatory wait before a stronger model helps design its successor. Hours later, OpenAI published its own, much vaguer, idea of a cap.</p>
+
+  <figure class="num">
+    <div><strong>≥6 wks</strong><em>delay to pretraining of Anthropic’s next model, moved from November to January</em></div>
+    <div><strong>100+</strong><em>staff moved from pretraining to alignment and security work</em></div>
+    <div><strong>60–90 days</strong><em>proposed legal waiting period before a much more capable model may help improve future ones</em></div>
+    <figcaption>Source: Dario Amodei, “We Must Pace the Frontier, Part 2”, 30 November, as reported by CNBC, TechCrunch and Gizmodo.</figcaption>
+  </figure>
+
+  <p><strong>What changed:</strong> In an essay published on Monday, Anthropic’s CEO Dario Amodei said the company has delayed pretraining its next model by at least six weeks. Pretraining is the first, most compute-heavy stage of building a model. Anthropic says it will use the time to tighten security around its model weights (the trained numbers that are the model) and improve alignment, meaning how reliably the model does what it is meant to. Amodei said the delay “was not due to any safety or security incidents or a credible concern that such an incident had occurred”. Anthropic also says it will not use a new frontier model for research on future models for 14 days after training it.</p>
+
+  <p><strong>The proposal:</strong> The essay sketches five principles for a federal law: risk assessments whenever a company starts training or internally deploying a frontier model; testing and auditing; evaluators embedded inside the labs; a “speed limit” against full recursive self-improvement (AI repeatedly building better AI with less human involvement); and pacing, which he would do by blocking models that reach set capability levels without matching safety progress, rather than by capping computing power. He still calls a full pause infeasible and undesirable.</p>
+
+  <blockquote>“We would rather never build superintelligence than build it at the cost of surrendering humanity’s control over its own future.” — OpenAI’s essay, as quoted in coverage</blockquote>
+
+  <p><strong>OpenAI’s answer:</strong> On ChatGPT’s fourth anniversary, Sam Altman and Greg Brockman published “People must remain in control of the future”. It proposes caps on how far AI may outstrip human ability, to be loosened as safety methods improve, with developers showing safeguards before each capability threshold. It gives no number, no date, no enforcer and no legislation. Altman later called it “a high-level idea”.</p>
+
+  <p><strong>Why it matters:</strong> Both labs now say in public that AI speeding up its own development is the risk to manage. Our reading: Anthropic’s version is the only one with concrete mechanisms. But six weeks costs it little, and critics quoted by TechCrunch note that what Amodei advocates and what Anthropic lobbies for have not always matched. The test is whether any of this becomes law, and whether others slow down too.</p>
+  <p class="src">Sources: <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Amodei, “We Must Pace the Frontier, Part 2”</a> · <a href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html">CNBC</a> · <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch</a> · <a href="https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921">Gizmodo</a> · <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">OpenAI</a> · <a href="https://startupfortune.com/openai-wants-superintelligence-limits-but-hasnt-said-where-they-fall/">Startup Fortune</a>, all 30 Nov</p>
+  <details><summary>Explore further</summary><ul>
+    <li><a href="https://darioamodei.com/post/we-must-pace-the-frontier">Part 1 of Amodei’s essay</a> (12 September), which proposed embedded evaluators and industry coordination.</li>
+    <li><a href="https://techpolicy.press/who-should-pace-the-frontier-not-dario-amodei">Tech Policy Press: “Who should pace the frontier? Not Dario Amodei”</a>, a critique of the first essay.</li>
+    <li><a href="https://www.implicator.ai/anthropic-delays-model-amodei-pace-frontier/">Implicator’s summary of the five principles</a>.</li>
+  </ul></details>
+</article>
+
+<section aria-labelledby="qs">
+  <h2 class="sechead" id="qs">The Quick Scan</h2>
+
+  <article class="item">
+    <span class="label">Security &amp; research · papers released 30 November</span>
+    <h3>Anthropic publishes a theoretical quantum attack on the maths behind two new encryption standards, and says deployed encryption is not at risk</h3>
+    <p>After a weekend of rumours that AI had “broken encryption”, Anthropic released a set of theoretical papers on lattice cryptography, produced with help from unreleased Claude models. The main result is a quantum algorithm that, on paper, attacks the lattice problems under ML-KEM and ML-DSA faster than known methods. These are the US government’s new standards meant to resist future quantum computers. The catch, by Anthropic’s own account: the speed-up appears only at key sizes far larger than anyone uses, and at real sizes the method is much slower than existing attacks. Nothing here touches RSA or today’s systems. Anthropic still calls both schemes among the strongest available, but says its long-term confidence in structured lattices has dropped. Independent cryptographers have not yet reviewed the papers.</p>
+    <p class="src"><a href="https://x.com/AnthropicAI/status/2127538548119339339">Anthropic on X</a> · <a href="https://www.forbes.com/sites/siladityaray/2026/12/01/anthropic-reveals-ai-cryptography-breakthrough-but-says-existing-encryption-remains-safe/">Forbes</a> · <a href="https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561">The Register</a> · <a href="https://www.techspot.com/news/114764-anthropic-ai-found-crack-encryption-meant-survive-quantum.html">TechSpot</a>, 30 Nov – 1 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Security · disclosed 30 November</span>
+    <h3>Canada says attackers using AI-enabled tools were inside federal networks for weeks, and an export-permit system was breached</h3>
+    <p>Canada’s chief information officer said the government had detected unauthorised activity on its networks “over the course of the past several weeks”, attributed to “malicious cyber threat actors using AI-enabled tools”, and warned that some public websites may go offline. Foreign Affairs Minister Anita Anand said Global Affairs Canada learned on 25 November of a breach of NEXCOL, the system firms use to apply for import and export permits. It was taken offline and restored on 28 November, and affected users are being contacted. Still unknown: who did it, whether data was taken, which other departments were hit, and what “AI-enabled” means in practice. The government has not named a tool.</p>
+    <p class="src"><a href="https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html">Global Affairs Canada statement</a> · <a href="https://www.aa.com.tr/en/americas/canada-investigates-cyber-breach-involving-ai-enabled-tools-targeting-export-controls-system/4143415">Anadolu Agency</a> · <a href="https://mlq.ai/news/canada-says-hackers-using-ai-tools-got-into-federal-networks-over-several-weeks/">MLQ</a>, 30 Nov – 1 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Tools &amp; companies · announced 30 November</span>
+    <h3>Cursor is now Grok Build: SpaceX folds the popular AI code editor into its Grok brand</h3>
+    <p>SpaceX’s AI unit, which absorbed xAI, completed its purchase of Cursor in August at a reported $60 billion valuation. On Monday it renamed the Cursor desktop app Grok Build Desktop, alongside its terminal tool, now Grok Build TUI. The terminal tool now also supports models from Anthropic, Google and some open-weight systems. One practical change: teams that mention @Cursor in Slack, GitHub and similar tools must switch to @Build from 7 December. Existing command-line and API automations keep working, SpaceX says.</p>
+    <p class="src"><a href="https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/">Engadget</a> · <a href="https://startupfortune.com/cursor-is-now-grok-build-as-spacex-folds-its-coding-app-into-grok/">Startup Fortune</a>, 30 Nov</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Policy · deadline 2 December</span>
+    <h3>EU: tomorrow, generative AI systems launched before August must start marking their output as AI-made in a machine-readable way</h3>
+    <p>Under the EU AI Act, as amended by the Digital Omnibus, providers of generative AI systems placed on the market before 2 August 2026 had until 2 December to add machine-readable marking, such as watermarks or metadata, to the images, audio, video and text they produce. Systems launched after 2 August got no grace period. Separate rules on visibly labelling deepfakes still apply to whoever publishes them. A known weakness: watermarks on text rarely survive editing.</p>
+    <p class="src"><a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-article50-watermarking-deadline/">Cloud Security Alliance</a> · <a href="https://www.pinsentmasons.com/Out-Law/News/EU-AI-Act-businesses-AI-output-deepfake-labelling-duties">Pinsent Masons</a> · <a href="https://www.computerworld.com/article/4199141/the-eus-ai-transparency-deadline-is-weeks-away-is-your-enterprise-ready-2.html">Computerworld</a></p>
+  </article>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+  <h2 class="sechead" id="sig">Signal Check</h2>
+  <p class="pq">On the same day, the two leading labs argued for slowing down, and one of them showed how its models can already push frontier mathematics.</p>
+  <p><strong>Deserves attention:</strong> the shape of Anthropic’s proposal. A legal wait before models help build their successors would be the first rule aimed at AI-driven research speed rather than at products.</p>
+  <p><strong>Overstated:</strong> “AI breaks quantum-safe encryption.” The attack is real mathematics but has no practical use at today’s key sizes. And “OpenAI proposes a superintelligence ceiling” promises more than the essay does: there is no number in it.</p>
+  <p><strong>Uncertain:</strong> whether Anthropic’s delay stops at six weeks; whether outside cryptographers confirm the lattice result; and what “AI-enabled” meant in the Canadian intrusion.</p>
+  <p><strong>Today:</strong> Jensen Huang’s closed-door interview with three House committees, and Character.AI’s bankruptcy auction (10:00 ET), which includes chats from about 21 million US accounts.</p>
+</section>
+
+<footer>
+  <p><strong>Reporting window:</strong> Monday 30 November 2026, 07:00 CET to Tuesday 1 December 2026, 07:00 CET.</p>
+
+  <h4>Sources by story</h4>
+  <ul>
+    <li>Anthropic delay and OpenAI essay: <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">darioamodei.com</a>; <a href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html">CNBC</a>; <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch</a>; <a href="https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921">Gizmodo</a>; <a href="https://www.implicator.ai/anthropic-delays-model-amodei-pace-frontier/">Implicator</a>; <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">OpenAI</a>; <a href="https://startupfortune.com/openai-wants-superintelligence-limits-but-hasnt-said-where-they-fall/">Startup Fortune</a>; <a href="https://www.digitaltoday.co.kr/en/view/133203/sam-altman-says-superintelligence-should-stop-if-humans-lose-control">Digital Today</a></li>
+    <li>Lattice cryptography papers: <a href="https://x.com/AnthropicAI/status/2127538548119339339">Anthropic on X</a>; <a href="https://www.forbes.com/sites/siladityaray/2026/12/01/anthropic-reveals-ai-cryptography-breakthrough-but-says-existing-encryption-remains-safe/">Forbes</a>; <a href="https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561">The Register</a>; <a href="https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc">Al Jazeera</a>; <a href="https://www.techspot.com/news/114764-anthropic-ai-found-crack-encryption-meant-survive-quantum.html">TechSpot</a></li>
+    <li>Canada intrusion: <a href="https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html">Global Affairs Canada</a>; <a href="https://www.aa.com.tr/en/americas/canada-investigates-cyber-breach-involving-ai-enabled-tools-targeting-export-controls-system/4143415">Anadolu Agency</a>; <a href="https://mlq.ai/news/canada-says-hackers-using-ai-tools-got-into-federal-networks-over-several-weeks/">MLQ</a></li>
+    <li>Cursor to Grok Build: <a href="https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/">Engadget</a>; <a href="https://startupfortune.com/cursor-is-now-grok-build-as-spacex-folds-its-coding-app-into-grok/">Startup Fortune</a></li>
+    <li>EU marking deadline: <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-article50-watermarking-deadline/">Cloud Security Alliance</a>; <a href="https://www.pinsentmasons.com/Out-Law/News/EU-AI-Act-businesses-AI-output-deepfake-labelling-duties">Pinsent Masons</a>; <a href="https://www.computerworld.com/article/4199141/the-eus-ai-transparency-deadline-is-weeks-away-is-your-enterprise-ready-2.html">Computerworld</a></li>
+    <li>Today’s events: <a href="https://www.euronews.com/2026/11/17/jensen-huang-to-face-house-interviews-on-nvidias-sales-to-china-on-december-1">Euronews</a>; <a href="https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html">TechSpot</a></li>
+  </ul>
+
+  <h4>Editorial notes</h4>
+  <ul>
+    <li>Direct page fetching was unavailable, including for Amodei’s essay, OpenAI’s post and Anthropic’s papers. Facts come from search-indexed coverage, cross-checked across outlets. Quotes are as reported. No source images are embedded. Outlets differ on whether Anthropic delayed training or release; we follow the essay’s wording as most outlets report it: pretraining.</li>
+    <li>This brief is written by an Anthropic model, and two stories concern Anthropic. We report its statements as company claims and include critics’ views.</li>
+    <li>The EU deadline rests on law-firm and analyst summaries of the Digital Omnibus, not the Official Journal text.</li>
+    <li>No “Worth a Look” today: no new paper, demo or build in the window could be verified from a primary source.</li>
+    <li>Left out: Gemini 4 API price changes (sources disagree on the date); a “Clipstral” model from Mistral (could not confirm it exists); a DeepSeek-V4 preview (from earlier in 2026); Google’s Search AI-training opt-out (rolled out from July); and AWS re:Invent, where no 2026 announcements were found yet.</li>
+  </ul>
+  <p style="margin-top:16px">Previous edition: <a href="../2026-11-30/">Monday 30 November 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>
