@@ -399,5 +399,19 @@
    "Cursor is now Grok Build: SpaceX folds the popular AI code editor into its Grok brand",
    "EU: tomorrow, generative AI systems launched before August must start marking their output as AI-made in a machine-readable way"
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "label": "Wednesday 2 December 2026",
+  "headline": "The US cyber agency says it has handled “numerous” intrusions by AI attack agents, and researchers show the best-known one can be hacked back by its targets",
+  "category": "Agents & security",
+  "minutes": 5,
+  "window_end": "2026-12-02T07:00+01:00",
+  "teasers": [
+   "After about 12 hours with three House committees, lawmakers accuse Nvidia’s Jensen Huang of “willful blindness” on China",
+   "Amazon releases Ergo, its first open-weight model: 1.1 trillion parameters, built for coding agents",
+   "AWS Greenlight checks an agent’s rules with formal logic before the agent acts, instead of trusting the model to obey",
+   "OpenAI announces GPT-6.2 Cyber, not yet released, and puts up to $25 million in AWS credits behind defenders"
+  ]
  }
 ]

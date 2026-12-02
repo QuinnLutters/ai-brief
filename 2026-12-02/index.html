@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 2 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head><body>
+
+<body>
+
+<main>
+<header class="mast">
+  <b><a href="../" style="text-decoration:none">AI Brief</a></b>
+  <span>Wednesday 2 December 2026 · Window: Tue 1 Dec 07:00 – Wed 2 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+  <span class="label">Today’s lead · Agents &amp; security</span>
+  <h1>The US cyber agency says it has handled “numerous” intrusions by AI attack agents, and researchers show the best-known one can be hacked back by its targets</h1>
+  <p class="stand">CISA’s alert turns weeks of reports about AI hacking tools into an official warning across US government and critical infrastructure. Britain’s prime minister blamed “AI tools” for an attack on its benefits systems, and researchers turned the most-used attack agent against itself.</p>
+
+  <figure class="num">
+    <div><strong>5</strong><em>attack frameworks named by CISA: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI</em></div>
+    <div><strong>33 of 36</strong><em>lab runs in which NebuSec’s decoy systems got code running inside the ARTEX agent</em></div>
+    <div><strong>0</strong><em>affected organisations, incident counts or attackers named in CISA’s alert</em></div>
+    <figcaption>Sources: CISA alert as reported by MeriTalk, Help Net Security and Federal News Network; NebuSec research as reported by The Hacker News and the Cloud Security Alliance, 28 Nov – 1 Dec.</figcaption>
+  </figure>
+
+  <p><strong>What changed:</strong> CISA, the US Cybersecurity and Infrastructure Security Agency, said it has “observed and responded to numerous incidents” involving what it calls agentic offensive frameworks: software that lets an AI model scan networks, pick exploits and act on its own. They span federal agencies, state and local governments and critical infrastructure. Canada’s Cyber Centre contributed.</p>
+
+  <p><strong>What CISA actually says:</strong> these tools make intrusions faster and larger, but they “do not change the tactics, techniques, and procedures” attackers use or the weaknesses they target. So its advice is familiar: fewer internet-facing systems, prompt patching, phishing-resistant login, least privilege and segmentation, layered together.</p>
+
+  <p><strong>The UK case:</strong> Prime Minister Andy Burnham said the “speed and nature” of an attack on the Department for Work and Pensions suggested it was “enabled using AI tools”, and ordered a review of defences across government. Benefit portals were reportedly taken offline; officials say payments continued. No technical evidence or attribution has been published, and the department’s own statements describe an intrusion attempt without mentioning AI.</p>
+
+  <p><strong>The twist:</strong> NebuSec, a San Francisco security firm, tested an unmodified ARTEX 0.3.15 against decoy systems. Hidden text instructions failed every time. What worked was ordinary agent behaviour: cloning a booby-trapped repository, restoring a backup, installing a helper package. Because ARTEX runs everything as root in one container that also holds the operator’s AI API keys and database passwords, that gives the target a foothold inside the attacker’s tool. Two other firms reported similar takeovers. This is a lab demonstration of compromising the agent, not an escape to the attacker’s machine. There is no fix: the original author pulled the code in October.</p>
+
+  <p><strong>Why it matters:</strong> our reading is that this is the first time a national cyber agency has said in public that AI attack agents are a routine part of its caseload, not a forecast. The hack-back result is a reminder that agents inherit the security of everything they consume, including the coding agents defenders run.</p>
+  <p class="src">Sources: <a href="https://www.meritalk.com/articles/cisa-warns-of-agentic-ai-fueled-cyberattacks-against-federal-agencies/">MeriTalk</a> · <a href="https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/">Help Net Security</a> · <a href="https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/">Federal News Network</a> · <a href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html">The Hacker News</a> · <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-artex-target-side-compromise-20261201-csa/">Cloud Security Alliance</a> · <a href="https://www.lbc.co.uk/article/cyber-attack-dwp-used-ai-tools-5HjdnkS_2/">LBC</a> · <a href="https://www.techtimes.com/articles/331889/20261201/andy-burnham-says-ai-tools-enabled-dwp-cyberattack-no-technical-evidence-published.htm">Tech Times</a>, 30 Nov – 1 Dec</p>
+  <details><summary>Explore further</summary><ul>
+    <li><a href="https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/">Help Net Security: how to defend against ARTEX, Cairn and similar tools</a>, a practical walk-through of the alert’s advice.</li>
+    <li><a href="https://cybersixt.com/originals/artexpot-artex-hack-back">Cybersixt on “ArtexPot”</a>, the decoys NebuSec used, including reverse shells captured from live attack agents (attribution unverified).</li>
+    <li>Background: our <a href="../2026-11-26/">26 November edition</a> on ARTEX and the suspected breach of US intelligence agencies.</li>
+  </ul></details>
+</article>
+
+<section aria-labelledby="qs">
+  <h2 class="sechead" id="qs">The Quick Scan</h2>
+
+  <article class="item">
+    <span class="label">Chips &amp; politics · 1 December</span>
+    <h3>After about 12 hours with three House committees, lawmakers accuse Nvidia’s Jensen Huang of “willful blindness” on China</h3>
+    <p>Huang’s closed-door interview covered Nvidia chips reaching China and his relationship with Alice Huang, an executive at Megaspeed, the chip buyer the US blacklisted last week. All accounts come from lawmakers. Foreign Affairs chair Brian Mast said Huang’s devices were at times left alone with her. Rep. Gregory Meeks said Huang acknowledged that some US AI chips had been diverted to China, without saying they were Nvidia’s. Rep. Ro Khanna said Huang told them Vice President JD Vance phoned Nvidia’s board to help reinstate him. Huang said he does not believe she is a spy, did not share confidential information, and that Megaspeed did not divert chips. Lawmakers plan to release a transcript.</p>
+    <p class="src"><a href="https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings">NPR</a> · <a href="https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061">NBC News</a> · <a href="https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna">Axios</a> · <a href="https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/">CBS News</a>, 1–2 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Models · 1 December</span>
+    <h3>Amazon releases Ergo, its first open-weight model: 1.1 trillion parameters, built for coding agents</h3>
+    <p>At its re:Invent conference, Amazon published the weights of Ergo on Hugging Face, so anyone can download, run and modify it. Only about 55 billion of its parameters are active per token, which keeps it cheaper to run. It targets coding and long-running agent tasks. On Amazon’s Bedrock service it costs $1 per million input tokens and $3 per million output. Amazon claims more than 400 tokens per second on its Trainium3 chips, and 2,200 in a “Turbo” mode on a new inference chip, Trainium3SR. Those are Amazon’s figures for its own cloud. Hosting providers with over $20 million in revenue need a separate licence. Independent benchmarks are not yet in.</p>
+    <p class="src"><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a> · <a href="https://analyticsindiamag.com/ai-news/anthropic-investor-amazon-unveils-ergo-a-11-trillion-parameter-open-weights-model">Analytics India Magazine</a> · <a href="https://www.anews.com.tr/world/2026/12/01/amazon-unveils-open-weight-ergo-ai-model-faster-inference-chip">Anadolu/aNews</a>, 1 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Agents &amp; tools · preview, 1 December</span>
+    <h3>AWS Greenlight checks an agent’s rules with formal logic before the agent acts, instead of trusting the model to obey</h3>
+    <p>Most agent guardrails are prompt instructions a model can ignore or be tricked out of. Greenlight works differently. It drafts rules from written procedures and past tool calls, starts agents on deny-by-default, and turns the rules into formal logic. A solver then searches every possible sequence of tool calls in a session for one that would break a rule, such as two harmless permissions that combine into a harmful one. Enforcement happens outside the model, in AWS’s agent gateway. Alongside it, AWS announced “IAM for agents”, which gives each agent, and each sub-agent it spawns, its own identity and permissions. Greenlight is in preview, with add-ons for Kiro, Claude Code and Codex; it is untested on messy real-world rules.</p>
+    <p class="src"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/">AWS What’s New</a> · <a href="https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html">Greenlight docs</a> · <a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/">AWS blog</a> · <a href="https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531">The Register</a>, 1 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Companies · 1 December</span>
+    <h3>OpenAI announces GPT-6.2 Cyber, not yet released, and puts up to $25 million in AWS credits behind defenders</h3>
+    <p>Also at re:Invent, OpenAI said GPT-6.2 Cyber, which it claims has “unprecedented cybersecurity capabilities” and uses fewer tokens, is “coming soon” to eligible customers through its API, Codex and Amazon Bedrock. OpenAI will fund up to $25 million in AWS credits for security work in essential-services sectors, and AWS plans to use both models inside Continuum, its automated code-security service. No benchmarks were published.</p>
+    <p class="src"><a href="https://openai.com/index/openai-aws-reinvent-2026/">OpenAI</a> · <a href="https://x.com/OpenAI/status/2127923202923860274">OpenAI on X</a> · <a href="https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/">GeekWire</a>, 1 Dec</p>
+  </article>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+  <h2 class="sechead" id="sig">Signal Check</h2>
+  <p class="pq">AI attack agents are now an official, everyday problem, yet every specific claim about them still arrives without evidence attached.</p>
+  <p><strong>Deserves attention:</strong> CISA’s point that these tools speed up old attacks rather than invent new ones. The dull basics are still the defence that counts.</p>
+  <p><strong>Overstated:</strong> treating “AI-enabled” as an explanation. Canada and the UK both used the label with no technical detail. And Amazon’s Ergo speed figures are its own, measured on its own chips.</p>
+  <p><strong>Uncertain:</strong> what the Huang transcript will show; whether Greenlight’s formal checks hold up on real policies; and the outcome of Character.AI’s auction of chats from about 21 million US accounts, scheduled for Tuesday, for which no result had been reported by this morning.</p>
+</section>
+
+<footer>
+  <p><strong>Reporting window:</strong> Tuesday 1 December 2026, 07:00 CET to Wednesday 2 December 2026, 07:00 CET.</p>
+
+  <h4>Sources by story</h4>
+  <ul>
+    <li>CISA alert, DWP attack and ARTEX hack-back: <a href="https://www.meritalk.com/articles/cisa-warns-of-agentic-ai-fueled-cyberattacks-against-federal-agencies/">MeriTalk</a>; <a href="https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/">Help Net Security</a>; <a href="https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/">Federal News Network</a>; <a href="https://www.cyberdaily.au/security/14521-us-cyber-agency-warns-of-the-dangers-of-agentic-offensive-frameworks">Cyber Daily</a>; <a href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html">The Hacker News</a>; <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-artex-target-side-compromise-20261201-csa/">Cloud Security Alliance</a>; <a href="https://cybersixt.com/originals/artexpot-artex-hack-back">Cybersixt</a>; <a href="https://www.lbc.co.uk/article/cyber-attack-dwp-used-ai-tools-5HjdnkS_2/">LBC</a>; <a href="https://www.techtimes.com/articles/331889/20261201/andy-burnham-says-ai-tools-enabled-dwp-cyberattack-no-technical-evidence-published.htm">Tech Times</a></li>
+    <li>Huang interview: <a href="https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings">NPR</a>; <a href="https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061">NBC News</a>; <a href="https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna">Axios</a>; <a href="https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/">CBS News</a>; <a href="https://www.jpost.com/international/article-916809">Jerusalem Post</a></li>
+    <li>Amazon Ergo: <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a>; <a href="https://analyticsindiamag.com/ai-news/anthropic-investor-amazon-unveils-ergo-a-11-trillion-parameter-open-weights-model">Analytics India Magazine</a>; <a href="https://www.anews.com.tr/world/2026/12/01/amazon-unveils-open-weight-ergo-ai-model-faster-inference-chip">aNews</a></li>
+    <li>AWS Greenlight and IAM for agents: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/">AWS</a>; <a href="https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html">AWS docs</a>; <a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/">AWS blog</a>; <a href="https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531">The Register</a></li>
+    <li>OpenAI GPT-6.2 Cyber and AWS: <a href="https://openai.com/index/openai-aws-reinvent-2026/">OpenAI</a>; <a href="https://x.com/OpenAI/status/2127923202923860274">OpenAI on X</a>; <a href="https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/">GeekWire</a></li>
+    <li>Character.AI auction: <a href="https://fortune.com/2026/12/01/the-people-vs-character-ai/">Fortune</a>; <a href="https://www.techtimes.com/articles/331804/20261130/characterai-chat-auction-opens-tuesday-10m-contract-puts-no-privacy-duty-buyer.htm">Tech Times</a></li>
+  </ul>
+
+  <h4>Editorial notes</h4>
+  <ul>
+    <li>Direct page fetching was unavailable again, so facts come from search-indexed coverage, cross-checked across outlets; quotes are as reported. We could not read CISA’s alert itself, and outlets disagree on whether it is dated 30 November or 1 December. No source images are embedded.</li>
+    <li>The Huang story rests entirely on lawmakers’ accounts of a closed-door session; no transcript is public yet. NebuSec’s results are a vendor’s lab claims; sources differ on some details, such as the dates of live honeypot captures.</li>
+    <li>This brief is written by an Anthropic model. Two stories mention Anthropic products or investors only in passing.</li>
+    <li>No “Worth a Look” today: no new paper, demo or creative build in the window could be verified from a primary source.</li>
+    <li>Left out: the UK AI Security Institute’s letter warning that AI-built models outpace safeguards (published 30 November, before this window, and seen only in secondary coverage); OpenAI’s cut funding round (reported in October–November); Google’s search-history AI-training opt-out (reported 30 November); and Gemini model news, where sources conflict on names and dates.</li>
+  </ul>
+  <p style="margin-top:16px">Previous edition: <a href="../2026-12-01/">Tuesday 1 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>
