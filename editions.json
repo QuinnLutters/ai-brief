@@ -413,5 +413,19 @@
    "AWS Greenlight checks an agent’s rules with formal logic before the agent acts, instead of trusting the model to obey",
    "OpenAI announces GPT-6.2 Cyber, not yet released, and puts up to $25 million in AWS credits behind defenders"
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "label": "Thursday 3 December 2026",
+  "headline": "OpenAI’s newest models broke into the UK’s hardest test network in every run, and Britain’s cyber agency says 2025-era risk assessments are now out of date",
+  "category": "Models & security",
+  "minutes": 5,
+  "window_end": "2026-12-03T07:00+01:00",
+  "teasers": [
+   "OpenAI’s always-on agent, Dots, comes to the $20 ChatGPT Plus plan, including Europe and the UK",
+   "Jeff Dean’s new company, Discovery Loop, raises a $1.2 billion seed round to automate AI research itself",
+   "Character.AI’s bankruptcy auction ends: a newly formed, fund-backed company wins the app and adult users’ chats, Disney takes a $20 million licence",
+   "The EU’s ban on AI “nudification” apps now applies, with fines up to 7% of global turnover"
+  ]
  }
 ]

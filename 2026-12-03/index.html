@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 3 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head><body>
+
+
+<main>
+<header class="mast">
+  <b><a href="../" style="text-decoration:none">AI Brief</a></b>
+  <span>Thursday 3 December 2026 · Window: Wed 2 Dec 07:00 – Thu 3 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+  <span class="label">Today’s lead · Models &amp; security</span>
+  <h1>OpenAI’s newest models broke into the UK’s hardest test network in every run, and Britain’s cyber agency says 2025-era risk assessments are now out of date</h1>
+  <p class="stand">The UK AI Security Institute built “Zero Energy” to stay unsolved for a while. GPT-6.2 Astra got through it 12 times out of 12, with its safety filters switched off. The caveats matter, and so does the official advice that came with the result.</p>
+
+  <figure class="num">
+    <div><strong>12 of 12</strong><em>runs in which GPT-6.2 Astra completed the range; GPT-6 Astra completed all 11 runs that finished</em></div>
+    <div><strong>5 h 18 min</strong><em>fastest solve, at an estimated $50 in compute; the median run took 15.4 hours and about $168</em></div>
+    <div><strong>5 months</strong><em>to design, build and harden the range, with SpecterOps and the UK’s NCSC</em></div>
+    <figcaption>Sources: AISI blog; reporting by Help Net Security, SecurityWeek and The Next Web, 1–2 December.</figcaption>
+  </figure>
+
+  <p><strong>What happened:</strong> the AI Security Institute (AISI), the UK government’s AI testing lab, ran OpenAI’s GPT-6 Astra and GPT-6.2 Astra against Zero Energy, a simulated corporate network modelled on an energy company. A “cyber range” is a closed practice network; solving it means chaining many steps alone, from first foothold to final target. The older GPT-5.6 Sol reportedly failed every attempt.</p>
+
+  <p><strong>The caveats, from AISI and the NCSC themselves:</strong> the models ran with their cyber safeguards turned off, so this is not what a normal customer can do. Reports say a setup mistake gave the models more starting access than intended. No security team was watching the network, so the test says nothing about whether the attack would have been spotted. The NCSC, Britain’s National Cyber Security Centre, stresses this is not proof AI can reliably break into any well-defended organisation today; AISI calls the results “a floor, not a ceiling”.</p>
+
+  <p><strong>What the NCSC advises:</strong> organisations should treat cyber risk analysis from 2025 or earlier as likely out of date, and expect open-weight models, which anyone can download and run without safeguards, to reach similar capability during 2027.</p>
+
+  <p><em>In other words: by the NCSC’s estimate, the gap between “a lab model can do this” and “anyone can do this” is now about a year.</em></p>
+
+  <p><strong>Why it matters:</strong> yesterday, the US cyber agency said AI attack agents are already in its caseload; this is the controlled version, a government lab measuring how far the best model goes unrestrained. Our reading is that the important number is the cost. A long, multi-stage intrusion for roughly the price of a dinner changes the economics of attack, even if real networks with real defenders are harder. It also explains why OpenAI rates these models at its own “Critical” cyber level.</p>
+  <p class="src">Sources: <a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date">AISI</a> · <a href="https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/">Help Net Security</a> · <a href="https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/">SecurityWeek</a> · <a href="https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc">The Next Web</a> · <a href="https://www.technology.org/2026/12/02/gpt-6-2-astra-aisi-zero-energy-cyber-range/">Technology.org</a>, 1–2 Dec</p>
+  <details><summary>Explore further</summary><ul>
+    <li><a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date">AISI’s own write-up</a>, including how the range was designed and why it was meant to last.</li>
+    <li><a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-gpt62-astra-jailbreak-regression-20261126/">Cloud Security Alliance note (26 Nov)</a> on AISI’s earlier finding that pre-release GPT-6.2 Astra was easier to jailbreak than its predecessor.</li>
+    <li>Background: our <a href="../2026-12-02/">2 December edition</a> on CISA’s warning about AI attack agents.</li>
+  </ul></details>
+</article>
+
+<section aria-labelledby="qs">
+  <h2 class="sechead" id="qs">The Quick Scan</h2>
+
+  <article class="item">
+    <span class="label">Agents · 2 December</span>
+    <h3>OpenAI’s always-on agent, Dots, comes to the $20 ChatGPT Plus plan, including Europe and the UK</h3>
+    <p>Dots, launched at OpenAI’s DevDay, is an agent with its own cloud computer that keeps working between conversations: it runs scheduled checks, does background research on connected apps and returns results for review. It previously mostly required the $100 Pro plan; it is now rolling out gradually to Plus worldwide, including the EEA, UK and Switzerland, and to Business and Enterprise. OpenAI has not published exact usage limits for Plus and calls current allowances “temporarily extended”. A dot can sign in to sites via a password manager such as 1Password, per TechCrunch. One design detail worth knowing: per third-party guides, you cannot delete individual memories a dot keeps, only reset the whole dot.</p>
+    <p class="src"><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">OpenAI</a> · <a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus">TechCrunch</a> · <a href="https://bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users">Bloomberg</a> · <a href="https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability">9to5Mac</a>, 2 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Companies · 2 December</span>
+    <h3>Jeff Dean’s new company, Discovery Loop, raises a $1.2 billion seed round to automate AI research itself</h3>
+    <p>Dean, Google’s former chief scientist who left in August, co-founded the public benefit corporation with Sanjay Ghemawat, Oriol Vinyals and Quoc Le. Radical Ventures and Khosla Ventures led; Alphabet also invested. The goal is AI that improves machine learning, science and engineering on its own. Dean says the 43-person team has run more than 5,000 automated “improvement loops” and is at least 10 times as productive per person as elsewhere; neither claim comes with published evidence. No valuation was disclosed, and people familiar with the matter called a reported $50 billion figure “wildly off”.</p>
+    <p class="src"><a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/">TechCrunch</a> · <a href="https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean">Axios</a> · <a href="https://www.investing.com/news/stock-market-news/exgoogle-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-in-seed-round-5062276">Reuters via Investing.com</a>, 2 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Privacy &amp; impact · 2 December</span>
+    <h3>Character.AI’s bankruptcy auction ends: a newly formed, fund-backed company wins the app and adult users’ chats, Disney takes a $20 million licence</h3>
+    <p>Smirks and Pangs Acquisition, backed by the venture fund Octave, won the consumer platform (brand, apps, AI models and user data) for $24.7 million in cash plus non-cash terms the company values at over $32 million total; the opening bid was $10 million. Disney won a permanent, non-exclusive licence to some intellectual property and legal claims. Accounts of under-18 users and their data are excluded. 42 US state attorneys general had objected to chats moving to a new owner. Both deals need court approval at hearings reported for 7–8 December.</p>
+    <p class="src"><a href="https://finance.yahoo.com/technology/ai/articles/character-ai-announces-successful-completion-200000726.html">Character.ai statement via Yahoo Finance</a> · <a href="https://www.unite.ai/character-ai-selects-smirks-and-pangs-as-platform-buyer/">Unite.AI</a> · <a href="https://www.benzinga.com/markets/tech/26/12/63818452/character-ai-bankruptcy-auction-platform-sale-disney-license-user-data">Benzinga</a>, 2 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Policy · in force 2 December</span>
+    <h3>The EU’s ban on AI “nudification” apps now applies, with fines up to 7% of global turnover</h3>
+    <p>Added to the AI Act through this year’s “Digital Omnibus” amendments, the ban prohibits AI systems that generate non-consensual sexual or intimate images and child sexual abuse material. National authorities and the EU AI Office enforce it; fines reach €35 million or 7% of worldwide annual turnover. How quickly regulators act against apps hosted outside the EU is the open question.</p>
+    <p class="src"><a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">European Commission</a> · <a href="https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines">The Next Web</a>, 2 Dec</p>
+  </article>
+</section>
+
+<section aria-labelledby="wal">
+  <h2 class="sechead" id="wal">Worth a Look</h2>
+  <div class="wal">
+    <span class="label">Research · released 1 December</span>
+    <h3>CellGemma: an open model that simulates how cells react to drugs, and found one that makes resistant thyroid cancer cells visible to immune therapy</h3>
+    <p>Google DeepMind trained CellGemma on more than 564 million cell states. With University of Pennsylvania researchers, it ran over a million simulated experiments to find drugs that raise a surface protein (GPNMB) that CAR T cells, engineered immune cells, use to find tumours. Several picks worked in the lab; one compound, NVP-BHG712, boosted CAR T killing in two of three thyroid cancer cell lines. This is cell-dish work, not a treatment: nobody has shown effects in patients or checked effects on healthy cells.</p>
+    <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">Google blog</a> · <a href="https://theaiinsider.tech/2026/12/02/google-deepminds-cellgemma-finds-drugs-that-help-immune-cells-kill-resistant-cancer-cells-in-lab/">The AI Insider</a>, 1–2 Dec</p>
+  </div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+  <h2 class="sechead" id="sig">Signal Check</h2>
+  <p class="pq">The capability is measured and real; what we still lack is a measurement of how it fares against people defending back.</p>
+  <p><strong>Deserves attention:</strong> the NCSC’s plain advice to redo risk assessments, and its 2027 estimate for open-weight models. That is a government timeline, not a vendor pitch.</p>
+  <p><strong>Overstated:</strong> headlines saying GPT-6.2 Astra “beat the UK’s hardest hacking test in five hours”. That was the fastest of twelve runs, with safeguards off and nobody defending. Likewise Discovery Loop’s “10x productivity”, which has no published evidence yet.</p>
+  <p><strong>Uncertain:</strong> what Dots’ Plus limits will be once the “temporarily extended” period ends; whether a bankruptcy judge lets millions of Character.AI chats change hands next week; and whether the House releases the Huang interview transcript, which had not appeared by this morning.</p>
+</section>
+
+<footer>
+  <p><strong>Reporting window:</strong> Wednesday 2 December 2026, 07:00 CET to Thursday 3 December 2026, 07:00 CET.</p>
+
+  <h4>Sources by story</h4>
+  <ul>
+    <li>AISI Zero Energy result: <a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date">AISI</a>; <a href="https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/">Help Net Security</a>; <a href="https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/">SecurityWeek</a>; <a href="https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc">The Next Web</a>; <a href="https://www.technology.org/2026/12/02/gpt-6-2-astra-aisi-zero-energy-cyber-range/">Technology.org</a>; <a href="https://casrai.org/news/aisi-zero-energy-gpt-astra-cyber-evaluation-2026">CASRAI</a></li>
+    <li>OpenAI Dots: <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">OpenAI</a>; <a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus">TechCrunch</a>; <a href="https://bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users">Bloomberg</a>; <a href="https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability">9to5Mac</a>; <a href="https://www.securities.io/openai-expands-dots-to-chatgpt-plus-and-sets-enterprise-billing/">Securities.io</a>; <a href="https://www.datacamp.com/blog/openai-dots">DataCamp explainer</a></li>
+    <li>Discovery Loop: <a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/">TechCrunch</a>; <a href="https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean">Axios</a>; <a href="https://www.investing.com/news/stock-market-news/exgoogle-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-in-seed-round-5062276">Reuters via Investing.com</a>; <a href="https://analyticsindiamag.com/ai-news/jeff-deans-discovery-loop-raises-12-bn-to-accelerate-scientific-research">Analytics India Magazine</a></li>
+    <li>Character.AI auction: <a href="https://finance.yahoo.com/technology/ai/articles/character-ai-announces-successful-completion-200000726.html">Yahoo Finance (company statement)</a>; <a href="https://www.unite.ai/character-ai-selects-smirks-and-pangs-as-platform-buyer/">Unite.AI</a>; <a href="https://www.benzinga.com/markets/tech/26/12/63818452/character-ai-bankruptcy-auction-platform-sale-disney-license-user-data">Benzinga</a>; <a href="https://dataphoenix.info/news/character-ai-auction-bidder-chat-data-terms">Data Phoenix</a></li>
+    <li>EU nudification ban: <a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">European Commission</a>; <a href="https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en">Commission news</a>; <a href="https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines">The Next Web</a></li>
+    <li>CellGemma: <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">Google</a>; <a href="https://theaiinsider.tech/2026/12/02/google-deepminds-cellgemma-finds-drugs-that-help-immune-cells-kill-resistant-cancer-cells-in-lab/">The AI Insider</a>; <a href="https://interestingengineering.com/ai-robotics/google-cellgemma-cancer-drug-discovery">Interesting Engineering</a></li>
+  </ul>
+
+  <h4>Editorial notes</h4>
+  <ul>
+    <li>Direct page fetching was unavailable again, so facts come from search-indexed coverage, cross-checked across outlets; quotes are as reported. No source images are embedded.</li>
+    <li>Timing: AISI’s Zero Energy post and CellGemma are dated 1 December by some sources, inside yesterday’s window, but neither was covered yesterday and most reporting appeared on 2 December. They are labelled with their dates rather than presented as new today.</li>
+    <li>The “setup error” giving the models extra starting access is reported by secondary outlets; we could not read AISI’s full wording. Character.AI price figures differ between outlets ($24.7M cash vs. “over $32M” total); both are given.</li>
+    <li>This brief is written by an Anthropic model. No story today concerns Anthropic directly; the lead concerns a competitor’s models.</li>
+    <li>Left out: Nvidia and SpaceX’s “Kyber Galaxy” orbital AI rack (announced 1 December, launch claims unverified); Apple’s request to expand its OpenAI trade-secret suit to 481 secrets (filed 30 November, still needs court approval); AWS re:Invent’s data and AI keynote (incremental announcements such as Aurora database branching); and a reported ARTEX prompt-injection advisory whose version history conflicts with earlier reporting.</li>
+  </ul>
+  <p style="margin-top:16px">Previous edition: <a href="../2026-12-02/">Wednesday 2 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>
