@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 4 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head><body>
+
+
+<main>
+<header class="mast">
+  <b><a href="../" style="text-decoration:none">AI Brief</a></b>
+  <span>Friday 4 December 2026 · Window: Thu 3 Dec 07:00 – Fri 4 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+  <span class="label">Today’s lead · Security &amp; policy</span>
+  <h1>Eight tech giants back the NSA’s call to switch encryption now, after AI labs privately reported code-breaking discoveries nobody will describe</h1>
+  <p class="stand">The US says today’s encryption is not under “immediate and widespread” threat. It is still telling national security systems to move to post-quantum standards at once, and the AI industry lined up behind it within a day. What the labs actually found remains undisclosed.</p>
+
+  <figure class="num">
+    <div><strong>8</strong><em>companies in the joint statement: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle</em></div>
+    <div><strong>6</strong><em>prioritised actions in the NSA advisory, from inventorying cryptography to post-quantum key exchange; no new deadline</em></div>
+    <div><strong>0</strong><em>public details of the “discoveries that impact the security of some cryptography currently in use”</em></div>
+    <figcaption>Sources: The Record, CNBC, The Hacker News, Al Jazeera, 2–3 December.</figcaption>
+  </figure>
+
+  <p><strong>What happened:</strong> on Wednesday 2 December the NSA published an advisory (“Immediate Actions to Push Toward Post-Quantum”) for owners, operators and vendors of US national security systems. Alongside it, the NSA, the cyber agency CISA and the White House’s Office of the National Cyber Director said AI companies had disclosed “recent discoveries” affecting some cryptography in use, while stressing they “do not present an immediate and widespread threat”. Late on Thursday, eight companies said they “strongly support” the guidance and urged organisations to adopt NIST’s post-quantum algorithms as soon as possible. Post-quantum cryptography means newer methods designed to resist even future quantum computers.</p>
+
+  <p><strong>What the advisory asks, per secondary summaries:</strong> inventory where cryptography is used, move servers to TLS 1.3 with post-quantum or “hybrid” key exchange (a classical and a post-quantum method combined, so an attacker must break both), remove weaker elliptic curves, and build post-quantum certificates. Accepting hybrids is a reversal for the NSA.</p>
+
+  <blockquote>Our reading: the instructions are ordinary good hygiene. What is unusual is the reason given, and that no one will explain it.</blockquote>
+
+  <p><strong>What is disputed:</strong> it is unclear what triggered this. Anthropic’s theoretical quantum attack research (our <a href="../2026-12-01/">1 December edition</a>) was judged far too slow to matter; the Financial Times reportedly says private findings by OpenAI and Anthropic, not those papers, prompted the warning. Cryptographer Filippo Valsorda reads the advisory’s curve list as a hint that common 256-bit elliptic curves (P-256, X25519), which secure much web traffic, may be weaker than thought, without any quantum computer. He calls this inference; Bitcoin developer Adam Back disputes it. The New York Times reported on Thursday that the NSA asked OpenAI and Anthropic to pause cryptography research and keep future work to small teams coordinating with the agency; none of the parties has publicly confirmed it.</p>
+
+  <p><strong>Markets reacted anyway:</strong> bitcoin, which relies on a 256-bit elliptic curve, hit a two-year low of about $51,000 on Thursday; Anthropic shares rose about 6%.</p>
+
+  <p><strong>Why it matters:</strong> a government security agency has, for the first time, cited AI-made findings as a reason to change cryptography. The step every source supports is hybrid post-quantum key exchange (X25519MLKEM768 in TLS), which major browsers already support. Whether anything is actually broken is unknown.</p>
+  <p class="src">Sources: <a href="https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance">The Record</a> · <a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html">CNBC</a> · <a href="https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html">The Hacker News</a> · <a href="https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers">VentureBeat</a> · <a href="https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning">Al Jazeera</a> · <a href="https://www.csmonitor.com/Business/2026/1203/encryption-ai-nsa-math-security">CSMonitor</a>, 2–3 Dec</p>
+  <details><summary>Explore further</summary><ul>
+    <li><a href="https://www.washingtonpost.com/technology/2026/12/03/tech-giants-issue-urgent-warning-over-encryption-security/">Washington Post explainer</a> on what to make of the warnings.</li>
+    <li><a href="https://www.cfr.org/articles/what-the-nsas-post-quantum-encryption-warning-really-means">Council on Foreign Relations analysis</a> of the advisory.</li>
+    <li><a href="https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams">Bitsight: what the advisory means for security teams</a>, step by step.</li>
+  </ul></details>
+</article>
+
+<section aria-labelledby="qs">
+  <h2 class="sechead" id="qs">The Quick Scan</h2>
+
+  <article class="item">
+    <span class="label">Open models · 3 December</span>
+    <h3>DeepSeek says it will not release open weights of models at the frontier of risky abilities unless a safety review finds a margin</h3>
+    <p>China’s best-known open-weight lab published an “AI Systemic Risk Management Policy” covering four areas: offensive cyber operations, chemical and biological hazards, harmful manipulation and loss of control. A model at or beyond the capability frontier in any area gets its weights published only if a documented safety analysis shows enough margin. DeepSeek says it remains committed to open weights. Nothing has been withheld yet. It follows the UK NCSC’s estimate that open models will reach top-tier hacking ability in 2027.</p>
+    <p class="src"><a href="https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues">Bloomberg</a> · <a href="https://www.pymnts.com/news/artificial-intelligence/2026/deepseek-may-halt-open-weight-release-of-frontier-models-over-cyber-risks/">PYMNTS</a> · <a href="https://qz.com/deepseek-open-source-limits-safety-policy-120326">Quartz</a>, 3 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Policy · 3 December</span>
+    <h3>Six AI companies agree to set up safety teams and hire outside auditors by 31 December, under a White House accord with no penalties</h3>
+    <p>At a meeting led by Director of National Intelligence Jay Clayton, who chairs the administration’s AI task force, SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic agreed to the deadline, Semafor reported. Compliance committees and internal-control standards are due by 31 January. The accord is voluntary, and which “critical areas” the controls will monitor is still undefined.</p>
+    <p class="src"><a href="https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/">AI Affairs</a> · <a href="https://urgent.news/2026/12/04/source-the-white-houses-ai-task-force-and-ai-companies-agreed-to-a">Semafor via urgent.news</a>, 3–4 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Chips · 3 December</span>
+    <h3>In the Senate, Jensen Huang concedes for the first time that Nvidia chips are being smuggled into China</h3>
+    <p>“Regretfully, I do believe that computers are being smuggled with our chips in it,” the Nvidia chief told the Senate Banking Committee, as reported by NPR, after years of denials. Senators from both parties questioned his candour and Nvidia’s controls, including over Megaspeed, the Singapore customer under export investigation whose banned servers turned up in Shanghai last week.</p>
+    <p class="src"><a href="https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony">NPR</a> · <a href="https://www.washingtonpost.com/technology/2026/12/03/jensen-huang-hearing-live-updates-nvidia-ceo-testify-before-senate-committee/">Washington Post</a> · <a href="https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/">Tech Policy Press transcript</a>, 3 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Companies · 3 December</span>
+    <h3>Cognition, maker of the Devin coding agent, raises over $3 billion at a $78 billion valuation</h3>
+    <p>It is the company’s third round this year, up from $48 billion in September. Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir led. Cognition says annualised revenue rose from nearly $900 million to over $1.4 billion since then (unaudited company figures).</p>
+    <p class="src"><a href="https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/">Unite.AI</a> · <a href="https://www.securities.io/cognition-raises-over-3-billion-at-a-78-billion-valuation/">Securities.io</a>, 3 Dec</p>
+  </article>
+</section>
+
+<section aria-labelledby="wal">
+  <h2 class="sechead" id="wal">Worth a Look</h2>
+  <div class="wal">
+    <span class="label">Creative tools · released 3 December</span>
+    <h3>Google’s Pillowfort lets you pause a game you’re building and draw your changes on the screen</h3>
+    <p>Pillowfort, a Google Labs experiment, is a browser canvas for making 2D and 3D games with Gemini, starting from an idea, a sketch or someone else’s game. The interaction idea: instead of only describing edits in chat, you pause the running game and circle, sketch or pin comments on it; several people can edit together. Games export as a ZIP. Studios including ustwo (Monument Valley) helped shape it. It is available to adults in selected countries, including the US; availability in Europe was not stated.</p>
+    <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">Google blog</a> · <a href="https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/">SiliconANGLE</a>, 3 Dec</p>
+  </div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+  <h2 class="sechead" id="sig">Signal Check</h2>
+  <p class="pq">Both the government and the AI industry say “upgrade your encryption”, and both refuse to say why. Act on the advice, not the rumours.</p>
+  <p><strong>Deserves attention:</strong> eight competitors signing one text within a day. With DeepSeek’s new release rules, it shows labs now treat their models’ security abilities as something to manage, not just publish.</p>
+  <p><strong>Overstated:</strong> headlines saying AI labs have “broken major encryption”. The agencies say otherwise; the boldest expert reading is self-described inference.</p>
+  <p><strong>Uncertain:</strong> what the labs disclosed; whether the reported NSA request to pause cryptography research is real; and whether the White House’s 31 December safety deadline means anything without penalties.</p>
+</section>
+
+<footer>
+  <p><strong>Reporting window:</strong> Thursday 3 December 2026, 07:00 CET to Friday 4 December 2026, 07:00 CET.</p>
+
+  <h4>Sources by story</h4>
+  <ul>
+    <li>NSA advisory and joint statement: <a href="https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance">The Record</a>; <a href="https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html">CNBC (2 Dec)</a>; <a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html">CNBC (3 Dec)</a>; <a href="https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html">The Hacker News</a>; <a href="https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers">VentureBeat</a>; <a href="https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning">Al Jazeera</a>; <a href="https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/">MacRumors</a>; <a href="https://www.csmonitor.com/Business/2026/1203/encryption-ai-nsa-math-security">CSMonitor</a>; <a href="https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research">Bitcoin Magazine (NYT report)</a>; <a href="https://finance.yahoo.com/technology/ai/articles/anthropic-soars-6-nsa-encryption-152417208.html">Yahoo Finance</a>; <a href="https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams">Bitsight</a></li>
+    <li>DeepSeek risk policy: <a href="https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues">Bloomberg</a>; <a href="https://www.pymnts.com/news/artificial-intelligence/2026/deepseek-may-halt-open-weight-release-of-frontier-models-over-cyber-risks/">PYMNTS</a>; <a href="https://qz.com/deepseek-open-source-limits-safety-policy-120326">Quartz</a>; <a href="https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026">CASRAI</a></li>
+    <li>White House accord deadline: <a href="https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/">AI Affairs</a>; <a href="https://urgent.news/2026/12/04/source-the-white-houses-ai-task-force-and-ai-companies-agreed-to-a">urgent.news (Semafor)</a>; <a href="https://fourweekmba.com/ai-trump-ai-task-force-sets-dec-31-auditor-deadline-for-6-labs/">FourWeekMBA</a></li>
+    <li>Huang testimony: <a href="https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony">NPR</a>; <a href="https://www.washingtonpost.com/technology/2026/12/03/jensen-huang-hearing-live-updates-nvidia-ceo-testify-before-senate-committee/">Washington Post</a>; <a href="https://abcnews.com/Politics/key-takeaways-jensen-huangs-heated-congressional-hearing/story?id=138644278">ABC News</a>; <a href="https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/">Tech Policy Press</a></li>
+    <li>Cognition: <a href="https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/">Unite.AI</a>; <a href="https://www.securities.io/cognition-raises-over-3-billion-at-a-78-billion-valuation/">Securities.io</a>; <a href="https://piqmarkets.com/story/cognition-raises-over-3b-at-78b-valuation-up-from-48b">PiQ</a></li>
+    <li>Pillowfort: <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">Google</a>; <a href="https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/">SiliconANGLE</a></li>
+  </ul>
+
+  <h4>Editorial notes</h4>
+  <ul>
+    <li>Direct page fetching was unavailable again, so facts come from search-indexed coverage cross-checked across outlets; quotes are as reported. We did not read the NSA advisory PDF itself, and summaries of its six actions differ slightly. No source images are embedded.</li>
+    <li>Timing: the NSA advisory is dated 2 December (some outlets say 1 December), inside yesterday’s window, but it was not covered yesterday and the industry statement, market moves and most analysis came on 3 December. It is labelled with its date.</li>
+    <li>The NYT report on an NSA request to pause research, and the FT report on what triggered the warning, reached us only through other outlets citing them.</li>
+    <li>This brief is written by an Anthropic model. Anthropic is one of eight signatories in the lead, is named in the NYT report, and is one of six companies in the White House accord story.</li>
+    <li>Left out: Senator Sanders calling AI a “national emergency” (speech on 2 December, no legal effect); FrontierCS 2, a Berkeley benchmark of agents improving published research code (paper from October, coverage this week); an interim trial of AI finding missed lung nodules on X-rays (primary source not found); Google’s MedGemma 2; Anthropic’s reported Nasdaq 100 inclusion (not confirmed by the index provider in our searches).</li>
+  </ul>
+  <p style="margin-top:16px">Previous edition: <a href="../2026-12-03/">Thursday 3 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>

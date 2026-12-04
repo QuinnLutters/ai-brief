@@ -427,5 +427,19 @@
    "Character.AI’s bankruptcy auction ends: a newly formed, fund-backed company wins the app and adult users’ chats, Disney takes a $20 million licence",
    "The EU’s ban on AI “nudification” apps now applies, with fines up to 7% of global turnover"
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "label": "Friday 4 December 2026",
+  "headline": "Eight tech giants back the NSA’s call to switch encryption now, after AI labs privately reported code-breaking discoveries nobody will describe",
+  "category": "Security & policy",
+  "minutes": 5,
+  "window_end": "2026-12-04T07:00+01:00",
+  "teasers": [
+   "DeepSeek says it will not release open weights of models at the frontier of risky abilities unless a safety review finds a margin",
+   "Six AI companies agree to set up safety teams and hire outside auditors by 31 December, under a White House accord with no penalties",
+   "In the Senate, Jensen Huang concedes for the first time that Nvidia chips are being smuggled into China",
+   "Google’s Pillowfort lets you pause a game you’re building and draw your changes on the screen"
+  ]
  }
 ]
