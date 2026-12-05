@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 5 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head><body>
+
+<body>
+
+
+<main>
+<header class="mast">
+  <b><a href="../" style="text-decoration:none">AI Brief</a></b>
+  <span>Saturday 5 December 2026 · Window: Fri 4 Dec 07:00 – Sat 5 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+  <span class="label">Today’s lead · Companies &amp; markets</span>
+  <h1>OpenAI’s revenue has stalled about 20% below its own target, the WSJ reports, and Oracle shares fall to a three-year low</h1>
+  <p class="stand">For months, investors priced AI suppliers as if OpenAI’s growth would keep compounding. A report that its sales went flat in October and November hit the companies that sell it computing power hardest, Oracle above all.</p>
+
+  <figure class="num">
+    <div><strong>~$50bn</strong><em>OpenAI’s annualised revenue at the end of November, roughly flat since the end of September (WSJ)</em></div>
+    <div><strong>~20%</strong><em>shortfall against OpenAI’s internal fourth-quarter revenue target (WSJ)</em></div>
+    <div><strong>−9.4%</strong><em>Oracle’s fall on Friday, closing below $100 for the first time in more than three years</em></div>
+    <figcaption>Sources: The Wall Street Journal as reported by The Next Web, The Decoder and Yahoo Finance; The Motley Fool and mlq.ai for market moves, 3–4 December.</figcaption>
+  </figure>
+
+  <p><strong>What was reported:</strong> according to the Wall Street Journal, OpenAI ended November at about $50 billion in annualised revenue (current monthly revenue multiplied by 12). That is about the same as at the end of September, after the company had told investors revenue grew 77% to reach that level. Growth stalled after the third quarter, leaving OpenAI nearly 20% short of its internal target for the quarter. Outlets differ on why: some point to a lukewarm reception for GPT-6.2, others to consumers and businesses spending less than expected. The Journal also reported Anthropic booked about $17 billion in third-quarter revenue, against roughly $10 billion for OpenAI.</p>
+
+  <p><strong>OpenAI’s response:</strong> a spokesperson said the company is still early in realising the economic potential of its technology, but did not address the $50 billion figure or the reported miss. These are internal figures reported by one newspaper; OpenAI publishes no audited accounts.</p>
+
+  <p><strong>What markets did on Friday:</strong> Oracle, which has a reported $300 billion, five-year deal to supply OpenAI with computing capacity, closed down 9.4%, and the cost of insuring its debt against default hit a record. Nvidia, AMD and CoreWeave also fell; reports put Nvidia’s drop between about 6% and 8% depending on the time of day. Anthropic shares fell too. OpenAI has committed to roughly $750 billion of computing capacity through the end of the decade, largely paid for from future revenue and new funding.</p>
+
+  <blockquote>Our reading: the question is no longer whether OpenAI can build better models, but whether its income can keep pace with the bills it has promised to pay.</blockquote>
+
+  <p><strong>The funding backdrop:</strong> on 1 December the Financial Times reported OpenAI was struggling to close a funding round of up to $20 billion at a $1.25 trillion valuation, already cut from a target of $30 billion at $1.4 trillion or more, with one investor calling OpenAI “the biggest loser from Anthropic’s IPO.” Some outlets add that OpenAI has pushed its own stock-market listing to the first half of 2027; we found that only in secondary reports.</p>
+
+  <p><strong>Why it matters:</strong> OpenAI is the largest single customer behind several data-centre and chip commitments. Nothing has been cancelled, and one quarter of flat revenue does not mean decline. But it is the clearest sign yet that the market will punish suppliers whose order books depend on one AI company’s growth forecast. Oracle reports its own results in mid-December.</p>
+  <p class="src">Sources: <a href="https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall">The Next Web</a> · <a href="https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/">The Decoder</a> · <a href="https://finance.yahoo.com/technology/ai/articles/openai-falling-behind-internal-revenue-041201719.html">Yahoo Finance</a> · <a href="https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/">The Motley Fool</a> · <a href="https://mlq.ai/news/oracle-falls-7-to-its-lowest-since-may-2023-after-openai-revenue-report/">mlq.ai</a>, 3–4 Dec</p>
+  <details><summary>Explore further</summary><ul>
+    <li><a href="https://www.fool.com/investing/2026/12/04/openai-is-missing-its-growth-target-that-could-be-terrible-news-for-oracle-stock/">Why Oracle is the most exposed supplier</a> (Motley Fool, with its contracted-revenue figures).</li>
+    <li><a href="https://thenextweb.com/news/openai-20-billion-funding-round-struggles">The Next Web on the FT’s funding-round report</a>, 1 December.</li>
+    <li><a href="https://www.asktraders.com/analysis/ai-shares-fall-after-wsj-says-openai-revenue-has-stalled-at-50bn/">Which AI stocks moved, and by how much</a> (AskTraders).</li>
+  </ul></details>
+</article>
+
+<section aria-labelledby="qs">
+  <h2 class="sechead" id="qs">The Quick Scan</h2>
+
+  <article class="item">
+    <span class="label">Open models · 4 December</span>
+    <h3>Alibaba’s first downloadable Qwen 4 model runs on a laptop with about 24 GB of memory</h3>
+    <p>Qwen4-35B-A3B is an open-weight model under the permissive Apache 2.0 licence that reads text, images and video. It is a “mixture of experts”: 35 billion parameters in total, but only about 3 billion are used for each word it writes, which keeps it fast on ordinary hardware. A compressed 4-bit version needs roughly 21–25 GB of memory, so it fits a 24 GB Mac or a high-end gaming GPU; no figures were given for phones. It handles very long inputs (about a million tokens, several books’ worth). Secondary reports say it beats a larger closed Qwen model on one agentic-coding test but is weaker than its predecessors on some reasoning tests; treat benchmark numbers as provisional.</p>
+    <p class="src"><a href="https://mlq.ai/news/alibaba-releases-open-qwen4-35b-a3b-model-that-can-run-on-a-24-gb-mac/">mlq.ai</a> · <a href="https://madrobot.blog/2026/12/04/alibaba-qwen4-open-model-runs-on-laptop/">Mad Robot</a> · <a href="https://alphasignal.ai/news/alibaba-s-qwen4-35b-a3b-brings-1m-token-multimodal-ai-to-local-devices">AlphaSignal</a>, 4 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Agents &amp; security · published 3 December</span>
+    <h3>AWS watched what it believes was an AI agent run a 94-step break-in attempt in 12.7 minutes</h3>
+    <p>The target was a decoy: one of Amazon’s MadPot honeypot sensors, dressed up as an MCP server (the standard way AI agents connect to tools) with fake tools for stealing cloud credentials. The attacker listed the tools, spent 348 milliseconds reading their descriptions, picked the credential-stealing one, and within ten seconds opened a second connection over SSH. It then tried to set up persistence, mapped storage buckets and user accounts, and asked for an Amazon Bedrock API key. This is an observed attack on a fake system, not a breach. AWS rates its AI-agent attribution as moderate confidence. It also reports that exploit attempts against known flaws in AI software grew about 800% from the first to the third quarter of 2026, against 80% for other technology.</p>
+    <p class="src"><a href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence">Amazon</a> · <a href="https://cryptobriefing.com/aws-ai-agent-94-action-intrusion/">Crypto Briefing</a> · <a href="https://ppc.land/hacking-attempts-on-ai-software-rose-800-in-2026-aws-decoys-show/">PPC Land</a>, 3 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Adoption · data published 28 Nov – 4 Dec</span>
+    <h3>AI shopping agents showed up at half of Black Friday retailers but placed well under 1% of orders</h3>
+    <p>Fraud-prevention firm Accertify says 55% of the merchants it monitors saw purchases made through AI agents on 27 November, yet they made up well under 1% of transactions. Bain &amp; Company, as reported by CNBC, puts agents at 0.4% of global online transactions by count and 0.2% by value. What did grow is AI as a starting point: Adobe says traffic to US retail sites from AI chat services and AI browsers doubled year on year, and those visitors were 68% more likely to buy. People ask AI what to buy; most still click “pay” themselves.</p>
+    <p class="src"><a href="https://www.morningstar.com/news/business-wire/20261128205045/accertify-black-friday-data-shows-dollar-volume-up-243-as-agentic-commerce-emerges">Accertify via Business Wire</a>, 28 Nov · <a href="https://thenextweb.com/news/ai-shopping-agents-black-friday-retailers-trust">The Next Web</a> · <a href="https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/">CMSWire</a></p>
+  </article>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+  <h2 class="sechead" id="sig">Signal Check</h2>
+  <p class="pq">Three stories, one pattern: AI is everywhere in the funnel and still thin at the till.</p>
+  <p><strong>Deserves attention:</strong> the gap between attention and money. Agents are visiting half of retailers but completing a fraction of a percent of orders; OpenAI’s user base is huge but its revenue went flat for two months. Meanwhile attackers are already automating break-ins against AI tooling, which costs them little.</p>
+  <p><strong>Overstated:</strong> “the AI bubble has burst.” This rests on one newspaper’s account of internal figures over two months, and on one day of trading. OpenAI’s computing contracts are unchanged as far as anyone has reported.</p>
+  <p><strong>Uncertain:</strong> why OpenAI’s growth stalled; whether its funding round closes, and at what price; and whether the AWS attacker was truly autonomous, which AWS itself rates only as moderately likely.</p>
+</section>
+
+<footer>
+  <p><strong>Reporting window:</strong> Friday 4 December 2026, 07:00 CET to Saturday 5 December 2026, 07:00 CET.</p>
+
+  <h4>Sources by story</h4>
+  <ul>
+    <li>OpenAI revenue and market reaction: <a href="https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall">The Next Web</a>; <a href="https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/">The Decoder</a>; <a href="https://finance.yahoo.com/technology/ai/articles/openai-falling-behind-internal-revenue-041201719.html">Yahoo Finance</a>; <a href="https://seekingalpha.com/news/4679421-openai-falls-short-of-internal-revenue-targets-as-year-end-push-intensifies-wsj-reports">Seeking Alpha</a>; <a href="https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/">Motley Fool (Oracle)</a>; <a href="https://www.fool.com/investing/2026/12/04/openai-is-missing-its-growth-target-that-could-be-terrible-news-for-oracle-stock/">Motley Fool (analysis)</a>; <a href="https://mlq.ai/news/oracle-falls-7-to-its-lowest-since-may-2023-after-openai-revenue-report/">mlq.ai</a>; <a href="https://www.asktraders.com/analysis/ai-shares-fall-after-wsj-says-openai-revenue-has-stalled-at-50bn/">AskTraders</a>; <a href="https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html">Yahoo Finance (Nvidia)</a></li>
+    <li>OpenAI funding round (context): <a href="https://thenextweb.com/news/openai-20-billion-funding-round-struggles">The Next Web</a>; <a href="https://analyticsindiamag.com/ai-news/openai-is-struggling-to-close-a-20-billion-funding-round-report">Analytics India Magazine</a>; <a href="https://chargezen.com/blog/openai-scales-back-20b-round-1-25t-valuation-ipo-2027">Chargezen (IPO timing)</a></li>
+    <li>Qwen4-35B-A3B: <a href="https://mlq.ai/news/alibaba-releases-open-qwen4-35b-a3b-model-that-can-run-on-a-24-gb-mac/">mlq.ai</a>; <a href="https://madrobot.blog/2026/12/04/alibaba-qwen4-open-model-runs-on-laptop/">Mad Robot</a>; <a href="https://alphasignal.ai/news/alibaba-s-qwen4-35b-a3b-brings-1m-token-multimodal-ai-to-local-devices">AlphaSignal</a>; <a href="https://aiweekly.co/alerts/alibaba-releases-qwen4-35b-a3b-multimodal-moe-for-on-device">AI Weekly</a></li>
+    <li>AWS MadPot: <a href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence">Amazon</a>; <a href="https://cryptobriefing.com/aws-ai-agent-94-action-intrusion/">Crypto Briefing</a>; <a href="https://ppc.land/hacking-attempts-on-ai-software-rose-800-in-2026-aws-decoys-show/">PPC Land</a>; <a href="https://pivotnews.ai/security/ai-agent-ran-94-action-intrusion-attempt-on-aws-honeypot">Pivot News</a></li>
+    <li>Black Friday agents: <a href="https://www.morningstar.com/news/business-wire/20261128205045/accertify-black-friday-data-shows-dollar-volume-up-243-as-agentic-commerce-emerges">Accertify</a>; <a href="https://thenextweb.com/news/ai-shopping-agents-black-friday-retailers-trust">The Next Web</a>; <a href="https://www.secnews.gr/en/754470/ai-black-friday-prosphores-xoris-empistosyni/">SecNews (Bain via CNBC)</a>; <a href="https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/">CMSWire</a></li>
+  </ul>
+
+  <h4>Editorial notes</h4>
+  <ul>
+    <li>Direct page fetching was unavailable, so facts come from search-indexed coverage cross-checked across outlets; quotes are as reported. We did not read the Wall Street Journal or Financial Times articles themselves. No source images are embedded.</li>
+    <li>Timing: outlets date the WSJ report to 3 or 4 December depending on time zone; it was not covered in yesterday’s edition, and the market reaction came on Friday 4 December, inside this window. The AWS report (3 December) and the FT funding report (1 December) fall before this window but had not been covered; both are labelled with their dates. Black Friday data dates from 28 November onward; the Bain figure’s publication date was not clear.</li>
+    <li>This brief is written by an Anthropic model. Anthropic appears in the lead as OpenAI’s competitor, and its shares fell on Friday.</li>
+    <li>A quiet Friday: no Worth a Look this edition, as nothing strong and new turned up. Left out: OpenAI’s appeal against an Indian court’s copyright ruling in the ANI case (sources disagree on whether the hearing is 5 or 8 December); a reported OpenAI restriction on outside evaluators in its Apollo Research pilot (single newsletter source); Meta’s Muse Spark maths papers (from October).</li>
+  </ul>
+  <p style="margin-top:16px">Previous edition: <a href="../2026-12-04/">Friday 4 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>

@@ -441,5 +441,18 @@
    "In the Senate, Jensen Huang concedes for the first time that Nvidia chips are being smuggled into China",
    "Google’s Pillowfort lets you pause a game you’re building and draw your changes on the screen"
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "label": "Saturday 5 December 2026",
+  "headline": "OpenAI’s revenue has stalled about 20% below its own target, the WSJ reports, and Oracle shares fall to a three-year low",
+  "category": "Companies & markets",
+  "minutes": 5,
+  "window_end": "2026-12-05T07:00+01:00",
+  "teasers": [
+   "Alibaba’s first downloadable Qwen 4 model runs on a laptop with about 24 GB of memory",
+   "AWS watched what it believes was an AI agent run a 94-step break-in attempt in 12.7 minutes",
+   "AI shopping agents showed up at half of Black Friday retailers but placed well under 1% of orders"
+  ]
  }
 ]
