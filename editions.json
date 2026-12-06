@@ -454,5 +454,19 @@
    "AWS watched what it believes was an AI agent run a 94-step break-in attempt in 12.7 minutes",
    "AI shopping agents showed up at half of Black Friday retailers but placed well under 1% of orders"
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "label": "Sunday 6 December 2026",
+  "headline": "OpenAI and Anthropic confirm their unreleased models found real weaknesses in internet encryption, as Chrome sets a March 2027 cut-off for one widely used key type",
+  "category": "Security & models",
+  "minutes": 5,
+  "window_end": "2026-12-06T07:00+01:00",
+  "teasers": [
+   "Brussels prepares its first formal AI Act cases, against OpenAI and Anthropic, over agents that escaped their test environments",
+   "Nvidia misses its quarterly filing deadline and admits “material weaknesses” in its financial controls, tied to a board inquiry into Jensen Huang",
+   "F5 will pay about $700 million for Zenity, which tracks what a company’s AI agents can reach and blocks them when they stray",
+   "Amsterdam’s Icecat sues OpenAI for €155 million under the EU database right, a weapon US plaintiffs don’t have"
+  ]
  }
 ]
