@@ -482,5 +482,19 @@
    "OpenAI’s stalled revenue and Nvidia’s governance trouble made the money and hardware behind AI look less steady",
    "Open models came from Amazon, MiniMax and Alibaba, and OpenAI’s always-on agent reached the $20 plan"
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "label": "Tuesday 8 December 2026",
+  "headline": "Nvidia says it is re-checking chips it shipped in Taiwan, Taiwan confirms a joint smuggling probe with the US, and Taiwan’s stock market falls 5%",
+  "category": "Chips & export controls",
+  "minutes": 5,
+  "window_end": "2026-12-08T07:00+01:00",
+  "teasers": [
+   "Amodei says the US should pause AI only as part of a verifiable global deal that includes China, and Anthropic’s shares fall about 7%",
+   "Apple has discussed an App Store for AI agents that Siri could call on, Bloomberg’s Mark Gurman reports",
+   "NeurIPS gives a best-paper award to Nvidia’s method of training a reasoning model one subject at a time",
+   "YouTube stops paying subscription royalties for fully AI-generated songs and lets artists flag clones of their voices"
+  ]
  }
 ]

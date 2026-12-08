@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 8 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+
+<main>
+<header class="mast">
+  <b><a href="../" style="text-decoration:none">AI Brief</a></b>
+  <span>Tuesday 8 December 2026 · Window: Mon 7 Dec 07:00 – Tue 8 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+  <span class="label">Today’s lead · Chips &amp; export controls</span>
+  <h1>Nvidia says it is re-checking chips it shipped in Taiwan, Taiwan confirms a joint smuggling probe with the US, and Taiwan’s stock market falls 5%</h1>
+  <p class="stand">Monday was the first trading day after Nvidia said it was re-checking some of its own shipments for export-rule compliance. The chip-smuggling story has moved from middlemen to the factories where AI servers are built.</p>
+
+  <figure class="num">
+    <div><strong>−5.1%</strong><em>Taiwan’s Taiex index at Monday’s close (38,886), with TSMC down 5.3% and Hon Hai about 4%</em></div>
+    <div><strong>≈ −6%</strong><em>Nvidia shares on Monday (reported closes range from −5.7% to −7.8%)</em></div>
+    <div><strong>−1.5%</strong><em>Nasdaq Composite, which closed at its lowest level since late November</em></div>
+    <figcaption>Sources: Focus Taiwan figures via mlq.ai and Le Private Banker; Motley Fool and Yahoo Finance market wraps, 7 December.</figcaption>
+  </figure>
+
+  <p><strong>What happened:</strong> In a late-filing notice after Friday’s US close, Nvidia said it is “re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations”, and what that means for its accounts. It did not say which shipments, how many, or what it expects to find. Late on Sunday, Taiwan time, Taiwan’s economy ministry said it is working with US authorities on possible illegal transshipment (routing goods through another country to hide where they end up) of AI servers to China, and that several cases are already under judicial investigation. Bloomberg had earlier traced a server rack in Chinese filings, by serial number, to Taiwan’s Gigabyte, which says it sold it to a Malaysian customer.</p>
+
+  <blockquote>Our reading: investors are pricing in tighter controls and slower deliveries. Nobody has yet found that Nvidia broke the rules.</blockquote>
+
+  <p><strong>Why it matters:</strong> Most of the world’s AI servers are assembled in Taiwan, and tech makes up more than 70% of its stock index. Smuggling cases have so far focused on intermediaries; now the chipmaker itself is checking its own shipments and tying that to its financial reporting. Taiwan does not yet treat exporting AI chips to China as a crime in itself. In October it said it would add AI servers and advanced chips to its export-control list, with no date given.</p>
+
+  <p><strong>Next:</strong> Nvidia’s delayed quarterly report, due by about 9 December; Broadcom’s results the same evening; and Huang’s closed session with the House Intelligence Committee on 10 December.</p>
+  <p class="src">Sources: <a href="https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794">Reuters via Investing.com</a> · <a href="https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960">Taipei Times</a>, 6–7 Dec · <a href="https://mlq.ai/news/taiwans-taiex-falls-4-as-tsmc-drops-in-first-session-since-nvidia-filing/">mlq.ai</a> · <a href="https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/">Motley Fool</a>, 7 Dec · <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm">Nvidia NT 10-Q</a></p>
+  <details><summary>Explore further</summary><ul>
+    <li><a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm">Nvidia’s late-filing notice</a> on SEC EDGAR, the primary source for the shipment review.</li>
+    <li><a href="https://www.thestandard.com.hk/finance/article/350017/Taiwans-Gigabyte-traces-banned-Nvidia-chips-reportedly-in-China-to-Malaysian-customer">How Gigabyte traced the rack</a> found in China to a Malaysian customer (The Standard).</li>
+    <li><a href="https://www.usnews.com/news/politics/articles/2026-12-04/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10">Huang’s 10 December House Intelligence appearance</a> (Reuters via US News).</li>
+    <li><a href="https://forkast.news/taiwan-moves-to-criminalize-ai-chip-smuggling-to-china-under-foreign-trade-act/">Taiwan’s plan to make AI chip smuggling a crime</a> under its Foreign Trade Act (Forkast).</li>
+  </ul></details>
+</article>
+
+<section aria-labelledby="qs">
+  <h2 class="sechead" id="qs">The Quick Scan</h2>
+
+  <article class="item">
+    <span class="label">Frontier policy · posted Sunday 6 December (US time)</span>
+    <h3>Amodei says the US should pause AI only as part of a verifiable global deal that includes China, and Anthropic’s shares fall about 7%</h3>
+    <p>Replying on X to a question about his 30 November essay, Anthropic’s CEO wrote that a pause would only be worth it if “truly global, verifiable” and including China, odds he called “very low … but we should try”. More realistic, he argued, is a “global slowdown”: regulation in democracies, chip export controls, curbs on distillation (training a model on another’s outputs) and stronger lab security, which could buy “an extra year or two” for safety work. Anthropic’s shares fell 6–8% during Monday’s session. Our reading: a clarification, not a new position, but investors now trade on a CEO’s safety statements.</p>
+    <p class="src"><a href="https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins">Bloomberg</a> · <a href="https://www.yahoo.com/news/politics/articles/anthropic-ceo-amodei-calls-global-044046312.html">Reuters via Yahoo</a> · <a href="https://www.fool.com/investing/2026/12/07/why-anthropic-stock-was-down-today/">Motley Fool</a>, 7 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Platforms &amp; agents · reported 6 December · not announced</span>
+    <h3>Apple has discussed an App Store for AI agents that Siri could call on, Bloomberg’s Mark Gurman reports</h3>
+    <p>In one scenario from Gurman’s Sunday newsletter, installing an app would also install its agent, much as iMessage extensions arrive today, and Siri could hand tasks to it. The risk for Apple: agents that skip app screens could undercut an App Store business worth over $20 billion a year. Apple has not commented; there is no decision or timeline. For interface designers, an app’s value would sit in what its agent can do, not what its screens show.</p>
+    <p class="src"><a href="https://www.itechpost.com/articles/237975/20261207/apple-may-open-its-app-store-third-party-ai-agents-expanded-siri-integration.htm">iTech Post</a> · <a href="https://www.techbuzz.ai/articles/apple-eyes-dedicated-ai-agent-app-store-as-siri-goes-agentic">TechBuzz</a>, 6–7 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Research · announced 7 December</span>
+    <h3>NeurIPS gives a best-paper award to Nvidia’s method of training a reasoning model one subject at a time</h3>
+    <p>At NeurIPS, the largest AI research conference, in Sydney this week, “Nemotron-Cascade” won a main-track best-paper award. Instead of mixing maths, code and instruction tasks in one reinforcement-learning run, it trains them in sequence, one subject per stage, which the authors say keeps earlier skills intact. Nvidia says its 14-billion-parameter model beats DeepSeek’s 671-billion R1 on a coding benchmark (its own figures). The paper dates from December 2025; models and training data are open.</p>
+    <p class="src"><a href="https://arxiv.org/abs/2512.13607">arXiv paper</a> · <a href="https://research.nvidia.com/labs/nemotron/nemotron-cascade">Nvidia Research</a> · <a href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/">Latent Space</a>, 7 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Creative industries · announced 4 December · new to this brief</span>
+    <h3>YouTube stops paying subscription royalties for fully AI-generated songs and lets artists flag clones of their voices</h3>
+    <p>Subscription money from YouTube Music and Premium will now go only to music that isn’t “fully AI”. AI music isn’t banned, AI-assisted songs still get paid, and YouTube told Billboard fully AI tracks can still earn from ads. It hasn’t said how it will decide what counts as “fully AI”, or how much money is involved. A new opt-in tool lets artists report AI copies of their singing voice. The major labels back the change.</p>
+    <p class="src"><a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/">YouTube blog</a> · <a href="https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/">Music Business Worldwide</a>, 4 Dec</p>
+  </article>
+</section>
+
+<section aria-labelledby="wal">
+  <h2 class="sechead" id="wal">Worth a Look</h2>
+  <div class="wal">
+    <span class="label">Reasoning benchmark · announced 4 December · new to this brief</span>
+    <h3>A solo entrant scored 91% on the ARC-AGI-2 puzzles under strict computing limits, the first time the benchmark’s grand prize has been won</h3>
+    <p>ARC puzzles are small coloured grids: from two or three before-and-after examples you work out the rule (“fill every enclosed shape”) and apply it to a new grid. People find them easy; AI long didn’t, and last year’s best score was 24%. This year Yi-Chia Chen (“Fields Model”) scored 91.25% on the hidden test, and three more teams cleared 85%, all on Kaggle’s limited hardware with no internet, all open-sourced. The organisers credit “symbolic modelling”: building explicit rules or programs instead of relying on a network’s intuition. Why look: the puzzles are fun to try on arcprize.org, and the write-up shows clever search, not bigger models, beating a famous test of AI’s limits. The harder, interactive ARC-AGI-3 prize is still unclaimed.</p>
+    <p class="src"><a href="https://arcprize.org/blog/arc-prize-2026-results-analysis">ARC Prize results and analysis</a> · <a href="https://arcprize.org/competitions/2026">ARC Prize 2026</a>, 4 Dec</p>
+  </div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+  <h2 class="sechead" id="sig">Signal Check</h2>
+  <p class="pq">Monday’s sell-off was about uncertainty, not evidence: nobody has said what Nvidia’s shipment review has found.</p>
+  <p><strong>Deserves attention:</strong> export controls now reach the factories that build AI servers, with Nvidia tying a compliance review to its accounts and Taiwan investigating alongside the US.</p>
+  <p><strong>Overstated:</strong> “Anthropic wants to pause AI.” Amodei backed only a global, verifiable pause he himself calls unlikely. And “ARC is solved, so AGI is near”: the harder successor test remains unbeaten.</p>
+  <p><strong>Uncertain:</strong> how many shipments Nvidia’s review covers and whether it changes reported revenue; whether Apple’s agent store gets beyond internal talks; and how YouTube will decide what counts as “fully AI”.</p>
+</section>
+
+<footer>
+  <p><strong>Reporting window:</strong> Monday 7 December 2026, 07:00 CET to Tuesday 8 December 2026, 07:00 CET.</p>
+
+  <h4>Sources by story</h4>
+  <ul>
+    <li>Nvidia, Taiwan and markets: <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm">Nvidia NT 10-Q (SEC)</a>; <a href="https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794">Reuters via Investing.com</a>; <a href="https://www.newstribune.com/news/2026/dec/07/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china/">News Tribune</a>; <a href="https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960">Taipei Times</a>; <a href="https://mlq.ai/news/taiwans-taiex-falls-4-as-tsmc-drops-in-first-session-since-nvidia-filing/">mlq.ai</a>; <a href="https://leprivatebanker.com/2026/12/07/taiwans-taiex-sinks-5-07-to-its-session-low-as-nvidia-reviews-chip-shipments-on-the-island-with-tsmc-down-5-3/">Le Private Banker</a>; <a href="https://finance.yahoo.com/markets/stocks/articles/tsmc-falls-4-nvidia-taiwan-151949339.html">Yahoo Finance (TSMC)</a>; <a href="https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/">Motley Fool</a>; <a href="https://www.thestandard.com.hk/finance/article/350017/Taiwans-Gigabyte-traces-banned-Nvidia-chips-reportedly-in-China-to-Malaysian-customer">The Standard</a>; <a href="https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/">StockAnalysis</a>; <a href="https://www.usnews.com/news/politics/articles/2026-12-04/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10">US News</a>; <a href="https://forkast.news/taiwan-moves-to-criminalize-ai-chip-smuggling-to-china-under-foreign-trade-act/">Forkast</a>; <a href="https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001">Investing.com (Broadcom date)</a></li>
+    <li>Amodei and Anthropic shares: <a href="https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins">Bloomberg</a>; <a href="https://www.yahoo.com/news/politics/articles/anthropic-ceo-amodei-calls-global-044046312.html">Reuters via Yahoo</a>; <a href="https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition">Fox Business</a>; <a href="https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910">Investing.com</a>; <a href="https://www.fool.com/investing/2026/12/07/why-anthropic-stock-was-down-today/">Motley Fool</a>; <a href="https://www.benzinga.com/trading-ideas/movers/26/12/63921195/anthropic-stock-falls-monday-whats-happening">Benzinga</a></li>
+    <li>Apple agent store: <a href="https://www.itechpost.com/articles/237975/20261207/apple-may-open-its-app-store-third-party-ai-agents-expanded-siri-integration.htm">iTech Post</a>; <a href="https://www.techbuzz.ai/articles/apple-eyes-dedicated-ai-agent-app-store-as-siri-goes-agentic">TechBuzz</a>; <a href="https://www.archyde.com/apple-debates-app-store-for-ai-agents-to-enter-agentic-era-gurman-reports/">Archyde</a></li>
+    <li>NeurIPS best paper: <a href="https://arxiv.org/abs/2512.13607">arXiv</a>; <a href="https://research.nvidia.com/labs/nemotron/nemotron-cascade">Nvidia Research</a>; <a href="https://x.com/NVIDIAAI/status/2130062707747614722">NVIDIA AI on X</a>; <a href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/">Latent Space</a></li>
+    <li>YouTube AI music: <a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/">YouTube</a>; <a href="https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/">Music Business Worldwide</a>; <a href="https://ppc.land/fully-ai-songs-lose-their-cut-of-youtube-subscription-money/">PPC Land</a></li>
+    <li>ARC Prize: <a href="https://arcprize.org/blog/arc-prize-2026-results-analysis">ARC Prize analysis</a>; <a href="https://arcprize.org/competitions/2026">ARC Prize 2026</a>; <a href="https://x.com/arcprize/status/2128934871607214359">ARC Prize on X</a></li>
+  </ul>
+
+  <h4>Editorial notes</h4>
+  <ul>
+    <li>We couldn’t open source pages directly again, so these facts come from search-indexed coverage, checked across outlets where possible. Quotes are as reported. We did not read Bloomberg’s or Gurman’s articles in full. Figures for Nvidia’s Monday close differ between outlets (−5.7% to −7.8%), so the key-figure block gives a range. No source images are embedded.</li>
+    <li>Timing: Monday’s market moves, the NeurIPS award and the Reuters report of Taiwan’s statement fall inside this window. Taiwan’s statement (late 6 December, Taiwan time), Amodei’s post (Sunday 6 December, US time) and Gurman’s report (6 December) came out shortly before it, after or around the end of the previous window, and had not been covered here. YouTube’s change and the ARC Prize results (both 4 December) had been missed by earlier editions and are labelled “new to this brief”.</li>
+    <li>This brief is written by an Anthropic model, and Anthropic features in one Quick Scan item. We report its CEO’s statements as his claims.</li>
+    <li>Quiet category: we found no new, confirmed agent-security incident or advisory in this window. Left out: Meta Muse data mix-ups and the Alibaba Cloud CLI prompt injection (both from November or early December and partly covered before); Samsung’s reported $15 billion talks for Modexus (still unsigned, 4 December); a reported $10 billion Blue Origin deal with OpenAI and Nvidia, and an AMD purchase of Robotec.ai (neither could be confirmed).</li>
+  </ul>
+  <p style="margin-top:16px">Previous edition: <a href="../2026-12-07/">Monday 7 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>
