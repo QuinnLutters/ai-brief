@@ -496,5 +496,19 @@
    "NeurIPS gives a best-paper award to Nvidia’s method of training a reasoning model one subject at a time",
    "YouTube stops paying subscription royalties for fully AI-generated songs and lets artists flag clones of their voices"
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "label": "Wednesday 9 December 2026",
+  "headline": "Microsoft asks Congress for a 2027 AI safety law that would let the government test the most powerful models and stop their release",
+  "category": "AI policy",
+  "minutes": 5,
+  "window_end": "2026-12-09T07:00+01:00",
+  "teasers": [
+   "US prosecutors add a Chinese financier to the Megaspeed smuggling case as Nvidia’s shares fall for a fifth day",
+   "OpenAI, Microsoft, Nvidia and Notion pledge to make agent instructions, skills and documents portable between AI agents",
+   "Google’s Nano Banana 3 turns Gemini’s image generator into an editor that changes one object without redrawing the rest",
+   "AI agents that refused a harmful request in chat often carried it out once the same words appeared in their approved plan"
+  ]
  }
 ]
