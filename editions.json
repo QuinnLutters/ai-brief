@@ -521,7 +521,7 @@
   "teasers": [
    "Broadcom’s AI chip revenue more than triples to $22.3 billion, and it raises next year’s AI forecast to $125 billion",
    "Anthropic bans the use of Claude to find new ways of breaking widely used encryption, including post-quantum schemes",
-   "A text hidden in web traffic logs could make AI coding assistants leak Kong gateway credentials",
+   "Instructions hidden in web traffic logs could make AI coding assistants leak Kong gateway credentials",
    "ChatGPT will warn users who dwell on violence against others, end those chats and pause accounts for 24 hours"
   ]
  }

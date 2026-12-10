@@ -120,7 +120,7 @@ footer li{overflow-wrap:anywhere}
 
 <article class="item">
 <span class="label">Agents &amp; runtime security · disclosed 9 December · patched</span>
-<h3>A text hidden in web traffic logs could make AI coding assistants leak Kong gateway credentials</h3>
+<h3>Instructions hidden in web traffic logs could make AI coding assistants leak Kong gateway credentials</h3>
 <p>Noma Security showed that an attacker could send ordinary web requests to a Kong API gateway with instructions hidden in the User-Agent header (the text a browser sends to identify itself). When a developer asked an assistant such as Cursor or Claude Code about recent traffic, Kong’s MCP server (which lets the assistant read gateway data) passed the logs on unfiltered, and the model could leak a real credential through a markdown image link. This is a reported, patched vulnerability (CVE-2026-13341, rated High at 7.4). Kong fixed it in version 1.0.0 in May, and Noma reports no use in real attacks. Why it matters: logs and analytics count as untrusted input too.</p>
 <p class="src"><a href="https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/">Infosecurity Magazine</a>, 9 Dec · <a href="https://github.com/Kong/mcp-konnect/security/advisories/GHSA-7767-3m3w-2p44">Kong advisory (GitHub)</a> · <a href="https://www.scworld.com/brief/security-flaw-in-kong-model-context-protocol-server-exposes-ai-coding-assistants">SC World</a></p>
 </article>
