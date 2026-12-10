@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 10 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Thursday 10 December 2026 · Window: Wed 9 Dec 07:00 – Thu 10 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Chips &amp; governance</span>
+<h1>Nvidia files its late quarterly report with no restatement, and a filing the same hour says Jensen Huang resigned in November for breaking company rules</h1>
+<p class="stand">The paperwork that held Nvidia’s shares down for a week arrived about 49 minutes before the deadline. The numbers stand. The company’s internal controls, and its chief executive, are still under investigation.</p>
+
+<figure class="num">
+<div><strong>0</strong><em>restatements: Nvidia says the control failures did not misstate its past financial statements</em></div>
+<div><strong>$1</strong><em>Huang’s base salary through fiscal 2028, with no cash bonus, after his reinstatement as CEO</em></div>
+<div><strong>~$189m</strong><em>unvested stock awards Huang forfeits, valued at the 11 November closing price</em></div>
+<figcaption>Source: Nvidia 10-Q and 8-K filed 9 December, as reported by Yahoo Finance, Investing.com, Benzinga and BusinessToday.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> On Wednesday evening (US time) Nvidia filed its 10-Q, the quarterly report US companies owe the Securities and Exchange Commission, after a delay notice on 4 December. It confirms the figures published on 17 November, with no restatement. But Nvidia says its internal controls over financial reporting were not effective, and that the auditor PwC’s earlier sign-off on those controls “should no longer be relied upon”.</p>
+
+<p>A separate 8-K (a filing for major corporate events) gives the first official reason for Huang’s exit last month: he “resigned on November 11, 2026 due to his violations of the Company’s Code of Conduct and Conflict of Interest Policy.” The board reinstated him on 23 November. The filing does not say what he did.</p>
+
+<blockquote>Our reading: the accounts are fine; the governance is not. That is a better outcome than investors feared, but not a clean one.</blockquote>
+
+<p><strong>Why it matters:</strong> Nvidia sells most of the chips the AI industry runs on. The 10-Q also adds legal exposure: according to coverage, it discloses a grand jury subpoena from federal prosecutors in Northern California, issued in December 2025, about Megaspeed, the Singapore customer at the centre of this week’s chip-smuggling charges. Nvidia says export-control fines are “reasonably possible and could be material”, that it will self-report any violations it finds, and that it faces multiple securities lawsuits (Benzinga counts eight).</p>
+
+<p><strong>Market:</strong> shares swung in after-hours trading and ended slightly higher, by about 1% according to Investing.com.</p>
+<p class="src">Sources: <a href="https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html">Yahoo Finance</a> · <a href="https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580">Investing.com</a> · <a href="https://www.benzinga.com/markets/tech/26/12/64020513/nvidias-delayed-10-q-is-in-control-lapses-eight-lawsuits-1-ceo-salary-and-more">Benzinga</a> · <a href="https://investinglive.com/stocks/nvidia-s-10-q-signals-the-huang-investigations-are-only-beginning-with-a-new-subpoena/">investinglive</a>, 9 Dec</p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm">The 10-Q on SEC EDGAR</a>, the primary source for the control and legal disclosures.</li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm">The 8-K on Huang’s pay and resignation</a>.</li>
+<li><a href="https://www.cestriancapitalresearch.com/nvidia-nvda-late-10-q-no-restatement-controls-not-effective/">Cestrian’s walk-through</a> of what “no restatement, controls not effective” means.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">AI chips · reported 9 December</span>
+<h3>Broadcom’s AI chip revenue more than triples to $22.3 billion, and it raises next year’s AI forecast to $125 billion</h3>
+<p>Broadcom designs custom AI chips for companies such as Google. Quarterly revenue was $35.4 billion (up 97%), AI chips $22.3 billion (up 245%). It expects $26 billion of AI chip revenue next quarter, and call coverage says chief executive Hock Tan raised the fiscal 2027 AI revenue outlook to $125 billion from $115 billion. Shares rose about 4% after hours, after falling more than a third from their June high.</p>
+<p class="src"><a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html">CNBC</a> · <a href="https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm">Broadcom release (SEC)</a> · <a href="https://in.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5749875">Investing.com call transcript</a>, 9 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">AI safety policy · announced 8 December (US time)</span>
+<h3>Anthropic bans the use of Claude to find new ways of breaking widely used encryption, including post-quantum schemes</h3>
+<p>The rule covers new attacks on today’s standard cryptography, its post-quantum replacements (built to resist future quantum computers) and secure protocols, for every customer, including vetted security researchers. Adding encryption to an app and finding bugs in cryptography code stay allowed. Anthropic admits the safeguards may block some legitimate maths research and estimates they touch under 0.006% of Opus sessions. It follows last weekend’s joint statement by Anthropic and OpenAI that unreleased models had found weaknesses in some internet cryptography. Our reading: an AI company is restricting a whole research field before the details of the weakness are public.</p>
+<p class="src"><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch</a>, 8 Dec · <a href="https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html">The Hacker News</a> · <a href="https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/">CBS News</a>, 9 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Agents &amp; runtime security · disclosed 9 December · patched</span>
+<h3>A text hidden in web traffic logs could make AI coding assistants leak Kong gateway credentials</h3>
+<p>Noma Security showed that an attacker could send ordinary web requests to a Kong API gateway with instructions hidden in the User-Agent header (the text a browser sends to identify itself). When a developer asked an assistant such as Cursor or Claude Code about recent traffic, Kong’s MCP server (which lets the assistant read gateway data) passed the logs on unfiltered, and the model could leak a real credential through a markdown image link. This is a reported, patched vulnerability (CVE-2026-13341, rated High at 7.4). Kong fixed it in version 1.0.0 in May, and Noma reports no use in real attacks. Why it matters: logs and analytics count as untrusted input too.</p>
+<p class="src"><a href="https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/">Infosecurity Magazine</a>, 9 Dec · <a href="https://github.com/Kong/mcp-konnect/security/advisories/GHSA-7767-3m3w-2p44">Kong advisory (GitHub)</a> · <a href="https://www.scworld.com/brief/security-flaw-in-kong-model-context-protocol-server-exposes-ai-coding-assistants">SC World</a></p>
+</article>
+
+<article class="item">
+<span class="label">Consumer AI &amp; safety · announced 9 December</span>
+<h3>ChatGPT will warn users who dwell on violence against others, end those chats and pause accounts for 24 hours</h3>
+<p>OpenAI says ChatGPT can now show a warning, end a conversation it judges to involve a serious risk of violence to others, and suspend an account for 24 hours if this repeats across chats. It built the feature with Moonshot, a violence-prevention group. Unknown: how often the system flags people wrongly, and what users can do to appeal.</p>
+<p class="src"><a href="https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html">CNBC</a>, 9 Dec · <a href="https://help.openai.com/en/articles/20001424">OpenAI Help Center</a></p>
+</article>
+</section>
+
+<section aria-labelledby="wal">
+<h2 class="sechead" id="wal">Worth a Look</h2>
+<div class="wal">
+<span class="label">Research · working paper reported 7 December</span>
+<h3>Researchers given Claude Code started 14% more projects, but had not published more papers six months later</h3>
+<p>A randomised trial with MIT Sloan and the University of Kentucky gave 400 social scientists new to coding agents two months of free Claude Code access; 560 formed a control group. Over six months the treated group started 14% more empirical projects. Papers submitted or posted rose by an estimated 3.5%, too small to rule out chance. Caveats: six months is short, MIT Sloan funded the study, and Anthropic supplied the accounts and employs one co-author. Why look: a rare controlled test that separates “more activity” from “more finished work”.</p>
+<p class="src"><a href="https://anthropic.com/research/social-science-rct">Anthropic research summary</a> · <a href="https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf">Working paper (PDF)</a> · <a href="https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers">The Next Web</a></p>
+</div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">The AI chip business looks healthy. The company at its centre is still under investigation.</p>
+<p><strong>Deserves attention:</strong> Nvidia’s filings move the Huang affair from reports to official records, and the Kong flaw shows that any data an agent reads can carry instructions.</p>
+<p><strong>Overstated:</strong> “Nvidia is in the clear.” There is no restatement, but controls are not effective and several investigations continue. Also “AI coding agents make scientists more productive”: the trial shows more starts, not yet more papers.</p>
+<p><strong>Uncertain:</strong> how Nvidia’s shares trade in a full session; what exactly Huang did; and which cryptography the AI labs’ findings affect, which remains undisclosed.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Wednesday 9 December 2026, 07:00 CET to Thursday 10 December 2026, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Nvidia 10-Q and Huang 8-K: <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm">Nvidia 10-Q (SEC)</a>; <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm">Nvidia 8-K (SEC)</a>; <a href="https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html">Yahoo Finance</a>; <a href="https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html">Yahoo Finance (lawsuits)</a>; <a href="https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580">Investing.com</a>; <a href="https://www.benzinga.com/markets/tech/26/12/64020513/nvidias-delayed-10-q-is-in-control-lapses-eight-lawsuits-1-ceo-salary-and-more">Benzinga</a>; <a href="https://investinglive.com/stocks/nvidia-s-10-q-signals-the-huang-investigations-are-only-beginning-with-a-new-subpoena/">investinglive (subpoena)</a>; <a href="https://investinglive.com/stocks/nvidia-s-stop-start-10-q-carries-three-warnings-yet-shares-finish-after-hours-higher/">investinglive (after hours)</a>; <a href="https://aiweekly.co/alerts/nvidia-10-q-discloses-sec-doj-probes-into-megaspeed-and-huang">AI Weekly</a>; <a href="https://www.businesstoday.in/world/story/from-50-million-to-1-nvidia-revises-jensen-huangs-pay-package-after-boardroom-crisis-572246-2026-12-10">BusinessToday</a>; <a href="https://www.cestriancapitalresearch.com/nvidia-nvda-late-10-q-no-restatement-controls-not-effective/">Cestrian</a></li>
+<li>Broadcom: <a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html">CNBC</a>; <a href="https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm">Broadcom release (SEC)</a>; <a href="https://in.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5749875">Investing.com</a></li>
+<li>Anthropic encryption policy: <a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch</a>; <a href="https://www.washingtonpost.com/technology/2026/12/09/anthropic-restricts-claude-building-new-ways-break-encrypted-code/">The Washington Post</a>; <a href="https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html">The Hacker News</a>; <a href="https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/">CBS News</a>; <a href="https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption">CoinDesk</a>; <a href="https://qz.com/anthropic-claude-ban-break-encryption-usage-policy-120826">Quartz</a></li>
+<li>Kong MCP flaw: <a href="https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/">Infosecurity Magazine</a>; <a href="https://github.com/Kong/mcp-konnect/security/advisories/GHSA-7767-3m3w-2p44">Kong GitHub advisory</a>; <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-13341">NVD</a>; <a href="https://www.scworld.com/brief/security-flaw-in-kong-model-context-protocol-server-exposes-ai-coding-assistants">SC World</a></li>
+<li>ChatGPT violence safeguards: <a href="https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html">CNBC</a>; <a href="https://help.openai.com/en/articles/20001424">OpenAI Help Center</a>; <a href="https://www.streetinsider.com/Corporate+News/OpenAI+adds+violence-warning+features+and+account+pauses+to+ChatGPT/27456646.html">StreetInsider</a></li>
+<li>Coding-agent trial: <a href="https://anthropic.com/research/social-science-rct">Anthropic</a>; <a href="https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf">working paper</a>; <a href="https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers">The Next Web</a>; <a href="https://www.unite.ai/claude-code-access-raised-project-starts-without-clear-paper-gains/">Unite.AI</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Source pages, including the SEC filings, could not be opened directly from our research environment. Facts come from search-indexed coverage, cross-checked between outlets; filing quotes are as reported. After-hours moves for Nvidia vary by feed, so we give the direction only. No source images are embedded.</li>
+<li>Timing: the Nvidia filings, Broadcom’s results, the Kong disclosure and OpenAI’s change fall inside this window. Anthropic’s policy was first reported late on 8 December US time, inside the previous window, but was not covered here before. The coding-agent trial was reported on 7 December and had not been covered.</li>
+<li>This brief is written by an Anthropic model. Two items concern Anthropic; we applied the same standard and flagged its role in the trial.</li>
+<li>Left out: a single-source claim that the NSA asked AI labs to pause encryption research; Alibaba’s 45-second HappyWan video model (launched 7 December, length claims not yet independently tested); a widely shared “531 websites” agent-baiting report we could not confirm; and claims in AI news digests that we could not match to original reporting.</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-09/">Wednesday 9 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>

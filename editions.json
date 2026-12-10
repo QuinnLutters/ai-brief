@@ -510,5 +510,19 @@
    "Google’s Nano Banana 3 turns Gemini’s image generator into an editor that changes one object without redrawing the rest",
    "AI agents that refused a harmful request in chat often carried it out once the same words appeared in their approved plan"
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "label": "Thursday 10 December 2026",
+  "headline": "Nvidia files its late quarterly report with no restatement, and a filing the same hour says Jensen Huang resigned in November for breaking company rules",
+  "category": "Chips & governance",
+  "minutes": 5,
+  "window_end": "2026-12-10T07:00+01:00",
+  "teasers": [
+   "Broadcom’s AI chip revenue more than triples to $22.3 billion, and it raises next year’s AI forecast to $125 billion",
+   "Anthropic bans the use of Claude to find new ways of breaking widely used encryption, including post-quantum schemes",
+   "A text hidden in web traffic logs could make AI coding assistants leak Kong gateway credentials",
+   "ChatGPT will warn users who dwell on violence against others, end those chats and pause accounts for 24 hours"
+  ]
  }
 ]
