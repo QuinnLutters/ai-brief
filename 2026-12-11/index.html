@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 11 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Friday 11 December 2026 · Window: Thu 10 Dec 07:00 – Fri 11 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · AI infrastructure</span>
+<h1>Nscale pauses work on the West Virginia data centre meant for Anthropic’s $45 billion contract because it has not secured the financing</h1>
+<p class="stand">The British cloud company calls it a “managed ramp-down” and expects the money in early 2027. It is the clearest sign yet that the debt behind the AI building boom has become harder to raise.</p>
+
+<figure class="num">
+<div><strong>$45bn</strong><em>value of Anthropic’s six-year compute contract with Nscale, as widely reported</em></div>
+<div><strong>Q1 2027</strong><em>when Nscale now expects to close full project financing</em></div>
+<div><strong>$1.65bn</strong><em>all-stock purchase of Anyscale, dropped in the same week</em></div>
+<figcaption>Source: Nscale statement as quoted by Bloomberg, Bisnow, DCD and The Next Web, 9–10 December.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> Bloomberg reported late on 9 December (US time) that Nscale, a London-based, Nvidia-backed “neocloud” (a company that rents out AI computing), is pausing construction at its Monarch campus in Mason County, West Virginia. Nscale confirmed a staged wind-down: full financing is not yet secured, market conditions are slowing it, and work will resume once the money is in place. Safety and compliance crews stay on site. Separately, Nscale and Anyscale, a company that makes software for running AI workloads, called off their roughly $1.65 billion merger and will work together as partners instead.</p>
+
+<p><strong>Why it matters:</strong> Anthropic signed in August to spend about $45 billion over six years on computing from this site. Coverage says Anthropic can leave the contract if the capacity is late. Bloomberg describes a wider cash squeeze at Nscale: delayed talks over a credit backstop from Nvidia (a promise to cover payments if Nscale cannot), a postponed stock market listing, a hiring freeze and unpaid invoices. Those details come from Bloomberg’s sources, not from Nscale. Caterpillar, which supplies power equipment for data centres, fell about 6% on the news.</p>
+
+<blockquote>Our reading: demand for AI computing is not the problem here. Paying for the buildings is. The question is how many other projects depend on the same lenders and guarantees.</blockquote>
+
+<p class="src">Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic">Bloomberg</a>, 9 Dec · <a href="https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/">DCD</a> · <a href="https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends">The Next Web</a> · <a href="https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html">Yahoo Finance</a>, 10 Dec</p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project">Bisnow</a> on the campus’s scale and the stalled Nvidia backstop.</li>
+<li><a href="https://qz.com/nscale-from-startup-to-45-billion-anthropic-deal-to-construction-pause">Quartz’s timeline</a> of Nscale’s year, from funding round to paused site.</li>
+<li><a href="https://thenextweb.com/news/nvidia-nscale-anthropic-data-centre-debt-guarantee">The Next Web</a> on the Nvidia debt-guarantee talks, reported earlier.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Chips &amp; national security · 10 December</span>
+<h3>Huang tells House intelligence committee that Nvidia will keep ownership of AI systems it supplies to regional clouds, and members of both parties criticise him afterwards</h3>
+<p>In his written statement to the classified hearing, Jensen Huang said reporting “appears to confirm” that Nvidia chips were diverted to China. Nvidia will keep ownership of complete systems supplied to regional cloud providers, require them to name their customers, inspect the systems in person and track chip locations with its own software. Its newest Vera Rubin chips will go to such providers only under this model. Nvidia has not said which companies count as regional clouds. Afterwards, the committee’s top Democrat, Jim Himes, called the episode a “counterintelligence catastrophe”; Republican Pat Fallon was also critical. No transcript will be released.</p>
+<p class="src"><a href="https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html">CNBC</a> · <a href="https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/">CBS News</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership">Bloomberg</a>, 10 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Copyright · ruled 10 December</span>
+<h3>UK Court of Appeal rules that Stable Diffusion’s model weights are not an infringing copy of Getty’s photos</h3>
+<p>Three judges unanimously dismissed Getty Images’ appeal against Stability AI. Model weights are the learned numbers that make up an AI model. Reports say the court held that a model is only an “infringing copy” if it actually stores copies of its training data, which Stable Diffusion does not, so bringing the weights into the UK was not secondary infringement. The court did not decide whether training on Getty’s images was lawful, because training happened outside the UK. Getty’s US case continues. Our reading: for now, UK law treats a trained model differently from the material it learned from.</p>
+<p class="src"><a href="https://letsdatascience.com/news/uk-court-of-appeal-rejects-gettys-copyright-claim-against-st-660762cc">Let’s Data Science</a> · <a href="https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/">Unite.AI</a>, 10 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Policy · bill introduced 9 December</span>
+<h3>A bipartisan US bill would make Hugging Face and GitHub check the identity of people who download AI models from China and other countries of concern</h3>
+<p>The TRACE Act, from Representatives Josh Gottheimer and John Moolenaar, would require platforms to run identity checks on users who upload or download covered AI models, agents and hacking tools. The Commerce Department would decide which models are covered. Reported fines are up to $50,000 for platforms and $10,000 for users. Coverage disagrees on whether models above a capability threshold could also be included. This is an introduced bill, not law; China’s foreign ministry criticised it.</p>
+<p class="src"><a href="https://newscord.org/article/gottheimer-and-moolenaar-introduce-trace-act-to-require-identity-checks-for-ai-d--Story_20261210_USbilltargetsanonymoe767c4a6">Newscord (coverage comparison)</a> · <a href="https://letsdatascience.com/news/lawmakers-introduce-trace-act-to-register-foreign-ai-tool-us-fdc888f3">Let’s Data Science</a>, 10 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Agents &amp; products · announced 9 December</span>
+<h3>Google opens its Gemini work agent worldwide and adds “minis”, small helper agents that teams describe in plain language</h3>
+<p>Google began a phased worldwide rollout of the Gemini agent in Workspace, starting with new business customers on web and mobile, with a desktop app later. Minis are specialised agents for recurring tasks, built from a written description rather than code and shown with a character avatar. Team minis come first, in preview, and personal ones follow later. Prices and usage limits were not given.</p>
+<p class="src"><a href="https://9to5google.com/2026/12/09/gemini-agent-google-workspace/">9to5Google</a> · <a href="https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers">The Next Web</a>, 9 Dec</p>
+</article>
+</section>
+
+<section aria-labelledby="wal">
+<h2 class="sechead" id="wal">Worth a Look</h2>
+<div class="wal">
+<span class="label">Engineering research · published 9 December</span>
+<h3>OpenAI’s agents redesigned Mazda car parts in simulation, and the first attempt made the car worse</h3>
+<p>Mazda engineers gave OpenAI’s Astra model, working through Codex in Siemens NX design software, real design rules. A crash part it designed absorbed nearly twice the energy of a simple rectangular starting part while weighing less. An early nose redesign looked better on its own, but Mazda’s whole-car simulation showed total drag rising because of the turbulent air it sent backwards. Four teams of four agents then reworked a 2017 CX-5 and estimated a 9.3% drag cut after testing more than 1,200 variations. Caveat: all of this is simulation reported by OpenAI; nothing has been physically built or tested. Why look: it shows agents needing the right test before they stop improving one part at the expense of the whole.</p>
+<p class="src"><a href="https://thenextweb.com/news/openai-mazda-astra-ai-agents-car-drag-crash-simulation">The Next Web</a> · <a href="https://www.unite.ai/openai-reports-simulated-gains-and-limits-in-mazda-vehicle-design/">Unite.AI</a> · <a href="https://analyticsindiamag.com/ai-news/openais-codex-helps-in-aerodynamic-engineering-for-mazda">AIM</a></p>
+</div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">The pressure point in AI has moved from the chips to the loans for the buildings that house them.</p>
+<p><strong>Deserves attention:</strong> Nscale’s pause and Nvidia’s plan to keep ownership of systems point the same way. Nvidia is taking more control of where its hardware goes and is negotiating harder over the money it guarantees.</p>
+<p><strong>Overstated:</strong> “The AI build-out is collapsing.” One site is paused while financing is arranged; the contract has not been cancelled. Also “UK courts approve AI training”: the Getty ruling deliberately left training unanswered.</p>
+<p><strong>Uncertain:</strong> whether Nscale meets its first-quarter target before Anthropic’s exit rights apply; how “regional cloud” will be defined; and whether the TRACE Act gets a vote.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Thursday 10 December 2026, 07:00 CET to Friday 11 December 2026, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Nscale pause: <a href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic">Bloomberg</a>; <a href="https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project">Bisnow</a>; <a href="https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/">DCD</a>; <a href="https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends">The Next Web</a>; <a href="https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html">Yahoo Finance (Caterpillar)</a>; <a href="https://www.business-standard.com/world-news/nvidia-backed-nscale-halts-anthropic-data-centre-work-over-funding-crunch-126121001551_1.html">Business Standard</a>; <a href="https://www.financial-news.co.uk/nscale-pauses-anthropic-data-centre-build-in-financing-crunch/">Financial News</a>; <a href="https://qz.com/nscale-from-startup-to-45-billion-anthropic-deal-to-construction-pause">Quartz</a></li>
+<li>Huang hearing: <a href="https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html">CNBC</a>; <a href="https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/">CBS News</a>; <a href="https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership">Bloomberg</a>; <a href="https://www.yahoo.com/news/politics/articles/jensen-huang-unveils-sweeping-plan-191701014.html">Yahoo News</a>; <a href="https://www.semafor.com/article/12/10/2026/huang-heads-to-house-intel-committee-for-classified-hearing">Semafor</a>; <a href="https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation">NPR (Nvidia lobbying, context)</a></li>
+<li>Getty v Stability AI: <a href="https://letsdatascience.com/news/uk-court-of-appeal-rejects-gettys-copyright-claim-against-st-660762cc">Let’s Data Science</a>; <a href="https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/">Unite.AI</a>; <a href="https://www.tokenpost.com/news/regulation/72804">TokenPost</a>; <a href="https://cms.law/en/gbr/publication/artificial-intelligence-and-copyright-case-tracker/united-kingdom-getty-images-us-inc-ors-v-stability-ai-ltd2">CMS case tracker (background)</a></li>
+<li>TRACE Act: <a href="https://newscord.org/article/gottheimer-and-moolenaar-introduce-trace-act-to-require-identity-checks-for-ai-d--Story_20261210_USbilltargetsanonymoe767c4a6">Newscord</a>; <a href="https://letsdatascience.com/news/lawmakers-introduce-trace-act-to-register-foreign-ai-tool-us-fdc888f3">Let’s Data Science</a>; <a href="https://cryptobriefing.com/trace-act-open-source-ai-identity-verification/">Crypto Briefing</a>; <a href="https://ai.info/news/trace-act-ai-model-download-identity-checks">ai.info</a></li>
+<li>Gemini agent and minis: <a href="https://9to5google.com/2026/12/09/gemini-agent-google-workspace/">9to5Google</a>; <a href="https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers">The Next Web</a>; <a href="https://www.androidauthority.com/gemini-agents-minis-google-workspace-3744493/">Android Authority</a>; <a href="https://www.androidcentral.com/apps-software/ai/googles-new-gemini-minis-can-work-alongside-your-team">Android Central</a></li>
+<li>OpenAI and Mazda: <a href="https://thenextweb.com/news/openai-mazda-astra-ai-agents-car-drag-crash-simulation">The Next Web</a>; <a href="https://www.unite.ai/openai-reports-simulated-gains-and-limits-in-mazda-vehicle-design/">Unite.AI</a>; <a href="https://analyticsindiamag.com/ai-news/openais-codex-helps-in-aerodynamic-engineering-for-mazda">Analytics India Magazine</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Source pages could not be opened directly from our research environment. Facts come from search-indexed coverage, cross-checked between outlets; quotes are as reported. We could not read the Court of Appeal judgment itself, so its reasoning is summarised from coverage. No source images are embedded.</li>
+<li>Timing: the Huang hearing, the Getty ruling and Nscale’s confirmation fall inside this window. Bloomberg’s Nscale report, the TRACE Act, Google’s minis and the Mazda results came out on 9 December, just before or at the edge of this window, and had not been covered here before.</li>
+<li>This brief is written by an Anthropic model. The lead concerns a supplier to Anthropic; we applied the same standard and relied on outside reporting.</li>
+<li>Left out: Exa’s $500 million funding round (9 December); Cohere’s open Transcribe 2 speech models (7 December); several new MCP-server vulnerability reports we could not match to vendor advisories; a Gemini CLI flaw rated 10.0, published on 1 December; and claims in AI news digests we could not match to original reporting.</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-10/">Thursday 10 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>

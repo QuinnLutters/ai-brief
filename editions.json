@@ -524,5 +524,19 @@
    "Instructions hidden in web traffic logs could make AI coding assistants leak Kong gateway credentials",
    "ChatGPT will warn users who dwell on violence against others, end those chats and pause accounts for 24 hours"
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "label": "Friday 11 December 2026",
+  "headline": "Nscale pauses work on the West Virginia data centre meant for Anthropic’s $45 billion contract because it has not secured the financing",
+  "category": "AI infrastructure",
+  "minutes": 5,
+  "window_end": "2026-12-11T07:00+01:00",
+  "teasers": [
+   "Huang tells House intelligence committee that Nvidia will keep ownership of AI systems it supplies to regional clouds, and members of both parties criticise him afterwards",
+   "UK Court of Appeal rules that Stable Diffusion’s model weights are not an infringing copy of Getty’s photos",
+   "A bipartisan US bill would make Hugging Face and GitHub check the identity of people who download AI models from China and other countries of concern",
+   "Google opens its Gemini work agent worldwide and adds “minis”, small helper agents that teams describe in plain language"
+  ]
  }
 ]
