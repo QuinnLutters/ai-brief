@@ -538,5 +538,19 @@
    "A bipartisan US bill would make Hugging Face and GitHub check the identity of people who download AI models from China and other countries of concern",
    "Google opens its Gemini work agent worldwide and adds “minis”, small helper agents that teams describe in plain language"
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "label": "Saturday 12 December 2026",
+  "headline": "Anthropic says an internal model has crossed its threshold for automating AI research, and delays training its next frontier model",
+  "category": "AI safety",
+  "minutes": 5,
+  "window_end": "2026-12-12T07:00+01:00",
+  "teasers": [
+   "AI-assisted attacks hit unemployment benefit systems in at least 17 US states, and the Labor Department opens a criminal investigation",
+   "House rejects the procedural vote on the defence bill 197–224, leaving four AI chip export bills stuck inside it",
+   "Black Forest Labs, maker of the FLUX image models, buys Zurich robotics startup mimic in a nine-figure deal",
+   "Google releases two dedicated speech-to-text models, one for live phone calls and one for recordings up to eight hours"
+  ]
  }
 ]

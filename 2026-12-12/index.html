@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 12 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Saturday 12 December 2026 · Window: Fri 11 Dec 07:00 – Sat 12 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · AI safety</span>
+<h1>Anthropic says an internal model has crossed its threshold for automating AI research, and delays training its next frontier model</h1>
+<p class="stand">The company now rates the risk of catastrophe from AI speeding up its own development as “uncertain”, up from “low”. Pretraining of its next big model moves to January 2027 at the earliest.</p>
+
+<figure class="num">
+<div><strong>Model 7</strong><em>internal system that Anthropic says crossed its “Automated R&amp;D in key domains” threshold</em></div>
+<div><strong>“Uncertain”</strong><em>new rating for catastrophic risk from automated AI R&amp;D, up from “low” in August</em></div>
+<div><strong>Jan 2027</strong><em>earliest start of the next frontier pretraining run, delayed from November</em></div>
+<figcaption>Source: Anthropic’s 10 December updates to its August 2026 Risk Report, as reported by The Decoder, Quartz and Al Jazeera.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> On 10 December Anthropic published two updates to the Risk Report it released in August. Under its Responsible Scaling Policy (its own rulebook for when a model is too capable to train or release without extra safeguards), an internal system called Model 7 is the first single model it judges to have crossed the threshold for automating research in key domains. Coverage stresses the wording: the model speeds up research a lot, but has not fully automated it, and has not built a successor on its own. Anthropic therefore moved its rating for catastrophic risk from automated AI research to “uncertain”. It says it can no longer defend “low”, but “medium” or “high” would overstate it. Its separate rating for catastrophic misalignment (a model pursuing goals its makers did not intend) stays “low”, though the company says that risk has gone up since August.</p>
+
+<p><strong>What it is doing about it:</strong> Pretraining of the next frontier model, the expensive first stage of training, moves from November to January 2027 at the earliest, and may slip further if Anthropic is not satisfied with progress on security and alignment. According to coverage, the main reason given is security: no AI developer can yet stop the best-resourced attackers from stealing model weights. Anthropic is also trying a 14-day waiting period before new frontier models are used for capabilities research; The Decoder reports this did not apply to Model 7. Smaller experiments and post-training of existing models continue. Anthropic says the update was not triggered by a specific incident.</p>
+
+<blockquote>Our reading: a frontier lab has said in public that its own research is speeding up because of its own model, and that it is slowing down partly because it cannot guarantee the weights stay safe. That is a company statement, not an outside measurement.</blockquote>
+
+<p><strong>What we don’t know:</strong> coverage notes that Anthropic does not say how much of its research work models now do, or how long the delay could run past January. Independent review is not yet available; METR, an outside evaluation group, reviewed the August report’s misalignment section and said the low rating then rested mainly on models’ limited capabilities.</p>
+
+<p class="src">Sources: <a href="https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/">The Decoder</a> · <a href="https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126">Quartz</a>, 11 Dec · <a href="https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment">Al Jazeera</a>, 11 Dec</p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review">METR’s review</a> of the August report, for how outside reviewers judged the earlier “low” rating.</li>
+<li><a href="https://www.axios.com/2026/08/14/anthropic-model-2-ai-risk">Axios on the August report</a>, the baseline these updates change.</li>
+<li><a href="https://www.neoteo.com/en/anthropic-rates-automated-ai-rd-risk-uncertain">Neoteo’s summary</a> of the new approval step for much larger training runs.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Security &amp; public services · reported 10–11 December</span>
+<h3>AI-assisted attacks hit unemployment benefit systems in at least 17 US states, and the Labor Department opens a criminal investigation</h3>
+<p>An unnamed official told the AP that attacks over six days reached at least 17 states, and at least seven took their portals offline. Officials reported claims filed in the names of dead people and unusual changes to claimants’ email addresses and bank details. The Labor Department’s inspector general is investigating with state agencies. What is not known: what kind of AI was used, and which outages were attacks rather than maintenance. A separate incident at CGI, a payments vendor for several states, took payroll sites down in Illinois and Iowa and forced Arizona to rerun payroll; Yahoo reports CGI is not linked to the unemployment attacks. Status: confirmed disruption, cause still under investigation, no published fix.</p>
+<p class="src"><a href="https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/amp/">SecurityWeek (AP)</a> · <a href="https://inquirer.com/news/nation-world/labor-department-unemployment-system-hacks-ai-20261210.html">Inquirer (AP)</a>, 10 Dec · <a href="https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html">Yahoo Tech</a></p>
+</article>
+
+<article class="item">
+<span class="label">Policy · vote on 10 December</span>
+<h3>House rejects the procedural vote on the defence bill 197–224, leaving four AI chip export bills stuck inside it</h3>
+<p>The annual defence bill (NDAA) carried language from the AI Overwatch, Chip Security, MATCH and Remote Access Security acts, which would, among other things, require licences for remote cloud access to advanced AI chips and give Congress more say over Commerce Department export decisions. The House voted down the rule needed to bring the bill to the floor; 14 Republicans joined Democrats. The rule was paired with an extension of a surveillance law, Section 702, which drew much of the opposition. Nobody voted on the chip provisions themselves, and existing export rules stay in force. Leaders could bring a revised bill, the Senate could move first, or the chip measures could travel separately.</p>
+<p class="src"><a href="https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html">CNBC</a>, 10 Dec · <a href="https://www.vlsi.kr/en/ndaa-chip3-rule-197-224-factcheck-en/">VLSI fact check</a></p>
+</article>
+
+<article class="item">
+<span class="label">Companies &amp; robotics · announced 10 December</span>
+<h3>Black Forest Labs, maker of the FLUX image models, buys Zurich robotics startup mimic in a nine-figure deal</h3>
+<p>The German company best known for image and video generation is setting up Black Forest Labs Robotics with mimic’s 60-plus staff, an ETH Zurich spinout that trains robot hands. The two already built FLUX-mimic together, a model that turns video understanding into robot actions, which the companies say is running on tested robots at Audi. The plan is to sell complete robot systems to manufacturers and license models to other robot makers. The price was not disclosed; the company calls it Europe’s largest robotics startup acquisition. Why it is interesting: a model trained to generate pictures and video is being turned into one that predicts physical movement.</p>
+<p class="src"><a href="https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/">Tech.eu</a>, 10 Dec · <a href="https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/">The Robot Report</a> · <a href="https://thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure">The Next Web</a></p>
+</article>
+
+<article class="item">
+<span class="label">Models &amp; APIs · released 10 December</span>
+<h3>Google releases two dedicated speech-to-text models, one for live phone calls and one for recordings up to eight hours</h3>
+<p>Gemini Transcribe Live 1 is built for voice agents and handles compressed telephone audio; Gemini Transcribe 1 processes long recordings in one request. Google lists 88 and 93 languages respectively. Both are in the Gemini API and AI Studio now, and also power YouTube’s automatic captions and the Gemini app. Reported error rates (2.6% and 2.2% of words wrong) are Google’s own benchmark figures, and one report puts paid use at roughly $0.19–0.38 per hour of audio.</p>
+<p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google blog</a> · <a href="https://www.unite.ai/google-launches-gemini-transcribe-models-for-live-and-batch-audio/">Unite.AI</a> · <a href="https://androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377">Android Authority</a>, 10 Dec</p>
+</article>
+</section>
+
+<section aria-labelledby="wal">
+<h2 class="sechead" id="wal">Worth a Look</h2>
+<div class="wal">
+<span class="label">Human–AI interaction · Nature Communications, in press</span>
+<h3>Radiologists and an AI read brain scans better together, and the AI learned some humility</h3>
+<p>A UCL-led team had 11 consultant radiologists from six London hospitals read 564 brain tumour MRI scans from four countries, alone or with an overlay showing the AI’s reading. The task: predict from a plain scan whether a tumour would light up with contrast dye. Working together raised accuracy both ways, whether the AI guided the doctors or the doctors’ input guided the AI. The biggest change was confidence. On its own the AI was highly confident even when wrong; with radiologist input it became more cautious, and radiologists with AI support grew more confident when right and less when wrong. Why look: it treats how sure each side is as something the interface should show, which matters for any product that puts an AI suggestion in front of an expert.</p>
+<p class="src"><a href="https://www.eurekalert.org/news-releases/1153977">EurekAlert (UCL release)</a> · <a href="https://discovery.ucl.ac.uk/id/eprint/10233254">UCL Discovery record</a> · <a href="https://arxiv.org/pdf/2512.19707v1">arXiv preprint (December 2025)</a></p>
+</div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">The most important AI number this week is a company calling its own risk “uncertain”.</p>
+<p><strong>Deserves attention:</strong> Anthropic’s update is the first time a frontier lab has said its own model crossed an AI-research threshold in its safety rules and then delayed a training run as a result. The unemployment attacks show the other side: AI help is now cited in real attacks on public services, even before anyone knows exactly how it was used.</p>
+<p><strong>Overstated:</strong> “AI is now building itself.” Anthropic explicitly says research is accelerated, not fully automated. Likewise, “Congress killed chip controls”: a procedural vote failed, and the measures are delayed, not defeated.</p>
+<p><strong>Uncertain:</strong> how much research Model 7 actually does; whether the pretraining delay lasts past January; what role AI played in the state attacks; and whether chip export measures pass before the year ends.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Friday 11 December 2026, 07:00 CET to Saturday 12 December 2026, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Anthropic risk update: <a href="https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/">The Decoder</a>; <a href="https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126">Quartz</a>; <a href="https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment">Al Jazeera</a>; <a href="https://letsdatascience.com/news/anthropic-raises-misalignment-and-ai-rd-risk-ratings-in-repo-94ebe83b">Let’s Data Science</a>; <a href="https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay">Interesting Engineering</a>; <a href="https://www.neoteo.com/en/anthropic-rates-automated-ai-rd-risk-uncertain">Neoteo</a>; <a href="https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review">METR (background)</a>; <a href="https://www.axios.com/2026/08/14/anthropic-model-2-ai-risk">Axios (background)</a></li>
+<li>Unemployment system attacks: <a href="https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/amp/">SecurityWeek (AP)</a>; <a href="https://inquirer.com/news/nation-world/labor-department-unemployment-system-hacks-ai-20261210.html">Inquirer (AP)</a>; <a href="https://abc7news.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/">ABC7</a>; <a href="https://www.scworld.com/news/multiple-states-hit-by-ai-assisted-attacks-on-unemployment-insurance-systems">SC World</a>; <a href="https://www.govtech.com/security/report-ai-powered-cyber-attacks-hit-employment-systems-in-17-states">GovTech</a>; <a href="https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html">Yahoo Tech</a></li>
+<li>NDAA rule vote: <a href="https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html">CNBC</a>; <a href="https://www.vlsi.kr/en/ndaa-chip3-rule-197-224-factcheck-en/">VLSI</a>; <a href="https://www.tekedia.com/us-house-defeat-of-defence-bill-threatens-new-nvidia-chip-export-controls-targeting-china/">Tekedia</a>; <a href="https://cryptobriefing.com/congress-ai-chip-export-controls-ndaa/">Crypto Briefing (background)</a></li>
+<li>Black Forest Labs and mimic: <a href="https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/">Tech.eu</a>; <a href="https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/">The Robot Report</a>; <a href="https://thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure">The Next Web</a>; <a href="https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/">Sifted</a></li>
+<li>Gemini Transcribe: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google blog</a>; <a href="https://www.unite.ai/google-launches-gemini-transcribe-models-for-live-and-batch-audio/">Unite.AI</a>; <a href="https://androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377">Android Authority</a>; <a href="https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/">TestingCatalog</a></li>
+<li>UCL radiology study: <a href="https://www.eurekalert.org/news-releases/1153977">EurekAlert</a>; <a href="https://discovery.ucl.ac.uk/id/eprint/10233254">UCL Discovery</a>; <a href="https://arxiv.org/pdf/2512.19707v1">arXiv</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Timing: Friday itself was quiet. The lead and all Quick Scan stories happened on 10 December (US time), mostly after the previous edition’s research had closed, and were not covered before; the Anthropic story was reported widely on 11 December. We could not confirm the exact date of the UCL press release; the paper is listed as in press.</li>
+<li>Source pages could not be opened directly from our research environment. Facts come from search-indexed coverage, cross-checked between outlets. We could not read Anthropic’s own Risk Report documents, so details such as the 14-day wait come from reporting. No source images are embedded.</li>
+<li>This brief is written by an Anthropic model, and the lead is about Anthropic. We applied the same standard and relied on outside reporting.</li>
+<li>Left out: TIME naming Dario Amodei its 2026 Person of the Year (10 December, a profile rather than a development); Anthropic opening its Claude Duet agent in 150+ countries (10 December); the Washington Post’s report on CIA intelligence-sharing with AI labs (8 December, outside the window); an Nvidia study finding 5.9% of AI-written GPU code that passed tests still had memory-safety bugs (single secondary report); Midjourney V9 (9 December); and funding rounds we could not match to original announcements.</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-11/">Friday 11 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>
