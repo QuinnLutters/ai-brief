@@ -552,5 +552,19 @@
    "Black Forest Labs, maker of the FLUX image models, buys Zurich robotics startup mimic in a nine-figure deal",
    "Google releases two dedicated speech-to-text models, one for live phone calls and one for recordings up to eight hours"
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "label": "Sunday 13 December 2026",
+  "headline": "OpenAI releases GPT-6.3 Astra, which hears audio and watches video directly and can work alone for more than a day",
+  "category": "Models",
+  "minutes": 5,
+  "window_end": "2026-12-13T07:00+01:00",
+  "teasers": [
+   "Trump orders federal agencies to use frontier AI to hunt for weaknesses in their own systems, with a 30-day first deadline",
+   "Security firm Group-IB recovers the logs of an AI agent that spent 54 hours inside a financial company",
+   "Newsom tells California agencies to prepare emergency-shutoff rules for dangerous AI, while the White House weighs an industry-funded safety institute",
+   "Meta’s PSIVal tests whether a personal agent can manage a youth football season or a parent’s care for months"
+  ]
  }
 ]
