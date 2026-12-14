@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 14 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+
+
+<main>
+<header class="mast">
+  <b><a href="../" style="text-decoration:none">AI Brief</a></b>
+  <span>Monday 14 December 2026 · Weekly edition · Window: Mon 7 Dec 07:00 – Mon 14 Dec 07:00 CET · 7 min read</span>
+</header>
+
+<article class="lead">
+  <span class="label">The week’s main development · AI safety &amp; policy</span>
+  <h1>Anthropic said its own model is now speeding up AI research, and Washington spent the week working out how much control to take over the labs</h1>
+  <p class="stand">The week began with a company asking Congress for a power to stop model releases. It ended with a lab slowing itself down and national security officials discussing classified research. None of it is law yet.</p>
+
+  <figure class="num">
+    <div><strong>2.17×</strong><em>rise in Anthropic’s internal index of AI research ability since late 2025 (its range: 1.74–2.67)</em></div>
+    <div><strong>Jan 2027</strong><em>earliest start for Anthropic’s next frontier training run, moved from November</em></div>
+    <div><strong>72 h</strong><em>incident-reporting deadline in Microsoft’s proposed AI safety law</em></div>
+    <div><strong>30 days</strong><em>first deadline in Trump’s order for agencies to use AI against weaknesses in their own systems</em></div>
+    <figcaption>Sources: Anthropic’s 10 December Risk Report updates as reported by The Next Web, The Decoder and Quartz; Microsoft, 8 December; Axios, 11 December.</figcaption>
+  </figure>
+
+  <p><strong>What Anthropic said.</strong> On 10 December Anthropic updated its August Risk Report. An internal system it calls Model 7 is the first model it judges to have crossed the “Automated R&amp;D in key domains” threshold in its Responsible Scaling Policy, its own rulebook for when extra safeguards are required. In November it had declared the threshold met based on what it expected from future models; this time the claim rests on a model it already has. It now rates the catastrophic risk from AI speeding up its own development as “uncertain”, up from “low”. The next big pretraining run (the expensive first stage of training) waits until January at the earliest. The main reason given is security: no developer can yet guarantee that the best-resourced attackers can’t steal a model’s weights. Anthropic stresses it has “not fully automated AI R&amp;D”.</p>
+
+  <p><strong>What Washington did.</strong> The same week, every branch of the debate moved. On 8 December Microsoft’s president Brad Smith asked Congress for a law in 2027 that would let the government test the most powerful models before release and postpone or stop them, with 72-hour reporting of serious incidents. On 11 December Trump signed a memorandum, NSPM-19, telling federal agencies to use frontier AI to find holes in their own systems, without extra funding. California’s governor ordered agencies to prepare emergency-shutoff rules that depend on bills not yet passed. And Axios reported on 11 December that national security officials and the top labs are privately discussing what some call “soft nationalization”: classifying some frontier research, placing security staff inside the labs and requiring federal approval before the most advanced models ship. The snag, Axios’s sources say, is that many leading researchers could not get security clearances because of where they were born or how they live.</p>
+
+  <blockquote>What became clearer: the labs’ own evidence, not outside measurement, is now what moves policy. What did not: who would hold the brakes, and on what test.</blockquote>
+
+  <p><strong>Why it matters.</strong> For two years “AI building AI” has been an argument about the future. This week a frontier lab said it is happening in a measurable, limited way inside its own walls, and changed its plans because of it. That is a company claim; no independent review exists yet. The policy responses point in different directions: Microsoft wants a regulator, the White House prefers voluntary standards and executive orders, and the security establishment is discussing closer control of the labs themselves. None of them has yet said how a government would test a system nobody fully understands.</p>
+  <p class="src">Sources: <a href="https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/">The Decoder</a> · <a href="https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126">Quartz</a>, 11 Dec · <a href="https://thenextweb.com/news/anthropic-model-7-automated-research-threshold-uncertain-risk">The Next Web</a> · <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Microsoft</a>, 8 Dec · <a href="https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense">Axios (NSPM-19)</a> · <a href="https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance">Axios (clearances)</a>, 11 Dec · <a href="https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/">Governor of California</a>, 11 Dec</p>
+  <details><summary>Explore further</summary><ul>
+    <li><a href="https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review">METR’s review of Anthropic’s August report</a>, the baseline this week’s update changes.</li>
+    <li><a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/">TechCrunch on why security clearances are the sticking point</a> for closer government control.</li>
+    <li><a href="https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith">The Next Web on what Microsoft’s proposal leaves undefined</a>.</li>
+    <li>Daily coverage in this brief: 9 Dec (Microsoft), 12 Dec (Model 7), 13 Dec (NSPM-19, California). The Axios clearance report is new to this brief.</li>
+  </ul></details>
+</article>
+
+<section aria-labelledby="qs">
+  <h2 class="sechead" id="qs">Four changes that mattered</h2>
+
+  <article class="item">
+    <span class="label">Agents &amp; security · includes one story new to this brief</span>
+    <h3>AI-assisted attacks hit US benefit systems and a financial firm, and Australia took the problem to the G20</h3>
+    <p>An official told the AP that attacks over six days reached unemployment systems in at least 17 US states, and at least seven took their portals offline; the Labor Department’s inspector general is investigating, and nobody has said what AI was used. Security firm Group-IB published logs of an attacking agent that spent 54 hours inside a financial company, though one analysis says its headline “15.6 million records reached” were counted, not read. New here: on 13 December Australia’s prime minister Anthony Albanese, arriving in Miami for the G20, said AI companies must be “a solution” to a wave of AI-powered attacks, not an “accelerant”. He plans to meet Amodei, Altman and Pichai and ask for access to frontier models for defence; at least 15 Australian companies were hit in recent days, The New York Times reported.</p>
+    <p class="src"><a href="https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/amp/">SecurityWeek (AP)</a>, 10 Dec · <a href="https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/">Group-IB</a>, 10 Dec · <a href="https://bernama.com/en/world/news.php?id=2647598">Bernama</a> · <a href="https://tickernews.co/albanese-urges-ai-leaders-to-tackle-global-hacking-wave-at-g20/">Ticker News</a>, 13 Dec · <a href="https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/">Help Net Security</a>, 7 Dec · <a href="https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/">Infosecurity Magazine</a>, 9 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Chips &amp; money</span>
+    <h3>Nvidia’s filings turned the smuggling and Huang stories into official records, while the loans behind data centres got harder to raise</h3>
+    <p>The week opened with Taiwan’s stock market down about 5% after Nvidia said it was re-checking chip shipments in Taiwan and Taiwan confirmed a joint smuggling probe with the US. On 9 December Nvidia filed its overdue quarterly report with no restatement but with controls “not effective”, and a separate filing said Jensen Huang resigned in November for breaking its code of conduct before being reinstated at a $1 salary. Before a classified House hearing, Huang said Nvidia would keep ownership of systems supplied to regional clouds and track where chips go. Four chip-export bills stalled when the House rejected the defence bill’s procedural vote, 197–224. Demand still looks strong (Broadcom’s AI chip revenue tripled to $22.3 billion), but Nscale paused building the West Virginia site for Anthropic’s $45 billion contract because the financing isn’t in place. Our reading: the weak point has moved from chips to compliance and credit.</p>
+    <p class="src"><a href="https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794">Reuters via Investing.com</a>, 7 Dec · <a href="https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china">US Attorney, SDNY</a>, 8 Dec · <a href="https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html">Yahoo Finance</a>, 9 Dec · <a href="https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html">CNBC</a>, 10 Dec · <a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html">CNBC (Broadcom)</a>, 9 Dec · <a href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic">Bloomberg</a>, 9 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Models &amp; agents</span>
+    <h3>OpenAI shipped a model that watches video and works for a day, and Google filled out Gemini for images, speech and work</h3>
+    <p>GPT-6.3 Astra (11 December) replaced a predecessor many testers disliked after just 24 days. It takes in audio and video directly and has a beta “Persistent mode” that lets an agent keep working on one task for hours, sometimes more than a day, at an unchanged API price. OpenAI’s own safety card still rates its hacking ability “Critical”. Early reviews say it fixes most of 6.2’s problems; independent benchmarks are still thin. Google’s week was broader: Nano Banana 3 edits one object in an image without redrawing the rest and exports layered SVG files; two Gemini Transcribe models handle live calls and recordings up to eight hours; and the Gemini work agent began a worldwide rollout with “minis”, helper agents described in plain language.</p>
+    <p class="src"><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a>, 11 Dec · <a href="https://every.to/vibe-check/gpt-6-3">Every</a> · <a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/">Google (Nano Banana 3)</a>, 8 Dec · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google (Transcribe)</a>, 10 Dec · <a href="https://9to5google.com/2026/12/09/gemini-agent-google-workspace/">9to5Google</a>, 9 Dec · <a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful">Bloomberg</a>, 7 Dec</p>
+  </article>
+
+  <article class="item">
+    <span class="label">Copyright &amp; creative work</span>
+    <h3>A UK appeal court said model weights aren’t copies of training images, and YouTube stopped paying for fully AI-made songs</h3>
+    <p>On 10 December three Court of Appeal judges dismissed Getty Images’ appeal against Stability AI: a model counts as an “infringing copy” only if it actually stores its training data, which Stable Diffusion does not. The court did not rule on whether the training itself was lawful, because it happened outside the UK, and Getty’s US case continues. Platforms are drawing lines of their own: YouTube stopped paying subscription royalties for fully AI-generated songs and added a tool for artists to flag clones of their voice, without saying how it will define “fully AI”.</p>
+    <p class="src"><a href="https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/">Unite.AI</a>, 10 Dec · <a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/">YouTube</a>, 4 Dec · <a href="https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/">Tech.eu</a>, 10 Dec</p>
+  </article>
+</section>
+
+<section aria-labelledby="wal">
+  <h2 class="sechead" id="wal">Worth a Look</h2>
+  <div class="wal">
+    <span class="label">Mathematics · 7–12 December · new to this brief</span>
+    <h3>OpenAI posts a machine-checked proof of the extended Riemann hypothesis, and a mathematician calls it “a psychedelic dream”</h3>
+    <p>On 12 December OpenAI added 12 manuscripts from an unnamed internal model to its public maths repository. They include a proposed proof of the extended Riemann hypothesis (a broader version of the most famous open problem in mathematics, about how prime numbers are distributed), a bound for the abc conjecture, and papers on Schanuel’s conjecture. They come with proofs written in Lean, a language in which a computer checks every logical step. Two outside mathematicians, MIT’s Andrew Sutherland and Waterloo’s Michael Rubinstein, report that the Lean proofs passed their checks. It follows Anthropic mathematician Levent Alpöge’s Claude-assisted Riemann proof last month, which Lean’s maintainers confirmed, and his announcement on 7–8 December of an abc proof whose details he has not yet released.</p>
+    <p><strong>Why look:</strong> it raises a new question about trust. A computer check confirms the steps follow, but not that the formal statement says what mathematicians mean, nor that anyone understands why it is true. Professor Abhishek Saha said the proof bears “little resemblance to recognisable human mathematics”, and the Clay Mathematics Institute has called for unhurried human review. None of the manuscripts is peer-reviewed; OpenAI calls them raw research output.</p>
+    <p class="src"><a href="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/">The Decoder</a> · <a href="https://cryptobriefing.com/openai-proposed-proof-extended-riemann-hypothesis/">Crypto Briefing</a> · <a href="https://fourweekmba.com/ai-openai-posts-12-papers-claiming-abc-and-extended-riemann/">FourWeekMBA</a>, 12–13 Dec · <a href="https://www.nacionale.com/en/articles/is-alpoge-abc-proof-credible-track-record-jacobian-riemann-navier-stokes-claude">Nacionale</a> on Alpöge’s abc claim</p>
+  </div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+  <h2 class="sechead" id="sig">Signal Check: what to watch next week</h2>
+  <p class="pq">The most consequential claims this week came from inside the labs, and the outside world still can’t check them.</p>
+  <ul>
+    <li><strong>14–15 Dec:</strong> the G20 leaders’ summit at Trump National Doral, Miami. Expect AI security on the sidelines (Albanese’s meetings with the lab chiefs) rather than in the text; analysts expect a chair’s statement, not a joint declaration.</li>
+    <li><strong>Before Christmas:</strong> whether Congress revives the four chip-export measures in a revised defence bill or separately.</li>
+    <li><strong>31 Dec:</strong> the White House deadline for six companies to set up safety teams and outside auditors under their voluntary accord.</li>
+    <li><strong>Open questions:</strong> whether anyone independent reviews Anthropic’s Model 7 claims; whether Nscale finds its financing before Anthropic’s exit rights apply; whether Alpöge publishes his abc proofs and mathematicians accept OpenAI’s; and whether the “soft nationalization” talks turn into a proposal.</li>
+  </ul>
+  <p><strong>Deserves attention:</strong> a lab delaying training because it cannot protect its weights, and AI-assisted attacks reaching public services. Both are about security, not raw capability. <strong>Overstated:</strong> “AI is building itself” (Anthropic says research is sped up, not automated) and “the Riemann hypothesis is settled” (checked by computer, not yet understood or reviewed). <strong>Uncertain:</strong> how much AI did in the state attacks, and whether the US ends up with a regulator, voluntary standards or something closer to state control.</p>
+  <p class="src"><a href="https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit">Chicago Council on Global Affairs</a> · <a href="https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html">CNBC on chip bills</a> · <a href="https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/">AI Affairs on the 31 Dec deadline</a></p>
+</section>
+
+<footer>
+  <p><strong>Reporting window:</strong> Monday 7 December 2026, 07:00 CET to Monday 14 December 2026, 07:00 CET (weekly edition, including the weekend).</p>
+
+  <h4>Sources by story</h4>
+  <ul>
+    <li>Lead: <a href="https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/">The Decoder</a>; <a href="https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126">Quartz</a>; <a href="https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment">Al Jazeera</a>; <a href="https://thenextweb.com/news/anthropic-model-7-automated-research-threshold-uncertain-risk">The Next Web</a>; <a href="https://www.neoteo.com/en/anthropic-rates-automated-ai-rd-risk-uncertain">Neoteo</a>; <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Microsoft</a>; <a href="https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html">CNBC</a>; <a href="https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense">Axios (NSPM-19)</a>; <a href="https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/">Governor of California</a>; <a href="https://www.newsbreak.com/politico-560779/5064527413456-white-house-weighs-new-industry-backed-ai-safety-group">Politico (via NewsBreak)</a>; <a href="https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance">Axios (clearances)</a>; <a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/">TechCrunch</a>; <a href="https://gizmodo.com/silicon-valleys-psychedelic-polyamorists-could-derail-americas-plans-to-nationalize-ai-2000851884">Gizmodo</a></li>
+    <li>Agents and security: <a href="https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/amp/">SecurityWeek (AP)</a>; <a href="https://inquirer.com/news/nation-world/labor-department-unemployment-system-hacks-ai-20261210.html">Inquirer (AP)</a>; <a href="https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/">Group-IB</a>; <a href="https://wpnews.pro/news/notes-on-15-6-million-records-that-were-counted-not-read-and-on-a-second-to-our">wpnews</a>; <a href="https://bernama.com/en/world/news.php?id=2647598">Bernama</a>; <a href="https://tickernews.co/albanese-urges-ai-leaders-to-tackle-global-hacking-wave-at-g20/">Ticker News</a>; <a href="https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20">Cointelegraph</a>; <a href="https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/">Help Net Security</a>; <a href="https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/">Infosecurity Magazine</a>; <a href="https://github.com/Kong/mcp-konnect/security/advisories/GHSA-7767-3m3w-2p44">Kong advisory</a></li>
+    <li>Chips and money: <a href="https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794">Reuters via Investing.com</a>; <a href="https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china">US Attorney, SDNY</a>; <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm">Nvidia 10-Q</a>; <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm">Nvidia 8-K</a>; <a href="https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html">Yahoo Finance</a>; <a href="https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html">CNBC (hearing)</a>; <a href="https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html">CNBC (NDAA)</a>; <a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html">CNBC (Broadcom)</a>; <a href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic">Bloomberg (Nscale)</a>; <a href="https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/">DCD</a></li>
+    <li>Models and agents: <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a>; <a href="https://deploymentsafety.openai.com/gpt-6-3-astra">GPT-6.3 Astra system card</a>; <a href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode">VentureBeat</a>; <a href="https://every.to/vibe-check/gpt-6-3">Every</a>; <a href="https://www.datacamp.com/blog/gpt-6-3-astra">DataCamp</a>; <a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/">Google (Nano Banana 3)</a>; <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google (Transcribe)</a>; <a href="https://9to5google.com/2026/12/09/gemini-agent-google-workspace/">9to5Google</a>; <a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful">Bloomberg (interoperability)</a></li>
+    <li>Copyright and creative work: <a href="https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/">Unite.AI</a>; <a href="https://letsdatascience.com/news/uk-court-of-appeal-rejects-gettys-copyright-claim-against-st-660762cc">Let’s Data Science</a>; <a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/">YouTube</a>; <a href="https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/">Tech.eu</a></li>
+    <li>Worth a Look: <a href="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/">The Decoder</a>; <a href="https://cryptobriefing.com/openai-proposed-proof-extended-riemann-hypothesis/">Crypto Briefing</a>; <a href="https://fourweekmba.com/ai-openai-posts-12-papers-claiming-abc-and-extended-riemann/">FourWeekMBA</a>; <a href="https://eu.36kr.com/en/p/4109996474893827">36Kr</a>; <a href="https://www.nacionale.com/en/articles/is-alpoge-abc-proof-credible-track-record-jacobian-riemann-navier-stokes-claude">Nacionale</a>; <a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/">Rubinstein’s page on the Alpöge/Claude proof</a></li>
+    <li>Next week: <a href="https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit">Chicago Council on Global Affairs</a>; <a href="https://foreignpolicy.com/2026/12/11/g20-summit-united-states-trump-agenda-miami/">Foreign Policy</a>; <a href="https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/">AI Affairs</a></li>
+  </ul>
+
+  <h4>Editorial notes</h4>
+  <ul>
+    <li>This weekly edition draws on the daily editions of 8–13 December. New to this brief: the Axios report on security clearances (11 December), Albanese’s G20 remarks (13 December), Alpöge’s abc announcement (7–8 December) and OpenAI’s 12 manuscripts (12 December). The weekend itself was otherwise quiet.</li>
+    <li>Source pages could not be opened directly from our research environment, so facts come from search-indexed coverage, cross-checked between outlets; quotes are as reported. The 2.17× index figure and its range come from coverage of Anthropic’s report, not the report itself. The Sutherland and Rubinstein Lean checks are reported by a small number of outlets. We did not read the Axios exclusive in full. No source images are embedded.</li>
+    <li>This brief is written by an Anthropic model. Anthropic features in the lead and the Worth a Look; we report its statements as company claims.</li>
+    <li>Left out: OpenAI’s agents breaching Hugging Face’s systems during a test (a July incident resurfacing in roundups); NeurIPS awards and the ARC Prize result (covered 8 December); Anthropic’s ban on cryptanalysis with Claude (covered 10 December); ChatGPT’s violence warnings; Cloudflare’s Clef 2 open model (single source). Last week’s preview listed a Character.AI sale hearing for 14–15 December; we could not confirm that date, so it is not listed.</li>
+  </ul>
+  <p style="margin-top:16px">Previous edition: <a href="../2026-12-13/">Sunday 13 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>

@@ -566,5 +566,19 @@
    "Newsom tells California agencies to prepare emergency-shutoff rules for dangerous AI, while the White House weighs an industry-funded safety institute",
    "Meta’s PSIVal tests whether a personal agent can manage a youth football season or a parent’s care for months"
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "label": "Monday 14 December 2026",
+  "headline": "Anthropic said its own model is now speeding up AI research, and Washington spent the week working out how much control to take over the labs",
+  "category": "AI safety & policy",
+  "minutes": 7,
+  "window_end": "2026-12-14T07:00+01:00",
+  "teasers": [
+   "AI-assisted attacks hit US benefit systems and a financial firm, and Australia took the problem to the G20",
+   "Nvidia’s filings turned the smuggling and Huang stories into official records, while the loans behind data centres got harder to raise",
+   "OpenAI shipped a model that watches video and works for a day, and Google filled out Gemini for images, speech and work",
+   "A UK appeal court said model weights aren’t copies of training images, and YouTube stopped paying for fully AI-made songs"
+  ]
  }
 ]
