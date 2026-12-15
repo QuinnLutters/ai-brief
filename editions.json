@@ -580,5 +580,19 @@
    "OpenAI shipped a model that watches video and works for a day, and Google filled out Gemini for images, speech and work",
    "A UK appeal court said model weights aren’t copies of training images, and YouTube stopped paying for fully AI-made songs"
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "label": "Tuesday 15 December 2026",
+  "headline": "Google and OpenAI launch consumer agents on the same day: a free Gemini agent that makes phone calls, and a ChatGPT mode that drives your Mac by voice",
+  "category": "Agents",
+  "minutes": 5,
+  "window_end": "2026-12-15T07:00+01:00",
+  "teasers": [
+   "AI security takes over the G20 summit in Miami as leaders corner the heads of the big labs",
+   "The “AI Hulud” worm hides credential stealers in coding-agent settings files, so opening a repository can be enough to get infected",
+   "Anthropic’s shares slip as 303 million locked-up shares become sellable today, a week before it joins the Nasdaq-100",
+   "South Korea opens a free, government-funded AI assistant for every citizen, built on domestic models"
+  ]
  }
 ]
