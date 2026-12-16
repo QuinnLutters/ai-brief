@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 16 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Wednesday 16 December 2026 · Window: Tue 15 Dec 07:00 – Wed 16 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Research</span>
+<h1>OpenAI says an unreleased model proved Beal’s conjecture, a $1 million maths problem open since 1993. No outside mathematician has checked it yet</h1>
+<p class="stand">The company posted a 45-page paper and a machine-checkable proof on GitHub. If it holds up, it would be the most famous open problem an AI has solved. That is still a big “if”.</p>
+
+<figure class="num">
+<div><strong>1993</strong><em>year the conjecture was posed, as a generalisation of Fermat’s Last Theorem</em></div>
+<div><strong>45</strong><em>pages in OpenAI’s paper, credited only to “OpenAI”</em></div>
+<div><strong>0</strong><em>independent reviews by mathematicians published when this edition closed</em></div>
+<figcaption>Sources: coverage by Unite.ai, Crypto Briefing and Unusual Whales, 15–16 December; background from Wikipedia.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> OpenAI published a paper titled “Beal’s conjecture and primes of order three” in its public GitHub repository for maths results, saying an unreleased internal model produced the proof. Beal’s conjecture says that if A<sup>x</sup> + B<sup>y</sup> = C<sup>z</sup>, with all exponents at least 3, then A, B and C must share a prime factor. The American Mathematical Society holds a $1 million prize for a solution.</p>
+
+<p><strong>The Lean part:</strong> The paper comes with a formal proof in Lean, a proof assistant in which a computer checks every logical step. One outlet reports that it compiles without errors. Two details matter: the formal proof targets a statement of the conjecture taken from Google DeepMind’s public “formal conjectures” collection, not one OpenAI wrote itself; and OpenAI’s own guide says the Lean proof uses a different argument from the written paper, with Fermat’s Last Theorem following as a consequence.</p>
+
+<blockquote>Our reading: a Lean proof that checks is strong evidence, but only if the formal statement really says what the conjecture says, and the proof leans on nothing unproven. That is exactly what experts will now look at.</blockquote>
+
+<p><strong>Why it matters:</strong> AI labs have spent 2026 claiming results on harder and harder open problems. A confirmed proof of a named, prize-carrying conjecture would move the argument from “AI helps mathematicians” to “AI settles questions humans could not”.</p>
+
+<p><strong>What we don’t know:</strong> whether the written proof is sound; which model did the work and with how much human steering; and whether a mismatch hides in the formal statement. OpenAI itself warns that results without Lean formalisation could contain errors. Coverage agrees the claim does not currently qualify for the prize.</p>
+
+<p class="src">Sources: <a href="https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/">Unite.ai</a> · <a href="https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/">Crypto Briefing</a> · <a href="https://unusualwhales.com/news/openai-internal-model-proves-beal-conjecture">Unusual Whales</a> · <a href="https://goremy.ai/blog/articles/openai-beals-conjecture-proof-claim">Remy</a>, 15–16 Dec</p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://en.wikipedia.org/wiki/Beal_conjecture">Beal’s conjecture explained</a>, with the cases proven before.</li>
+<li><a href="https://arxiv.org/pdf/2612.02169">The arXiv paper on OpenAI’s Nagata’s-conjecture formalisation</a>, a good primer on why statement-matching matters.</li>
+<li><a href="https://arxiv.org/pdf/2605.13171">Formal Conjectures</a>, the DeepMind-led collection of formalised open problems the Lean proof targets.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Chips &amp; policy · 15 December</span>
+<h3>Nvidia stops shipping four AI chips to China that US rules still allow, without saying why</h3>
+<p>Reuters, citing two people familiar with the matter, reported that Nvidia told Chinese customers it is suspending shipments of the L20, RTX Pro 5000, RTX Pro 6000D and RTX Pro 5500, and cancelled small December shipments of the 5500. Some reports name only three chips. Neither the reason nor the duration was given. It follows heavy congressional scrutiny, including Senator Elizabeth Warren’s request for details of export licences. Chinese tech giants had reportedly ordered about $35 billion of the 5500.</p>
+<p class="src"><a href="https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html">CNBC (Reuters)</a> · <a href="https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-four-224600706.html">Yahoo Finance</a> · <a href="https://gizmodo.com/nvidia-reportedly-pausing-legal-ai-chip-sales-to-china-amid-congressional-scrutiny-2000852842">Gizmodo</a>, 15 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Policy · 15 December</span>
+<h3>The G20’s final declaration calls AI “Super Intelligence” at US request, and warns about AI cyber risks without creating anything to manage them</h3>
+<p>Leaders closed the Miami summit with the non-binding Doral Declaration. A footnote explains that, “out of respect for the Presidency”, it says “Super Intelligence (SI), which some countries refer to as Artificial Intelligence (AI)”. The text calls for safe, secure and trustworthy deployment and flags cyber risks to digital and critical infrastructure. But it endorses September’s light-touch Carolina Principles, which avoid new regulators, and leaves each country in control. Brazil declined to sign, so it is not a consensus communiqué.</p>
+<p class="src"><a href="https://www.thestatesman.com/world/g20s-doral-declaration-calls-ai-super-intelligence-out-of-respect-for-us-presidency-1503674905.html">The Statesman</a> · <a href="https://www.aninews.in/news/world/us/greatest-asset-is-people-g20-leaders-flag-cyber-risks-from-ai-call-for-safe-human-centric-innovation20261216040119/">ANI</a> · <a href="https://en.nocutnews.co.kr/news/6622398">Nocut News</a> · <a href="https://www.latintimes.com/g20-declaration-super-intelligence-omits-climate-ukraine-602832">Latin Times</a>, 15–16 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Agents &amp; security · reported 15 December</span>
+<h3>Attackers use a critical Vite flaw to plant a backdoor that steals Claude Code, Codex and Gemini CLI logins from developers’ machines</h3>
+<p>The bug (CVE-2026-140097, severity 9.1 of 10) only affects dev servers reachable from the network via <code>--host</code> or <code>server.host</code>. Status: confirmed exploitation of an already-patched flaw; fixed versions reached npm on 9 November. Threat-intelligence firm Lupovis found an implant hidden at a <code>/_sw_rpc</code> path that grabs AI coding-tool tokens, including the macOS Keychain copy of Claude Code’s login, plus cloud, Kubernetes and SSH keys, and can escalate to root through Docker. Mitigation the sources support: update Vite, don’t expose dev servers to the network, and rotate credentials on any machine that ran an exposed, unpatched one.</p>
+<p class="src"><a href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html">The Hacker News</a> · <a href="https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html">CSO Online</a> · <a href="https://thecybersecguru.com/news/vite-cve-2026-140097-sw-rpc-credential-theft/">The CyberSec Guru</a></p>
+</article>
+
+<article class="item">
+<span class="label">Legal · reported 14–15 December · new to this brief</span>
+<h3>Unsealed filings show Meta planned to buy up to 20 million books, cut off their spines and scan them to train its AI</h3>
+<p>Court documents reviewed by Politico describe “Project Vellum”: one slide weighed spending $20–80 million to acquire a million books within one to two weeks, and Meta at one point reserved the available supply of book scanners. A slide said training on pirated books was not acceptable, but buying and destructively scanning them was, citing the 2025 ruling that Anthropic’s scanning of purchased books was lawful. The files show plans, not how many books were actually scanned.</p>
+<p class="src"><a href="https://thenextweb.com/news/meta-project-vellum-book-scanning-politico">The Next Web</a> · <a href="https://news.slashdot.org/story/26/12/14/1653214/inside-metas-secretive-book-scanning-initiative-project-vellum">Slashdot</a>, 14 Dec · <a href="https://cryptobriefing.com/meta-project-vellum-scanner-supply-ai-books/">Crypto Briefing</a></p>
+</article>
+
+<article class="item">
+<span class="label">Infrastructure · filed 14 December</span>
+<h3>Cloudflare signs an $8.6 billion, seven-year deal with an unnamed AI company, for CPUs rather than GPUs</h3>
+<p>In an SEC filing, Cloudflare said the deal includes $7.9 billion for CPU compute infrastructure and over $750 million in other cloud services. Its rationale, and its own forecast: agents, which spend much of their time calling tools and browsing rather than running models, will outnumber humans online 1,000 to 1 within five years. The customer was not named.</p>
+<p class="src"><a href="https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm">Cloudflare 8-K, exhibit 99.1</a>, 14 Dec</p>
+</article>
+
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">The biggest claim of the day is also the easiest to check, and the checking has barely begun.</p>
+<p><strong>Deserves attention:</strong> the Vite exploitation. It is confirmed, patched and directly actionable, and it is the second campaign in a week aimed at AI coding-tool credentials. Developer logins for agents are now a target in their own right.</p>
+<p><strong>Overstated:</strong> headlines saying OpenAI “solved” Beal’s conjecture. The accurate version: OpenAI says its model produced a proof, and a computer-checked formal version exists, but no outside expert has confirmed the two match. Also the G20’s “Super Intelligence”: a change of name, not a change of policy.</p>
+<p><strong>Uncertain:</strong> why Nvidia halted legal chip sales and for how long; who Cloudflare’s customer is; and what mathematicians conclude about Beal, which could take weeks.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Tuesday 15 December 2026, 07:00 CET to Wednesday 16 December 2026, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Beal’s conjecture: <a href="https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/">Unite.ai</a>; <a href="https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/">Crypto Briefing</a>; <a href="https://unusualwhales.com/news/openai-internal-model-proves-beal-conjecture">Unusual Whales</a>; <a href="https://fourweekmba.com/ai-openai-says-its-model-proved-beals-conjecture-a-1m-prize/">FourWeekMBA</a>; <a href="https://goremy.ai/blog/articles/openai-beals-conjecture-proof-claim">Remy</a>; <a href="https://officechai.com/ai/openai-beals-conjecture/">OfficeChai</a>; <a href="https://www.clubic.com/actualite-644641-openai-s-attaque-a-la-conjecture-de-beal-une-ia-peut-elle-resoudre-ce-defi-mathematique.html">Clubic</a>; <a href="https://en.wikipedia.org/wiki/Beal_conjecture">Wikipedia</a>; <a href="https://arxiv.org/pdf/2612.02169">arXiv 2612.02169</a></li>
+<li>Nvidia: <a href="https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html">CNBC (Reuters)</a>; <a href="https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-four-224600706.html">Yahoo Finance</a>; <a href="https://gizmodo.com/nvidia-reportedly-pausing-legal-ai-chip-sales-to-china-amid-congressional-scrutiny-2000852842">Gizmodo</a>; <a href="https://www.latintimes.com/nvidia-halts-china-ai-chip-shipments-602784">Latin Times</a></li>
+<li>G20 Doral Declaration: <a href="https://www.thestatesman.com/world/g20s-doral-declaration-calls-ai-super-intelligence-out-of-respect-for-us-presidency-1503674905.html">The Statesman</a>; <a href="https://www.aninews.in/news/world/us/greatest-asset-is-people-g20-leaders-flag-cyber-risks-from-ai-call-for-safe-human-centric-innovation20261216040119/">ANI</a>; <a href="https://en.nocutnews.co.kr/news/6622398">Nocut News</a>; <a href="https://www.latintimes.com/g20-declaration-super-intelligence-omits-climate-ukraine-602832">Latin Times</a>; <a href="https://tass.com/world/2235863">TASS</a>; <a href="https://www.techrepublic.com/article/news-g20-us-ai-regulation-principles/">TechRepublic (Carolina Principles)</a></li>
+<li>Vite CVE-2026-140097: <a href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html">The Hacker News</a>; <a href="https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html">CSO Online</a>; <a href="https://thecybersecguru.com/news/vite-cve-2026-140097-sw-rpc-credential-theft/">The CyberSec Guru</a>; <a href="https://aviatrix.ai/threat-research-center/attackers-exploit-critical-vite-bug-cve-2026-140097-backdoor-claude-code-codex-2026/">Aviatrix</a></li>
+<li>Project Vellum: <a href="https://thenextweb.com/news/meta-project-vellum-book-scanning-politico">The Next Web</a>; <a href="https://news.slashdot.org/story/26/12/14/1653214/inside-metas-secretive-book-scanning-initiative-project-vellum">Slashdot</a>; <a href="https://cryptobriefing.com/meta-project-vellum-scanner-supply-ai-books/">Crypto Briefing</a>; <a href="https://news.sulat.com/2026/12/15/meta-project-vellum/">Sulat</a></li>
+<li>Cloudflare: <a href="https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm">SEC filing</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Timing: the Beal paper, the Nvidia report, the G20 declaration and the Vite coverage fall inside the window. Project Vellum (Politico, 14 December) and Cloudflare’s filing (14 December) are slightly older and were not covered here before; they are labelled with their dates.</li>
+<li>Source pages could not be opened directly from our research environment. Facts come from search-indexed coverage, cross-checked between outlets; we did not read OpenAI’s GitHub repository or the declaration text ourselves. Reports differ on whether Nvidia’s halt covers three or four named chips, and on whether South Africa signed the G20 text.</li>
+<li>No Worth a Look today: we found no paper, demo or creative build in the window we could verify well enough.</li>
+<li>This brief is written by an Anthropic model. Anthropic products and a ruling involving Anthropic appear in the Vite and Vellum stories; we applied the same standard as for any other company.</li>
+<li>Left out: Allstate’s November outage (the cause is still unconfirmed); the UK competition probe into Meta and WhatsApp agents (opened 9 December); a reported Anthropic data-centre lease in Sydney and a “Lyria 4” launch, neither of which we could confirm; the scientists’ letter on air-gapping hacking-capable models (published earlier); trading in Anthropic shares after its lockup expiry (no reporting found).</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-15/">Tuesday 15 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>

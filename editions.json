@@ -594,5 +594,19 @@
    "Anthropic’s shares slip as 303 million locked-up shares become sellable today, a week before it joins the Nasdaq-100",
    "South Korea opens a free, government-funded AI assistant for every citizen, built on domestic models"
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "label": "Wednesday 16 December 2026",
+  "headline": "OpenAI says an unreleased model proved Beal’s conjecture, a $1 million maths problem open since 1993. No outside mathematician has checked it yet",
+  "category": "Research",
+  "minutes": 5,
+  "window_end": "2026-12-16T07:00+01:00",
+  "teasers": [
+   "Nvidia stops shipping four AI chips to China that US rules still allow, without saying why",
+   "The G20’s final declaration calls AI “Super Intelligence” at US request, and warns about AI cyber risks without creating anything to manage them",
+   "Attackers use a critical Vite flaw to plant a backdoor that steals Claude Code, Codex and Gemini CLI logins from developers’ machines",
+   "Unsealed filings show Meta planned to buy up to 20 million books, cut off their spines and scan them to train its AI"
+  ]
  }
 ]
