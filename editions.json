@@ -608,5 +608,19 @@
    "Attackers use a critical Vite flaw to plant a backdoor that steals Claude Code, Codex and Gemini CLI logins from developers’ machines",
    "Unsealed filings show Meta planned to buy up to 20 million books, cut off their spines and scan them to train its AI"
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "label": "Thursday 17 December 2026",
+  "headline": "Four US states sue OpenAI, Anthropic, Google, Meta and five other labs, asking a judge to pause training of “high-risk” models until outsiders say they are safe",
+  "category": "Policy",
+  "minutes": 5,
+  "window_end": "2026-12-17T07:00+01:00",
+  "teasers": [
+   "Google DeepMind releases Gemini Titanium, a hacking-capable defence model it will not give to the public",
+   "Google agrees to pay a record $1 billion after the FTC says it switched Gemini on for children under 13 without parental consent",
+   "Anthropic says 43,000 agents ran at once on its internal platform, eight per employee, while its jobs data still shows no effect on pay or unemployment",
+   "Anthropic, OpenAI and Meta shut down a Moscow-linked operation that used their AI to lure foreign men into Russia’s army"
+  ]
  }
 ]
