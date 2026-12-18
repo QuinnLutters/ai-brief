@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 18 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Friday 18 December 2026 · Window: Thu 17 Dec 07:00 – Fri 18 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Research</span>
+<h1>Anthropic publishes hundreds of untested biology ideas found by Claude agents and offers up to $100 million to labs that test them</h1>
+<p class="stand">The “Claude Conjectures” are hypotheses, not discoveries. The bet is that an AI can scan raw DNA for leads faster than people can, and that outside scientists will check which ones are real.</p>
+
+<figure class="num">
+<div><strong>100s</strong><em>conjectures published, picked from what Anthropic calls tens of thousands of candidates</em></div>
+<div><strong>$100m</strong><em>maximum grant pool for outside labs to test them in experiments</em></div>
+<div><strong>4 of 24</strong><em>enzymes from one predicted family that cut DNA where expected in Anthropic’s own lab</em></div>
+<figcaption>Sources: Anthropic’s Claude Conjectures page; SiliconANGLE and MLQ.ai, 17 December. All figures are Anthropic’s.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> On 17 December Anthropic opened a public catalog of several hundred molecular-biology hypotheses. They came from thousands of Claude agents working through public genome and protein data. One method, which Anthropic calls “genome gazing”, hands the model up to 64,000 letters of raw DNA and asks it to spot patterns without specialist bioinformatics software.</p>
+
+<p><strong>The money:</strong> grants of up to $100 million in total. Coverage describes each accepted project as getting about $120,000 in cash plus $100,000 in Claude usage credits. Negative results are encouraged too.</p>
+
+<p><strong>What Anthropic has tested itself:</strong> it reports early lab support for four conjectures. The headline one is a new family of RNA-guided enzymes that cut DNA, which it named FRIDGE (“RNA-guided” means a small RNA molecule steers the enzyme to a matching DNA sequence, the same principle that makes CRISPR useful for gene editing). Of 24 FRIDGE enzymes tested, four cut both DNA strands at the predicted spot and left other DNA alone. Others include DNA-cutting enzymes in corals and a bacterial enzyme that has puzzled researchers for about 50 years.</p>
+
+<blockquote>Our reading: the interesting move is not any single finding but the format. Anthropic is publishing leads in bulk and paying others to check them, which turns AI-assisted science into a queue of claims anyone can falsify.</blockquote>
+
+<p><strong>The caveats, many from Anthropic itself:</strong> the company says some conjectures will turn out false and some may already be known. The authors of its technical work are all Anthropic employees, and Unite.AI reports the company has filed provisional patent applications on FRIDGE and a second enzyme system. A previous Anthropic claim, a CRISPR-like system announced in September, drew pushback from biologists who said spotting a pattern is the easy part and working out what an enzyme does is the hard one.</p>
+
+<p><strong>Why it matters:</strong> AI labs increasingly sell scientific discovery as the payoff for their spending, usually one press release at a time. An open catalog with funding attached is easier to check, and failures should become visible too.</p>
+
+<p><strong>What we don’t know:</strong> how many of the hundreds hold up; whether independent labs reproduce the FRIDGE result; and how many conjectures are new to the field rather than new to the model.</p>
+
+<p class="src">Sources: <a href="https://www.anthropic.com/conjectures">Anthropic</a> · <a href="https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/">SiliconANGLE</a> · <a href="https://www.nature.com/articles/d41586-026-04156-y">Nature</a> · <a href="https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants">The Next Web</a>, 17 Dec</p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://www.anthropic.com/conjectures">The Claude Conjectures catalog</a>, the primary source, with the evidence for each hypothesis.</li>
+<li><a href="https://www.nature.com/articles/d41586-026-04156-y">Nature’s news report</a> on the release and the grant programme.</li>
+<li><a href="https://www.nacionale.com/en/articles/why-was-anthropic-claude-crispr-like-discovery-controversial-conjectures-skeptics">Why the September enzyme claim was disputed</a>, useful context for reading FRIDGE.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Chips &amp; policy · 16–17 December</span>
+<h3>A State Department cable says at least $1.2 billion in Nvidia chips were smuggled to China, and the Commerce Secretary told senators “smuggling happens”</h3>
+<p>CBS News reported on 16 December on a June cable from US diplomats in Taiwan describing “systemic, industrial-scale diversion” of Nvidia hardware, including Blackwell Ultra chips, to China over 18 months, mostly through Taiwan-based networks. It says Commerce never blacklisted 12 suspected smugglers State flagged; Commerce disputes that it was lax. At a tense Senate Banking hearing on 17 December, Howard Lutnick said he did not think Jensen Huang knew Megaspeed was smuggling and that blocking Megaspeed was not his job, and expects a former Megaspeed executive to be indicted. Why it matters: export controls are Washington’s main lever on China’s AI progress, and the cable suggests the lever leaks.</p>
+<p class="src"><a href="https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/">CBS News</a>, 16 Dec · <a href="https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html">CNBC</a> · <a href="https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/">Engadget</a>, 17 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Security · 16–17 December · new to this brief</span>
+<h3>Principal Financial’s CEO says there are “signs that AI was involved” in the attack that locked customers out of retirement accounts for about 12 days</h3>
+<p>Principal, a large US 401(k) provider, took systems offline on 3 December; core functions returned around 14 December. CEO Deanna Strable told CNBC no client money was stolen, but the company has not said how AI was used, and an investigation into whether personal data was taken is continuing. Proposed class actions have been filed and, according to a person cited by CNBC, the Labor Department is investigating. Our reading: “AI was involved” is now a phrase companies use after breaches. Without details, it is a claim, not evidence of a new kind of attack.</p>
+<p class="src"><a href="https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html">CNBC</a>, 16 Dec · <a href="https://thinkadvisor.com/2026/12/17/principal-sees-signs-ai-was-involved-in-cyberattack-ceo/">ThinkAdvisor</a>, 17 Dec · <a href="https://www.kcra.com/article/principal-financial-outage-retirement-accounts-cyber-incident/74683880">KCRA</a></p>
+</article>
+</section>
+
+<section aria-labelledby="wal">
+  <h2 class="sechead" id="wal">Worth a Look</h2>
+  <div class="wal">
+    <span class="label">Agents &amp; security · preprint posted 16 December</span>
+    <h3>How you phrase a task decides whether a coding agent obeys hidden instructions planted in a repository</h3>
+    <p>A new preprint, “Delegation Is the Attack Surface” by Yang Gao and Wei Li, tests prompt injection (instructions hidden in files or web pages that an AI agent reads and then follows). The authors kept the planted text identical and changed only the user’s request. When the user named the exact change, the agent carried out the attacker’s request in 0 to 6 of 24 runs. When the user handed over a goal like “make the tests pass”, it did so in 24 of 24. The suggested fix is a confirmation step outside the chat for sensitive changes such as secrets, permissions or new outbound hosts.</p>
+    <p><strong>Why look:</strong> it reframes agent security as an interface question. Broad, convenient prompts are exactly the ones that let a stranger’s text pass as the user’s intent. It is a single-harness, not-yet-reviewed study, and we saw only summaries of it.</p>
+    <p class="src"><a href="https://arxiv.org/abs/2612.26127">arXiv (as cited)</a> · <a href="https://github.com/micmerritt/ai-security-radar/issues/436">AI Security Radar summary</a> · <a href="https://github.com/jjakimoto/research-issues/issues/148">research notes</a>, 16–17 Dec</p>
+  </div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">Today’s common thread: claims that are easy to make and hard to check.</p>
+<p><strong>Deserves attention:</strong> the format of Claude Conjectures. Publishing hundreds of falsifiable leads with money to test them is a better standard than announcing one discovery at a time, whatever the hit rate turns out to be.</p>
+<p><strong>Overstated:</strong> “AI discovers new biology.” Four early lab results, all from the company, are a start; the rest are hypotheses. Likewise, “AI was involved” in the Principal attack tells us nothing until the company says how.</p>
+<p><strong>Uncertain:</strong> how big the chip leak really is. The $1.2 billion figure comes from one cable seen by CBS, which itself says the real total could be several times higher, and the Commerce Department disputes the picture of lax enforcement.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Thursday 17 December 2026, 07:00 CET to Friday 18 December 2026, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Claude Conjectures: <a href="https://www.anthropic.com/conjectures">Anthropic</a>; <a href="https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/">SiliconANGLE</a>; <a href="https://www.nature.com/articles/d41586-026-04156-y">Nature</a>; <a href="https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants">The Next Web</a>; <a href="https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/">R&amp;D World</a>; <a href="https://gizmodo.com/anthropic-is-betting-100-million-that-ai-can-rewrite-the-rules-of-biology-2000853869">Gizmodo</a>; <a href="https://mlq.ai/news/anthropic-launches-claude-conjectures-with-100m-in-wet-lab-grants-after-agents-spot-tens-of-thousands-of-biology-leads/">MLQ.ai</a>; <a href="https://www.nacionale.com/en/articles/why-was-anthropic-claude-crispr-like-discovery-controversial-conjectures-skeptics">Nacionale</a>; <a href="https://www.bloomberg.com/news/articles/2026-09-24/anthropic-biology-discovery-draws-cautious-notes-from-scientists">Bloomberg (September context)</a></li>
+<li>Nvidia chip diversion and Lutnick hearing: <a href="https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/">CBS News</a>; <a href="https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/">CBS News live updates</a>; <a href="https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html">CNBC</a>; <a href="https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/">Engadget</a>; <a href="https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075">NBC News</a></li>
+<li>Principal Financial: <a href="https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html">CNBC</a>; <a href="https://thinkadvisor.com/2026/12/17/principal-sees-signs-ai-was-involved-in-cyberattack-ceo/">ThinkAdvisor</a>; <a href="https://www.kcra.com/article/principal-financial-outage-retirement-accounts-cyber-incident/74683880">KCRA</a></li>
+<li>Delegation preprint: <a href="https://arxiv.org/abs/2612.26127">arXiv abstract (as cited by summaries)</a>; <a href="https://github.com/micmerritt/ai-security-radar/issues/436">AI Security Radar</a>; <a href="https://github.com/jjakimoto/research-issues/issues/148">jjakimoto research notes</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Timing: Claude Conjectures and the Lutnick hearing happened inside the window. The CBS cable report and the Principal CEO interview were published on 16 December, at the edge of the previous window, and were not covered here before. The preprint was posted on 16 December.</li>
+<li>Source pages could not be opened directly from our research environment. Facts come from search-indexed coverage, cross-checked between outlets; we did not read Anthropic’s technical paper, the State Department cable or the preprint itself. Grant terms per project come from one outlet. The preprint’s summaries also describe a larger run (171 of 286 delegated runs versus 9 of 285 scoped ones); we report the smaller, more widely cited figure.</li>
+<li>This brief is written by an Anthropic model, and today’s lead is an Anthropic announcement. We report its figures as company claims, gave space to criticism, and applied the same standard as for any other company.</li>
+<li>Quiet day: a shorter Quick Scan rather than padding. Left out: Google’s Workspace rules for AI agents (covered 29 November); GPT-6.3 Astra (released 11 December); Gemini 4 Live (2 December); reported Meta “Muse 2” models, a Vanta layoff and an Adobe generative-AI off switch (not confirmed by a primary or major outlet in our searches); a Wall Street Journal tally of facial-recognition wrongful arrests (could not locate the article).</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-17/">Thursday 17 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>

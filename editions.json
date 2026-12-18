@@ -622,5 +622,18 @@
    "Anthropic says 43,000 agents ran at once on its internal platform, eight per employee, while its jobs data still shows no effect on pay or unemployment",
    "Anthropic, OpenAI and Meta shut down a Moscow-linked operation that used their AI to lure foreign men into Russia’s army"
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "label": "Friday 18 December 2026",
+  "headline": "Anthropic publishes hundreds of untested biology ideas found by Claude agents and offers up to $100 million to labs that test them",
+  "category": "Research",
+  "minutes": 5,
+  "window_end": "2026-12-18T07:00+01:00",
+  "teasers": [
+   "A State Department cable says at least $1.2 billion in Nvidia chips were smuggled to China, and the Commerce Secretary told senators “smuggling happens”",
+   "Principal Financial’s CEO says there are “signs that AI was involved” in the attack that locked customers out of retirement accounts for about 12 days",
+   "How you phrase a task decides whether a coding agent obeys hidden instructions planted in a repository"
+  ]
  }
 ]
