@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 19 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Saturday 19 December 2026 · Window: Fri 18 Dec 07:00 – Sat 19 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Models · announced 17 December</span>
+<h1>Mistral releases Mistral 5 Flash and Nano as open-weight previews, pretrained together with Nvidia’s Nemotron team</h1>
+<p class="stand">Europe’s best-known AI lab now has open models it says nearly match DeepSeek’s best on a common benchmark, for about 20 cents per million input tokens. The licence is less open than the word “open” suggests.</p>
+
+<figure class="num">
+<div><strong>422B</strong><em>total parameters in Flash, of which about 24B are active for each word it produces</em></div>
+<div><strong>40.4</strong><em>Flash on the Artificial Analysis Intelligence Index, by Mistral’s figures, against 40.6 for DeepSeek</em></div>
+<div><strong>$0.21</strong><em>per million input tokens for Flash via the API ($0.60 output); Nano costs half</em></div>
+<figcaption>Sources: Mistral announcement and Hugging Face model card; VentureBeat, MarkTechPost, The Next Web, 17–18 December. Benchmark figures are Mistral’s own.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> On 17 December Mistral published two models as “public previews”: Mistral 5 Flash and the smaller Mistral 5 Nano (about 95 billion parameters, roughly 7 billion active). Both are mixture-of-experts models, meaning only a slice of the network switches on for each step, which keeps them cheaper to run than their size implies. Both read text and images and accept up to 1 million tokens of context. The weights are downloadable from Hugging Face, and the models are also on Mistral’s API.</p>
+
+<p><strong>The Nvidia part:</strong> Mistral says the models were pretrained from scratch jointly by its team and Nvidia’s Nemotron pretraining team, with Mistral doing the post-training (the stage that turns a raw model into a useful assistant). For Nvidia, which sells most of the chips, co-building a European lab’s flagship is a step further into making models itself.</p>
+
+<p><strong>The claims:</strong> Mistral says both previews beat its previous flagship while being a fraction of its size, and VentureBeat reports Nano runs on a single high-end data-centre GPU. Independent tests have not yet been published, and reviewers note coding is a relative weak spot.</p>
+
+<blockquote>Our reading: the size-to-quality ratio is the story. A model you can run on one GPU that sits close to the open-weight frontier matters more to companies that want to keep data in-house than one more record on a leaderboard.</blockquote>
+
+<p><strong>The licence:</strong> the models ship under a “Mistral 5 Ecosystem Open-Weight License”, described as a modified MIT licence. According to the model card, organisations with more than $1 billion in annual revenue, or anyone selling the model as a hosted service, need a separate agreement. One analysis argues this is stricter than the licence of Mistral’s previous large model. Anyone planning to build on it should read the licence file itself.</p>
+
+<p><strong>Why it matters:</strong> Chinese labs have dominated open-weight releases this year. A competitive European alternative gives businesses bound by EU data rules another model they can host themselves.</p>
+
+<p><strong>What we don’t know:</strong> how the previews hold up in independent testing; what changes before a final release; and how much of the training recipe and data came from Nvidia.</p>
+
+<p class="src">Sources: <a href="https://mistral.ai/news/mistral-5/">Mistral</a> · <a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview">Hugging Face model card</a> · <a href="https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu">VentureBeat</a> · <a href="https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia">The Next Web</a> · <a href="https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/">MarkTechPost</a>, 17–18 Dec</p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://mistral.ai/news/mistral-5/">Mistral’s announcement</a>, with its benchmark tables.</li>
+<li><a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview">The Flash model card</a>, including licence terms and hardware notes.</li>
+<li><a href="https://www.beri.net/article/mistral-5-flash-nano-open-weight-preview-0-21-per-million-artificial-analysis-40-4-1b-revenue-license-self-host-8xh100-evaluation-checklist">A critical read of the licence</a> and what self-hosting takes.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Chips &amp; policy · 18 December</span>
+<h3>Nvidia tells AI cloud providers to vet their customers’ customers and report suspected export violations to it</h3>
+<p>CNBC reported on Friday, citing compliance documents it has seen, that Nvidia is asking “neoclouds” (smaller companies that rent out GPU computing) to check the firms using their capacity further down the chain, keep records for Nvidia to inspect, and report suspected breaches of US export rules directly to Nvidia. Two people told CNBC they expect some chip shipments to slow as a result. The demands follow US rules, in force since 19 November, limiting Chinese firms’ remote access to advanced chips. Why it matters: after this week’s smuggling reports, Nvidia is pushing the policing job onto its customers.</p>
+<p class="src"><a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html">CNBC</a>, 18 Dec · <a href="https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc">The Next Web</a>, 18 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Policy · 16–17 December · new to this brief</span>
+<h3>Microsoft and Amazon sign the White House’s voluntary superintelligence accord, as Trump says the US will accept guardrails only if China does</h3>
+<p>Both companies joined the pact that Anthropic, Google, Meta, OpenAI, Nvidia and SpaceX signed in September, after Trump said on 16 December he had “agreed” to let them in. Signatories commit to risk monitoring, internal safety teams, independent auditors and board oversight. Trump calls it “morally binding”; it has no legal force, and critics note companies define adequate safety themselves. On 17 December he said of China: “if China doesn’t do guardrails, then we don’t want guardrails either.” Our reading: US AI oversight still rests on voluntary promises plus bargaining with Beijing.</p>
+<p class="src"><a href="https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html">CNBC</a>, 17 Dec · <a href="https://washingtontimes.com/news/2026/dec/17/trump-says-us-accept-ai-guardrails-china">Washington Times</a>, 17 Dec · <a href="https://www.business-standard.com/amp/world-news/trump-downplays-prospects-of-us-china-adopting-joint-ai-guardrails-126121800092_1.html">Business Standard</a>, 18 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Models &amp; interaction · 17 December · new to this brief</span>
+<h3>Thinking Machines opens a free US preview of Inkling Interaction, a voice-and-video model that decides for itself when to speak</h3>
+<p>Mira Murati’s lab put its real-time model in front of the public for the first time: adults in the US can try it in a browser, in sessions capped at six minutes, 15 a day. It listens, watches video or a shared screen (sampled about once a second) and can hand harder jobs to background agents while it keeps talking. The company reports a speech-to-speech score just ahead of Google’s Gemini 4 Live, with a slower start to its replies (about 0.55 versus 0.41 seconds); no independent benchmark exists yet. It is not available in Europe.</p>
+<p class="src"><a href="https://dataconomy.com/2026/12/18/thinking-machines-opens-limited-preview-of-real-time-ai/">Dataconomy</a>, 18 Dec · <a href="https://dealroom.co/news/183105-thinking-machines-opens-free-us-preview-of-its-real-time-ai-model/">Dealroom</a> · <a href="https://www.tokenpost.com/news/technology/77866">TokenPost</a></p>
+</article>
+</section>
+
+<section aria-labelledby="wal">
+  <h2 class="sechead" id="wal">Worth a Look</h2>
+  <div class="wal">
+    <span class="label">Interaction design · original post May 2026</span>
+    <h3>Why “taking turns” may be the wrong shape for talking to an AI</h3>
+    <p>The idea behind Inkling Interaction is laid out in Thinking Machines’ May essay “Interaction Models”. Most voice assistants wait for you to stop, then answer. The lab’s design instead processes 200 milliseconds of input and produces 200 milliseconds of output in a continuous loop, so the model can be interrupted, backchannel (“mm-hm”), or stay quiet on purpose. Slow reasoning and tool use are split off to a second, background model, so the conversation never stalls while work happens.</p>
+    <p><strong>Why look:</strong> it is a clear write-up of an interface problem rather than a model race: who holds the floor, when silence is the right answer, and how to show that work is happening without blocking the conversation.</p>
+    <p class="src"><a href="https://thinkingmachines.ai/blog/interaction-models/">Thinking Machines blog</a>, May 2026 · <a href="https://venturebeat.com/technology/thinking-machines-shows-off-preview-of-near-realtime-ai-voice-and-video-conversation-with-new-interaction-models">VentureBeat explainer</a></p>
+  </div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">Today’s pattern: control moving to whoever writes the terms.</p>
+<p><strong>Deserves attention:</strong> Nvidia’s compliance demands. A chipmaker setting audit and reporting duties for its customers is a quiet shift of export enforcement from government to supplier, and it may slow deliveries.</p>
+<p><strong>Overstated:</strong> “open” for Mistral 5. Downloadable weights are real and useful, but a revenue cap and hosting restrictions make it a source-available licence for big companies. Likewise, a voluntary accord with no enforcement is a promise, not regulation.</p>
+<p><strong>Uncertain:</strong> every performance number in today’s model stories comes from the companies themselves. Mistral’s near-tie with DeepSeek and Inkling’s edge over Gemini Live both need independent tests.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Friday 18 December 2026, 07:00 CET to Saturday 19 December 2026, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Mistral 5: <a href="https://mistral.ai/news/mistral-5/">Mistral</a>; <a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview">Hugging Face model card</a>; <a href="https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu">VentureBeat</a>; <a href="https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia">The Next Web</a>; <a href="https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/">MarkTechPost</a>; <a href="https://www.technology.org/2026/12/18/mistral-5-nano-flash-open-weight-preview-nvidia-nemotron/">Technology.org</a>; <a href="https://www.beri.net/article/mistral-5-flash-nano-open-weight-preview-0-21-per-million-artificial-analysis-40-4-1b-revenue-license-self-host-8xh100-evaluation-checklist">Beri (licence analysis)</a></li>
+<li>Nvidia neocloud vetting: <a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html">CNBC</a>; <a href="https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc">The Next Web</a>; <a href="https://news.sulat.com/2026/12/19/nvidia-neocloud-vetting/">Sulat</a></li>
+<li>White House accord and US–China guardrails: <a href="https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html">CNBC</a>; <a href="https://americanbazaaronline.com/2026/12/17/amazon-microsoft-back-trumps-voluntary-ai-safety-pact-494801/">American Bazaar</a>; <a href="https://washingtontimes.com/news/2026/dec/17/trump-says-us-accept-ai-guardrails-china">Washington Times</a>; <a href="https://www.business-standard.com/amp/world-news/trump-downplays-prospects-of-us-china-adopting-joint-ai-guardrails-126121800092_1.html">Business Standard</a></li>
+<li>Inkling Interaction: <a href="https://dataconomy.com/2026/12/18/thinking-machines-opens-limited-preview-of-real-time-ai/">Dataconomy</a>; <a href="https://dealroom.co/news/183105-thinking-machines-opens-free-us-preview-of-its-real-time-ai-model/">Dealroom</a>; <a href="https://www.tokenpost.com/news/technology/77866">TokenPost</a>; <a href="https://mlq.ai/news/thinking-machines-opens-free-us-preview-of-its-real-time-inkling-model/">MLQ.ai</a></li>
+<li>Interaction models essay: <a href="https://thinkingmachines.ai/blog/interaction-models/">Thinking Machines</a>; <a href="https://venturebeat.com/technology/thinking-machines-shows-off-preview-of-near-realtime-ai-voice-and-video-conversation-with-new-interaction-models">VentureBeat</a>; <a href="https://siliconangle.com/2026/05/11/thinking-machines-drops-new-highly-responsive-model-designed-humanlike-interactions-real-time/">SiliconANGLE</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Timing: only the Nvidia story happened inside this window. Mistral 5, Inkling Interaction, the accord signings and Trump’s guardrail remarks happened on 16–17 December, were not covered in earlier editions, and are labelled with their real dates. Mistral led because it was the most consequential uncovered development; a quiet Friday produced nothing larger.</li>
+<li>Source pages could not be opened directly from our research environment. Facts come from search-indexed coverage, cross-checked between outlets. Reported Nano pricing and benchmark figures vary slightly between outlets; we used Mistral’s figures as relayed by multiple sources.</li>
+<li>No agent-security story met the bar today: the items we found were either covered earlier (state unemployment attacks, Group-IB’s agent intrusion report) or came only from unverified aggregators.</li>
+<li>Left out: an aggregator claim that Anthropic “began its IPO roadshow” (that happened on 10 November); OpenAI’s reported $10 billion quarter (reported 11 November); the Apple–Micron $8.5 billion deal (modem memory, 16 December, weak AI link); the Databricks/MosaicML fair-use hearing on 18 December (no ruling found).</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-18/">Friday 18 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>

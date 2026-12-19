@@ -635,5 +635,19 @@
    "Principal Financial’s CEO says there are “signs that AI was involved” in the attack that locked customers out of retirement accounts for about 12 days",
    "How you phrase a task decides whether a coding agent obeys hidden instructions planted in a repository"
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "label": "Saturday 19 December 2026",
+  "headline": "Mistral releases Mistral 5 Flash and Nano as open-weight previews, pretrained together with Nvidia’s Nemotron team",
+  "category": "Models",
+  "minutes": 5,
+  "window_end": "2026-12-19T07:00+01:00",
+  "teasers": [
+   "Nvidia tells AI cloud providers to vet their customers’ customers and report suspected export violations to it",
+   "Microsoft and Amazon sign the White House’s voluntary superintelligence accord, as Trump says the US will accept guardrails only if China does",
+   "Thinking Machines opens a free US preview of Inkling Interaction, a voice-and-video model that decides for itself when to speak",
+   "Why “taking turns” may be the wrong shape for talking to an AI"
+  ]
  }
 ]
