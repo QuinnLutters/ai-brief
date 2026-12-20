@@ -649,5 +649,19 @@
    "Thinking Machines opens a free US preview of Inkling Interaction, a voice-and-video model that decides for itself when to speak",
    "Why “taking turns” may be the wrong shape for talking to an AI"
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "label": "Sunday 20 December 2026",
+  "headline": "Anthropic says its next Opus will refuse to help with research on how to pretrain AI models",
+  "category": "Safety & companies",
+  "minutes": 5,
+  "window_end": "2026-12-20T07:00+01:00",
+  "teasers": [
+   "OpenAI posts an 896-page, model-written proof of the “rank” half of a Millennium Prize problem. Nobody has checked it yet",
+   "Meta releases Muse Glimmer 1.5, a 30-billion-parameter coding model you can run on one gaming GPU or a 32GB Mac, under Apache 2.0",
+   "Google DeepMind’s interpretability lead Neel Nanda leaves for evaluator METR, warning the field is not on track",
+   "The US blacklists 47 companies and people in 12 countries, 43 of them over AI chip diversion"
+  ]
  }
 ]

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 20 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Sunday 20 December 2026 · Window: Sat 19 Dec 07:00 – Sun 20 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Safety &amp; companies · announced 18 December</span>
+<h1>Anthropic says its next Opus will refuse to help with research on how to pretrain AI models</h1>
+<p class="stand">A frontier lab is deliberately making its public model worse at one kind of work: building the next generation of AI. It has also pushed back its own next big training run. Its internal models are exempt.</p>
+
+<figure class="num">
+<div><strong>5</strong><em>areas blocked: pretraining data, tokenizers, architectures, optimizers and scaling, at all model sizes</em></div>
+<div><strong>6+ weeks</strong><em>delay to Anthropic’s next major pretraining run, mainly for weight security and alignment work</em></div>
+<div><strong>14 days</strong><em>waiting period Anthropic is testing before it uses a new frontier model on its own capabilities research</em></div>
+<figcaption>Source: Anthropic, “Expanding our safeguards on AI research”, 18 December; Reuters and CNBC, 19 December. All figures are Anthropic’s own.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> On 18 December Anthropic co-founder Sam McCandlish, who oversees the company’s safety policy, announced that starting with the next Claude Opus model, Claude will block work on large-language-model pretraining. Pretraining is the first and most expensive stage of building a model, where it learns from huge amounts of text. Anthropic says the blocks will be visible to users, and that in its apps blocked requests fall back automatically to an earlier Claude model. Most reinforcement-learning and GPU-kernel work (the later training stage and low-level speed tuning) will not be blocked yet, though Anthropic says future models may add blocks there too.</p>
+
+<p><strong>The stated reason:</strong> Anthropic wants to keep its released models from becoming substantially better than Claude Opus 5.5 at speeding up AI research. The worry is that models good at improving AI could let any well-funded lab, not only Anthropic, race ahead faster than safety work can follow. Anthropic also says every frontier developer should disclose how its released models could accelerate AI research and what it does about it.</p>
+
+<blockquote>Our reading: this is the first time a major lab has publicly rationed a capability because of what it does to the pace of the field, not because of weapons or crime. Whether that is restraint or a moat depends on the exemption.</blockquote>
+
+<p><strong>The criticism:</strong> Anthropic’s internal research models have no such limits, so the company keeps for itself exactly the help it denies everyone else, including academic labs and competitors. Critics also say the blocks will catch legitimate work; Anthropic itself concedes they will not be perfect and may stop some legitimate research. It gave no release date for the next Opus and no data on how well the blocks work.</p>
+
+<p><strong>Why it matters:</strong> If other labs follow, “what the model will help you build” becomes a policy lever alongside chips and export rules. If they don’t, researchers will simply use other models for this work, and the main effect is commercial.</p>
+
+<p><strong>What we don’t know:</strong> how “pretraining research” is detected in practice; whether API customers can opt out or appeal; and whether the six-week delay is a one-off or a pattern.</p>
+
+<p class="src">Sources: <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic</a>, 18 Dec · <a href="https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077">Reuters (via Investing.com)</a> · <a href="https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html">CNBC</a>, 19 Dec · <a href="https://www.tftc.io/anthropic-claude-llm-pretraining-block-internal-exemption">TFTC (critique)</a></p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic’s announcement</a>, with the full list of what is and isn’t blocked.</li>
+<li><a href="https://x.com/Sam_McCandlish/status/2134118897267728668">McCandlish’s thread on X</a>, which describes the fallback behaviour.</li>
+<li><a href="https://www.tftc.io/anthropic-claude-llm-pretraining-block-internal-exemption">A critical take</a> focused on the internal exemption.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Research · 19 December</span>
+<h3>OpenAI posts an 896-page, model-written proof of the “rank” half of a Millennium Prize problem. Nobody has checked it yet</h3>
+<p>OpenAI published a preprint it says an unreleased internal model generated, claiming to prove the rank part of the Birch and Swinnerton-Dyer conjecture for elliptic curves over the rational numbers: roughly, that a curve’s number of independent rational solutions can be read off a related function. The package includes four manuscripts and about 23,600 files in Lean, a language that lets computers check proofs line by line. But outlets found no announced successful proof-check, and one report says the central Lean file still leaves the proof as a placeholder. The Clay Institute still lists the problem as open, and the rank result is narrower than the full conjecture. An earlier independent review found nontrivial errors in each of 11 OpenAI math preprints it examined. Treat this as a claim until mathematicians report back.</p>
+<p class="src"><a href="https://startupfortune.com/openai-says-its-model-proved-the-bsd-rank-conjecture-and-no-one-has-checked-it-yet/">Startup Fortune</a>, 19–20 Dec · <a href="https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/">Unite.AI</a> · <a href="https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture/">OfficeChai</a> · <a href="https://arxiv.org/pdf/2608.14673">Human audit of earlier OpenAI proofs (arXiv)</a></p>
+</article>
+
+<article class="item">
+<span class="label">Models · 18 December · new to this brief</span>
+<h3>Meta releases Muse Glimmer 1.5, a 30-billion-parameter coding model you can run on one gaming GPU or a 32GB Mac, under Apache 2.0</h3>
+<p>Unlike Mistral’s restricted licence covered yesterday, Glimmer 1.5 ships under Apache 2.0, a genuinely permissive licence, with weights on Hugging Face and an open-source local runtime (muse-inference) that serves the model with tool calling. It reads text, images and video and takes up to a million tokens of context. Meta says it is competitive with Claude Haiku 5.5; independent tester Artificial Analysis scores it 31 on its intelligence index, well above the median of 17 for open models of similar size. Meta’s model card warns that its refusal safeguards can be removed by fine-tuning. The same day Google launched Gemini Helium, a cheaper default model ($1.50 per million input tokens), underlining that this month’s race is about price and size, not records.</p>
+<p class="src"><a href="https://dev.meta.ai/models/muse-glimmer">Meta</a> · <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4">Hugging Face</a> · <a href="https://artificialanalysis.ai/models/muse-glimmer-1-5">Artificial Analysis</a> · <a href="https://thenewstack.io/meta-muse-glimmer-1-5-local/">The New Stack</a>, 18 Dec · <a href="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/">The Decoder (Helium)</a>, 18 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Safety · 17–18 December · new to this brief</span>
+<h3>Google DeepMind’s interpretability lead Neel Nanda leaves for evaluator METR, warning the field is not on track</h3>
+<p>Nanda ran DeepMind’s mechanistic interpretability team, which tries to understand what happens inside a model. In a Guardian interview and posts on X he said he does not think the field is on track to solve safety or interpretability in time, and warned of an “AI Chernobyl”: a disaster that would turn public opinion and regulators against the industry. He said he is not leaving over any secret harm at Google and is not calling for a pause. Reports say he estimated that reading a model’s written reasoning may stop being a reliable safety check within 6 to 12 months. He joins METR, a nonprofit that tests frontier models for dangerous capabilities. Google declined to comment.</p>
+<p class="src"><a href="https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/">Times of Israel</a> · <a href="https://tech.yahoo.com/ai/gemini/articles/top-google-deepmind-researcher-resigns-222402266.html">Yahoo Tech</a> · <a href="https://shiftdelete.net/en/neel-nanda-resigns-google-deepmind-joins-metr">ShiftDelete</a>, 18–19 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Chips &amp; policy · 18–19 December</span>
+<h3>The US blacklists 47 companies and people in 12 countries, 43 of them over AI chip diversion</h3>
+<p>Commerce’s Bureau of Industry and Security added the parties to its Entity List, effective 18 December, with formal publication due on 22 December. Listed firms need a licence for any US-controlled export, and applications are presumed to be denied. The additions span Brazil, China, Indonesia, Malaysia, Singapore, Taiwan, the UAE and others, and include the Indonesian unit of Megaspeed, which US authorities are investigating over alleged diversion of Nvidia chips to China. It follows a Senate hearing in which Commerce Secretary Lutnick was pressed on enforcement: only seven companies had been added in 2026, against 494 in 2024.</p>
+<p class="src"><a href="https://thenationaldesk.com/news/americas-news-now/commerce-adds-47-foreign-entities-to-export-blacklist-amid-chip-smuggling-concerns">The National Desk</a> · <a href="https://www.yahoo.com/news/politics/articles/commerce-department-adds-dozens-foreign-193958894.html">Yahoo News</a> · <a href="https://www.stocktitan.net/articles/entity-list-47-additions-ai-chip-diversion-december-2026">StockTitan</a>, 18–19 Dec</p>
+</article>
+</section>
+
+<section aria-labelledby="wal">
+  <h2 class="sechead" id="wal">Worth a Look</h2>
+  <div class="wal">
+    <span class="label">Interaction design · 18 December</span>
+    <h3>OpenAI’s GPT-Live-1.2 can listen, talk and watch your camera at once, and its own notes list how that goes wrong</h3>
+    <p>“Full-duplex” means the model can hear and speak at the same time, like a phone call rather than a walkie-talkie. GPT-Live-1.2 adds live video and screen sharing to that, in ChatGPT’s paid tiers and in the API (billed per minute). The interesting part is OpenAI’s list of limitations: it can miss quick movements, misread small text, and tell you that you completed a step you actually skipped. That last one is a new kind of interface error: a confident assistant watching you work and getting it wrong.</p>
+    <p><strong>Why look:</strong> it pairs well with yesterday’s essay on turn-taking. If an assistant guides you through a physical task by watching, the design question becomes how it shows what it saw and how sure it is.</p>
+    <p class="src"><a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI</a>, 18 Dec · <a href="https://dataphoenix.info/news/openai-gpt-live-1-2-full-duplex-video">Data Phoenix</a> · <a href="https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/">Android Authority</a></p>
+  </div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">Today’s pattern: who gets to use AI to build AI.</p>
+<p><strong>Deserves attention:</strong> Anthropic’s block and Nanda’s exit point at the same worry from two sides: AI that speeds up AI research, and safety work that can’t keep pace. One lab is trying a technical brake; one researcher says the brakes are not ready.</p>
+<p><strong>Overstated:</strong> “AI solves a Millennium Prize problem.” What exists is an unverified claim about part of one, with its machine-checkable proof apparently incomplete.</p>
+<p><strong>Uncertain:</strong> whether Anthropic’s restriction slows anyone except outsiders. With Meta shipping capable open models under Apache 2.0, researchers who are refused by Claude have alternatives.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Saturday 19 December 2026, 07:00 CET to Sunday 20 December 2026, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Anthropic research safeguards: <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic</a>; <a href="https://x.com/Sam_McCandlish/status/2134118897267728668">Sam McCandlish on X</a>; <a href="https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077">Reuters via Investing.com</a>; <a href="https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html">CNBC</a>; <a href="https://tech.yahoo.com/ai/claude/articles/anthropic-announced-expanded-safeguards-next-123905666.html">Yahoo Tech</a>; <a href="https://mlq.ai/news/anthropic-will-block-llm-pretraining-research-on-its-next-claude-opus/">MLQ.ai</a>; <a href="https://www.tftc.io/anthropic-claude-llm-pretraining-block-internal-exemption">TFTC</a></li>
+<li>OpenAI BSD claim: <a href="https://startupfortune.com/openai-says-its-model-proved-the-bsd-rank-conjecture-and-no-one-has-checked-it-yet/">Startup Fortune</a>; <a href="https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/">Unite.AI</a>; <a href="https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture/">OfficeChai</a>; <a href="https://panews.io/articles/01a29145-dc58-72f8-bc2b-8475fdd73e23">PANews</a>; <a href="https://arxiv.org/pdf/2608.14673">arXiv audit</a></li>
+<li>Muse Glimmer 1.5 and Gemini Helium: <a href="https://dev.meta.ai/models/muse-glimmer">Meta</a>; <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4">Hugging Face</a>; <a href="https://artificialanalysis.ai/models/muse-glimmer-1-5">Artificial Analysis</a>; <a href="https://thenewstack.io/meta-muse-glimmer-1-5-local/">The New Stack</a>; <a href="https://dealroom.co/news/183453-meta-ships-muse-glimmer-1-5-a-30b-open-weight-model-with-local-runtime/">Dealroom</a>; <a href="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/">The Decoder</a>; <a href="https://www.androidauthority.com/google-introduces-gemini-helium-3748410/">Android Authority</a></li>
+<li>Neel Nanda: <a href="https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/">Times of Israel</a>; <a href="https://tech.yahoo.com/ai/gemini/articles/top-google-deepmind-researcher-resigns-222402266.html">Yahoo Tech</a>; <a href="https://shiftdelete.net/en/neel-nanda-resigns-google-deepmind-joins-metr">ShiftDelete</a>; <a href="https://businessupturn.com/technology/neel-nanda-leaves-google-deepmind-with-a-warning-about-an-ai-chernobyl/">Business Upturn</a></li>
+<li>Entity List: <a href="https://thenationaldesk.com/news/americas-news-now/commerce-adds-47-foreign-entities-to-export-blacklist-amid-chip-smuggling-concerns">The National Desk</a>; <a href="https://www.yahoo.com/news/politics/articles/commerce-department-adds-dozens-foreign-193958894.html">Yahoo News</a>; <a href="https://www.stocktitan.net/articles/entity-list-47-additions-ai-chip-diversion-december-2026">StockTitan</a>; <a href="https://newzino.com/story/bis-entity-list-expansion">Newzino</a></li>
+<li>GPT-Live-1.2: <a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI</a>; <a href="https://dataphoenix.info/news/openai-gpt-live-1-2-full-duplex-video">Data Phoenix</a>; <a href="https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/">Android Authority</a>; <a href="https://www.unite.ai/openai-launches-gpt-live-1-2-with-full-duplex-video-and-api-access/">Unite.AI</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Timing: only the OpenAI preprint and most reporting on the Entity List and Anthropic’s safeguards fall inside this window. Anthropic’s announcement, Muse Glimmer 1.5, Gemini Helium, GPT-Live-1.2 and Nanda’s departure happened on 17–18 December, were not covered in earlier editions, and are labelled with their real dates. A quiet Saturday produced nothing larger.</li>
+<li>This brief is written by an Anthropic model, and today’s lead is an Anthropic announcement. We gave space to the main criticism (the internal exemption) and treated Anthropic’s figures as company claims, as we would for any company.</li>
+<li>Source pages could not be opened directly from our research environment. Facts come from search-indexed coverage, cross-checked between outlets; we did not read OpenAI’s preprint or Anthropic’s post in full. Outlets disagree on whether OpenAI claims the result meets the Clay prize formulation and on the exact Lean status; we report the more widely corroborated account. Reports differ on whether Nanda left on 17 or 18 December.</li>
+<li>No agent-security story met the bar: the newest items we found (Group-IB’s agent intrusion report, the 531-site prompt-injection campaign) predate this window by days or weeks. Left out: a claim that CarMax cut its call-centre staff to 900 (not supported by CarMax’s own release, which says AI agents now take all inbound calls); a reported Bloomberg item on Wang Yi and AI safeguards (could not locate it).</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-19/">Saturday 19 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>
