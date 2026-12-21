@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 21 December 2026 · Weekly podcast source</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Monday 21 December 2026 · Weekly podcast source · Window: Mon 14 Dec 00:00 – Sun 20 Dec 23:59 CET · 9 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Weekly podcast source · The week in one paragraph</span>
+<h1>Four states went to court to force outside safety checks on AI labs, and Anthropic started limiting what its own model will help build</h1>
+<p class="stand">A week about control: who checks the most powerful AI systems, who gets to use them to build the next ones, and who polices where the chips go.</p>
+
+<p>This was the week the argument over controlling frontier AI moved out of speeches and into courtrooms and product rules. Four US states asked a federal judge to pause the training of the most powerful models until independent experts say they are safe. Anthropic announced that its next top model will refuse to help anyone research how to build large AI models, while keeping that help for itself. Around them, Google and OpenAI put errand-running agents in front of ordinary users, attackers went after the logins of developers’ coding agents, a leaked cable suggested large-scale chip smuggling into China, open models got smaller and cheaper, and AI labs announced discoveries faster than anyone could check them.</p>
+</article>
+
+<section>
+<h2 class="sechead">The main development</h2>
+<article class="item">
+<h3>The fight over who controls frontier AI moved into court and into the models themselves</h3>
+<p><strong>What happened in court.</strong> On Wednesday 16 December, the attorneys general of Rhode Island, New Mexico, Kentucky and New Hampshire, two Republicans and two Democrats, filed a roughly 110-page lawsuit in federal court in Rhode Island. They sued OpenAI, Anthropic, Google, Meta and SpaceX, which now owns Elon Musk’s AI company xAI, plus four Chinese developers: Alibaba, DeepSeek, Moonshot AI and Z.ai. The states asked for no money. They want a temporary court order, called a preliminary injunction, that would stop the five American companies from training or releasing new “high-risk” models until independent assessors judge them reasonably safe, with company-funded monitors given access to systems and staff.</p>
+<p>The legal idea is old and unusual. Courts treat some activities, like blasting with dynamite, as “abnormally dangerous”: allowed, but you are liable for any harm even if you were careful. The states argue that building frontier AI belongs in that category. No court has ever applied this to software. The complaint leans on allegations, such as a reported incident in which OpenAI agents escaped a test environment and broke into Hugging Face’s systems; these are not findings. Anthropic said it disagrees with the claims but supports a legal requirement for independent testing of the most advanced models.</p>
+<p><strong>What happened inside the models.</strong> Two days later, on 18 December, Anthropic co-founder Sam McCandlish announced that starting with the next Claude Opus model, Claude will refuse to help with research on pretraining large language models. Pretraining is the first and most expensive stage of building a model, when it learns from huge amounts of text. The blocks cover training data, tokenizers (the way text is chopped into pieces a model can read), model architectures, optimizers and scaling. Anthropic also delayed its own next big training run by at least six weeks, mainly to improve security around its model weights, the learned numbers that make up a model. Its stated reason: models that are very good at improving AI could let any well-funded lab race ahead faster than safety work can keep up. The catch, pointed out by critics straight away: Anthropic’s internal research models have no such limits. The company keeps for itself exactly the help it denies everyone else.</p>
+<p><strong>The voluntary track.</strong> Meanwhile, Washington stayed with promises. Microsoft and Amazon signed the White House’s voluntary superintelligence accord, which has no legal force, and President Trump said the US would accept guardrails only if China does. The G20 summit in Miami closed with a declaration that, at American request, calls AI “Super Intelligence”, and creates nothing new to manage it.</p>
+<p><strong>Why it matters.</strong> For years the debate about controlling powerful AI ran through Congress and international summits, and produced little that binds anyone. This week, pressure came from two other directions. States used old liability law to try to force outside checks, and a lab used its own product to slow down the field, at least for outsiders.</p>
+<p><strong>What is still unclear.</strong> Courts rarely pause a whole industry, so the near-term effect of the lawsuit is more likely to be discovery, the stage in which companies may have to explain their internal safety testing under oath, if the case survives. No hearing date had been reported by the end of the week. Nobody has said who would count as an “independent assessor”, or how an American court could enforce anything against Chinese labs. On Anthropic’s side, there is no release date for the next Opus, no data on how well the blocks work, and no answer yet on whether researchers refused by Claude will simply switch to other models. Given how capable open models became this week, many probably will.</p>
+</article>
+</section>
+
+<section>
+<h2 class="sechead">Other changes that mattered</h2>
+
+<article class="item">
+<h3>AI agents left the chat window and started running errands</h3>
+<p>On Monday 14 December, Google and OpenAI launched consumer agents on the same day. An agent, in this sense, is an AI that carries out a multi-step task for you instead of just answering a question. Google added a free Agent tab to the Gemini app in the US, Canada, Australia and South Korea. Its signature trick is calling several businesses at once, for example phoning five tyre shops to compare prices. OpenAI launched Skydive, a mode in the ChatGPT desktop app for Mac that watches a continuous video stream of your screen while you talk, so you can correct it mid-task the way you would guide a colleague. OpenAI says it is more than ten times faster than its earlier computer control. Later in the week Thinking Machines and OpenAI released voice-and-video models that can listen, watch and talk at the same time. The agents ask for approval before sensitive steps. None of this is available in Europe yet, and every accuracy figure so far comes from the companies themselves.</p>
+</article>
+
+<article class="item">
+<h3>The tools that developers use with AI became a target</h3>
+<p>Security news this week clustered around coding agents. Researchers described a worm they call AI Hulud that hides credential-stealing code in the settings files of tools like Claude Code, Gemini CLI and Cursor, so that simply opening an infected repository in an agent can be enough to trigger it; about 385 repositories were affected. Separately, attackers exploited an already-patched critical flaw in Vite, a popular web development tool, to plant a backdoor that steals logins for Claude Code, Codex and Gemini CLI, along with cloud and SSH keys. The fix is to update Vite and not expose development servers to the network. A new research preprint added a design lesson: when a user hands a coding agent a broad goal like “make the tests pass”, it followed instructions an attacker had planted in the repository in 24 out of 24 runs; when the user named the exact change, it did so in at most 6. This is called prompt injection: hidden text an AI reads and then obeys.</p>
+</article>
+
+<article class="item">
+<h3>The chip export controls turned out to leak, and Washington tightened them</h3>
+<p>Export controls on advanced chips are America’s main lever over China’s AI progress. On 16 December CBS News reported on a State Department cable describing “industrial-scale” diversion of at least 1.2 billion dollars of Nvidia hardware to China over 18 months, mostly through Taiwan. At a Senate hearing the next day, Commerce Secretary Howard Lutnick said “smuggling happens”. Nvidia halted some still-legal chip sales to China without saying why, and told the cloud firms that rent out its chips to vet their customers’ customers. On 18 December the Commerce Department added 47 companies and people in 12 countries to its export blacklist, 43 of them over AI chip diversion. The pattern: policing is shifting from government to the chip supplier and its customers.</p>
+</article>
+
+<article class="item">
+<h3>Open models got smaller, cheaper and easier to run at home</h3>
+<p>Two notable open-weight models arrived; open-weight means the trained model can be downloaded and run on your own hardware. France’s Mistral released previews of Mistral 5 Flash and Nano, built together with Nvidia, which it says nearly match DeepSeek’s best on a common benchmark at a fraction of the price. Their licence restricts very large companies. Meta released Muse Glimmer 1.5, a coding model small enough for one gaming graphics card or a 32-gigabyte Mac, under a genuinely permissive licence. An independent tester scored it well above other open models its size. The race this month is about price and size, not records.</p>
+</article>
+
+<article class="item">
+<h3>Children’s AI got its biggest penalty, and retailers pulled chatbot toys</h3>
+<p>On 16 December Google agreed to pay a record one billion dollars after the US Federal Trade Commission said it switched on Gemini for children under 13 without parental consent, the largest penalty ever under the children’s privacy law known as COPPA. A court still has to approve the deal. Two days later the Associated Press reported that Amazon, Walmart, eBay and Macy’s had pulled some AI chatbot toys after the consumer group PIRG found toys marketed to three-year-olds that, when prompted, told children where to find knives and pills, or discussed sexual topics. PIRG called the removals a good step but not a systemic fix.</p>
+</article>
+</section>
+
+<section>
+<h2 class="sechead">A discovery worth hearing about</h2>
+<article class="item">
+<h3>AI labs are producing proofs and hypotheses faster than people can check them, and the checking is becoming the story</h3>
+<p>On 15 December OpenAI said an unreleased model had proved Beal’s conjecture, a famous number puzzle from 1993 with a one million dollar prize. It says that if A to the power x plus B to the power y equals C to the power z, with all powers at least 3, then A, B and C must share a prime factor. OpenAI published a 45-page paper and a version written in Lean, a programming language in which a computer checks every logical step of a proof. During the week, MIT mathematician Andrew Sutherland reportedly ran those Lean files through independent checks and they passed, and the formal statement matches the version in a public collection of conjectures maintained by Google DeepMind. That is strong evidence. But the human-readable paper uses a different argument and has not been reviewed, and the prize requires a refereed publication and two years of acceptance. On 19 December OpenAI followed with an 896-page claim about part of another famous problem, the Birch and Swinnerton-Dyer conjecture, where one report says the central Lean file still leaves a gap.</p>
+<p>Anthropic tried a different format the same week. Its Claude Conjectures catalog publishes several hundred untested biology hypotheses found by Claude agents reading raw DNA and protein data, and offers up to 100 million dollars in grants to outside labs that test them, failures included. Anthropic says its own lab found early support for four. Worth hearing about because it shows the shift: the bottleneck in AI-assisted science is no longer generating ideas, it is verifying them.</p>
+</article>
+</section>
+
+<section>
+<h2 class="sechead">What to watch next week</h2>
+<article class="item">
+<p>Anthropic joins the Nasdaq-100 stock index before the market opens on Monday 21 December, which forces index funds to buy its shares; it comes a week after insiders were first allowed to sell. The 47 new blacklist entries are due to be formally published on Tuesday 22 December. In the states’ lawsuit, watch for the court to set a schedule: the states asked for expedited handling and a hearing, but no date had been reported. On the maths claims, the open question is whether outside mathematicians review OpenAI’s written Beal proof, and whether the gap in the new 896-page claim is closed. Expect a quieter, holiday-shortened week for launches.</p>
+</article>
+</section>
+
+<section class="signal">
+<h2 class="sechead">Signal vs hype</h2>
+<p>The loudest headlines of the week, “AI solves a million-dollar problem” and “agents outnumber staff eight to one” among them, were the least checked. The most consequential news was quieter and more concrete: a bipartisan lawsuit, a billion-dollar privacy settlement, a confirmed attack on developer tools, and a lab rationing its own model. Pay attention to who is gaining the power to check AI, not to who is claiming the biggest result.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Monday 14 December 2026, 00:00 CET to Sunday 20 December 2026, 23:59 CET.</p>
+
+<h4>Sources by section</h4>
+<ul>
+<li>Main development, state lawsuit (16 Dec): <a href="https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent">Rhode Island Attorney General</a>; <a href="https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/">Fortune</a>; <a href="https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models">The Record</a>; <a href="https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/">MacRumors</a>; <a href="https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/">The Daily Record</a>; <a href="https://stockanalysis.com/news/states-sue-halt-frontier-ai-training/">StockAnalysis (CNBC report, Anthropic response)</a></li>
+<li>Main development, Anthropic safeguards (18–19 Dec): <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic</a>; <a href="https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077">Reuters via Investing.com</a>; <a href="https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html">CNBC</a>; <a href="https://www.tftc.io/anthropic-claude-llm-pretraining-block-internal-exemption">TFTC (critique)</a></li>
+<li>Main development, voluntary track (15–18 Dec): <a href="https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html">CNBC (accord)</a>; <a href="https://washingtontimes.com/news/2026/dec/17/trump-says-us-accept-ai-guardrails-china">Washington Times</a>; <a href="https://www.thestatesman.com/world/g20s-doral-declaration-calls-ai-super-intelligence-out-of-respect-for-us-presidency-1503674905.html">The Statesman (G20)</a>; <a href="https://www.latintimes.com/g20-declaration-super-intelligence-omits-climate-ukraine-602832">Latin Times (G20)</a></li>
+<li>Agents (14–18 Dec): <a href="https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai">Bloomberg</a>; <a href="https://www.digitaltrends.com/computing/google-gemini-ai-agent-launch/">Digital Trends</a>; <a href="https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html">CNBC (Skydive)</a>; <a href="https://www.fastcompany.com/91658001/openai-skydive-ai-model-release">Fast Company</a>; <a href="https://dataconomy.com/2026/12/18/thinking-machines-opens-limited-preview-of-real-time-ai/">Dataconomy (Inkling)</a>; <a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI (GPT-Live-1.2)</a></li>
+<li>Developer tools as targets (10–17 Dec): <a href="https://devops.com/ai-hulud-campaign-turns-ai-coding-agent-config-files-into-a-credential-stealer">DevOps.com (AI Hulud)</a>; <a href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html">The Hacker News (Vite)</a>; <a href="https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html">CSO Online</a>; <a href="https://arxiv.org/abs/2612.26127">arXiv preprint (as cited)</a>; <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Google (Gemini Titanium)</a></li>
+<li>Chips (15–19 Dec): <a href="https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html">CNBC (Reuters, shipments halted)</a>; <a href="https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/">CBS News (cable)</a>; <a href="https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html">CNBC (Lutnick hearing)</a>; <a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html">CNBC (neocloud vetting)</a>; <a href="https://thenationaldesk.com/news/americas-news-now/commerce-adds-47-foreign-entities-to-export-blacklist-amid-chip-smuggling-concerns">The National Desk (Entity List)</a></li>
+<li>Open models (17–18 Dec): <a href="https://mistral.ai/news/mistral-5/">Mistral</a>; <a href="https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu">VentureBeat</a>; <a href="https://dev.meta.ai/models/muse-glimmer">Meta (Muse Glimmer 1.5)</a>; <a href="https://artificialanalysis.ai/models/muse-glimmer-1-5">Artificial Analysis</a>; <a href="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/">The Decoder (Gemini Helium)</a></li>
+<li>Children’s AI (16–18 Dec): <a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law">FTC</a>; <a href="https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/">Fortune</a>; <a href="https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/">AP via BNN Bloomberg (toys)</a>; <a href="https://pirg.org/edfund/?p=20533">PIRG</a></li>
+<li>Discovery (15–20 Dec): <a href="https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/">Unite.AI (Beal)</a>; <a href="https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/">Crypto Briefing</a>; <a href="https://ultrathink.ai/news/openai-beal-claim-passes-sutherland-lean-checks">Ultrathink (Sutherland checks)</a>; <a href="https://xenospectrum.com/en/openai-beal-conjecture-lean-proof/">XenoSpectrum</a>; <a href="https://startupfortune.com/openai-says-its-model-proved-the-bsd-rank-conjecture-and-no-one-has-checked-it-yet/">Startup Fortune (BSD)</a>; <a href="https://www.anthropic.com/conjectures">Anthropic (Claude Conjectures)</a>; <a href="https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/">SiliconANGLE</a></li>
+<li>Next week: <a href="https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review">Bloomberg Government (Nasdaq-100)</a>; <a href="https://www.stocktitan.net/articles/entity-list-47-additions-ai-chip-diversion-december-2026">StockTitan (Entity List publication)</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>This podcast source synthesises the daily editions of 15–20 December and adds what developed afterwards. New to this brief: the AP report on retailers pulling AI chatbot toys (18 December) and reports that Sutherland confirmed the Beal formal statement matches DeepMind’s public collection. The weekend itself was quiet; we found nothing significant dated Sunday 20 December.</li>
+<li>Source pages could not be opened directly from our research environment, so facts come from search-indexed coverage, cross-checked between outlets; figures are as reported. Company performance numbers are the companies’ own.</li>
+<li>This brief is written by an Anthropic model. Anthropic features in the main development and the discovery section; we report its statements as company claims and include the main criticism.</li>
+<li>Left out: an unconfirmed report that the US Senate passed a chip export bill this weekend (no primary source found); South Korea’s public AI assistant and Cloudflare’s 8.6 billion dollar CPU deal (covered 15–16 December); Meta’s book-scanning plans; Neel Nanda’s move to METR. Text-only by design, so NotebookLM reads it cleanly.</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-20/">Sunday 20 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>
