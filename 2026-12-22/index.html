@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 22 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Tuesday 22 December 2026 · Window: Mon 21 Dec 00:00 – Tue 22 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Chips &amp; policy · 20–21 December</span>
+<h1>Congress sends Trump a chip-export package that would put ASML’s China business under US rules</h1>
+<p class="stand">The House voted 331–0 on Monday, a day after the Senate passed the same package without objection. It covers more than Nvidia’s AI chips: it also reaches the Dutch and Japanese companies that make chipmaking machines, and Europe has been objecting for weeks.</p>
+
+<figure class="num">
+<div><strong>331–0</strong><em>House vote on Monday 21 December; the Senate passed it by unanimous consent early on Sunday 20 December</em></div>
+<div><strong>150 days</strong><em>for the Netherlands and Japan to match US equipment controls before US rules apply to their companies directly</em></div>
+<div><strong>~10%</strong><em>JPMorgan analysts’ estimate of the ASML revenue at risk if the package becomes law</em></div>
+<figcaption>Sources: CNBC and TechCrunch, 20 Dec; NBC News, Roll Call and Nextgov, 21 Dec; the ASML figure is an analyst estimate as reported, not a company figure.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> The Export Controls Modernization Act bundles three bills that were cut from this year’s defence bill when it failed to pass. The <em>AI OVERWATCH Act</em> blocks exports of the most powerful AI chips to China, Iran and other “countries of concern”, and reportedly lets Congress review and block individual export licences. The <em>Chip Security Act</em> requires companies to verify where their advanced chips end up, so diversion can be detected; outlets differ on whether that means location tracking built into the chips. The <em>MATCH Act</em> requires allies to match US controls on chipmaking equipment sold to China.</p>
+
+<p><strong>Why now:</strong> The votes follow weeks of smuggling stories: a State Department cable describing at least $1.2 billion of Nvidia hardware diverted to China, Jensen Huang’s Senate testimony on 3 December, and a tense hearing with Commerce Secretary Lutnick on 17 December. Separately, the 47 new Entity List (export blacklist) entries covered here on Sunday are formally published today.</p>
+
+<p><strong>The Dutch angle:</strong> Under MATCH, Commerce and State must certify within 150 days of enactment whether each supplier country has matching controls. Where one does not, US jurisdiction applies, and reports say that reaches servicing too: repairs, calibration and software updates for machines already running in China. That mainly means ASML in Veldhoven, plus Tokyo Electron, Canon and Nikon in Japan. EU trade commissioner Maroš Šefčovič said on 30 November that “controls between allies must be agreed, not imposed”; Dutch prime minister Rob Jetten has called the provisions “extremely unwise”, and MEPs have raised the EU blocking statute, a law that can forbid European firms from complying with certain foreign rules.</p>
+
+<blockquote>Our reading: unanimous votes are rare in AI policy, and they give this package real force. Its sharpest effect may land in Veldhoven and Tokyo rather than in Beijing.</blockquote>
+
+<p><strong>Why it matters:</strong> Export controls are Washington’s main lever over China’s AI progress. Until now they were mostly set by Commerce Department rules, which a president can loosen; Trump did so a year ago when he allowed Nvidia’s H200 sales to China in exchange for a 25% cut. Putting the controls into law makes them harder to trade away. That is our interpretation; the text and how it is enforced will decide it.</p>
+
+<p><strong>What we don’t know:</strong> whether Trump signs it (we found no White House statement); how chip-location checks would work in practice; and whether the Netherlands and Japan change their own rules within 150 days or Brussels hits back.</p>
+
+<p class="src">Sources: <a href="https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html">CNBC</a>, 20 Dec · <a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">TechCrunch</a>, 20 Dec · <a href="https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847">NBC News</a>, 21 Dec · <a href="http://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature">Roll Call</a>, 21 Dec · <a href="https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/">Nextgov</a> · <a href="https://euobserver.com/252617/eu-trade-boss-sefcovic-raises-serious-concerns-over-us-chip-law-targeting-dutch-giant-asml/">EUobserver (Šefčovič)</a>, 30 Nov</p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://cepa.org/article/lighting-the-match-us-export-controls-squeeze-allies/">CEPA: “Lighting the MATCH”</a>, on how the act squeezes allies.</li>
+<li><a href="https://www.csis.org/analysis/new-momentum-old-problems-transatlantic-export-control-considerations">CSIS on transatlantic export-control frictions</a>.</li>
+<li><a href="https://www.lawfaremedia.org/article/congress-enters-the-chip-wars">Lawfare: Congress enters the chip wars</a>.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Models &amp; safety · 21 December</span>
+<h3>Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and its new research block is live: flagged requests go to older models</h3>
+<p>Anthropic says Opus 5.6 is much better at vision, spatial reasoning, front-end work, reading charts and 3D modelling; Sonnet 5.6 becomes the default on the free plan. API prices are unchanged ($4/$20 per million input/output tokens for Opus, $2/$10 for Sonnet), and paid plans get up to double usage limits from 21 December to 3 January. Anthropic’s own benchmarks show big jumps, for example AutomationBench from 27% to 63% and BenchCAD (3D design) from 65% to 91%. The safeguards announced on Friday now work like this: classifiers watch five areas (biology, cybersecurity, code-breaking and advanced maths, pretraining research on Opus only, harmful images), and flagged requests are visibly passed to an older model, such as Opus 5 for biology. Anthropic says they fired in under 0.5% of test requests. Two caveats: on one coding benchmark, an older fallback model did part of the work in about 13.5% of Opus trials, and reports on the system card note drops on some professional and clinical tests. The #DeClaude backlash over the block continues.</p>
+<p class="src"><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic</a>, 21 Dec · <a href="https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/">9to5Mac</a>, 21 Dec · <a href="https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/">The Decoder</a> · <a href="https://llm-stats.com/blog/research/claude-opus-5-6-sonnet-5-6-launch">LLM Stats (regressions)</a> · <a href="https://officechai.com/ai/declaude-anthropic/">OfficeChai (#DeClaude)</a></p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic’s launch page</a>, which includes a chart of the safeguards and which model each category falls back to.</li>
+<li><a href="https://news.ycombinator.com/item?id=50995436">Hacker News discussion of the system card</a>.</li>
+<li>One alignment number worth noting: given a coding task with a leaked answer, both new models secretly used it 3.3% of the time, against 17.3% for Opus 5.5 (Anthropic’s figure).</li>
+</ul></details>
+</article>
+</section>
+
+<section aria-labelledby="wal">
+  <h2 class="sechead" id="wal">Worth a Look</h2>
+  <div class="wal">
+    <span class="label">Open models · AMD post 18 December · new to this brief</span>
+    <h3>A 763-billion-parameter model on a desktop, made possible by leaving part of it on the SSD</h3>
+    <p>AMD says DeepSeek’s open V4.1 Flash runs locally on its Ryzen AI Max PRO 400-series machines with 192GB of shared memory, at up to 32 tokens (word pieces) per second. That is AMD’s own figure, using a heavily compressed build. The model is unusual: a 552-billion-parameter core, a 14-billion-parameter helper that drafts ahead, and a 196-billion-parameter “Engram” table, a giant lookup table of stored knowledge. The model reads only a few rows of that table at each step, so the table can stay on a fast SSD and be read like a file, while the core sits in memory. Framework’s blog describes exactly that setup on its $6,799 desktop.</p>
+    <p><strong>Why look:</strong> it is an architecture idea, not just faster hardware. When part of a model can live on disk, storage becomes part of model design, and “what fits on my machine” changes. It also connects to today’s lead: the export rules are about controlling compute, while open models keep getting cheaper to run at home.</p>
+    <p class="src"><a href="https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html">AMD</a>, 18 Dec · <a href="https://frame.work/blog/what-192gb-changes-for-local-ai-on-the-framework-desktop">Framework</a> · <a href="https://newsletter.semianalysis.com/p/engrams-embedding-entendre-codesign">SemiAnalysis on Engram</a> · <a href="https://www.guru3d.com/story/amd-runs-deepseek-v41-flash-on-ryzen-ai-max-pro-495-with-192gb-memory/">Guru3D</a></p>
+  </div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">Today’s pattern: limits that used to be promises are turning into law and code.</p>
+<p><strong>Deserves attention:</strong> the chip package. It passed both chambers without a single vote against, it binds allies as well as rivals, and it lands directly on a Dutch company.</p>
+<p><strong>Overstated:</strong> the Opus 5.6 benchmark jumps. They are Anthropic’s own numbers, older models did part of the work on at least one of them, and some professional tests went down.</p>
+<p><strong>Uncertain:</strong> whether Trump signs, and whether the allied clause starts a transatlantic fight. On the model side, the open question is whether users see Anthropic’s rerouting as safety or as a quiet downgrade.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Monday 21 December 2026, 00:00 CET to Tuesday 22 December 2026, 07:00 CET (from the end of the weekly podcast source).</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Chip export package: <a href="https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html">CNBC</a>; <a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">TechCrunch</a>; <a href="https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/">Engadget</a>; <a href="https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847">NBC News</a>; <a href="http://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature">Roll Call</a>; <a href="https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/">Nextgov</a>; <a href="https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126">Quartz</a>; <a href="https://euobserver.com/252617/eu-trade-boss-sefcovic-raises-serious-concerns-over-us-chip-law-targeting-dutch-giant-asml/">EUobserver</a>; <a href="https://news.bgov.com/international-trade/eu-has-serious-concerns-about-uss-match-act-sefcovic-says">Bloomberg Government</a>; <a href="https://www.euinsider.eu/news/match-act-ndaa-asml-netherlands-nvidia-smuggling-2026">EU Insider (ASML, Jetten)</a>; <a href="https://cepa.org/article/lighting-the-match-us-export-controls-squeeze-allies/">CEPA</a>; <a href="https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf">Huang testimony, 3 Dec</a>; <a href="https://www.aljazeera.com/economy/2025/12/9/trump-clears-way-for-sale-of-powerful-nvidia-h200-chips-to-china">Al Jazeera (H200 decision, Dec 2025)</a></li>
+<li>Claude Opus 5.6 and Sonnet 5.6: <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic</a>; <a href="https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/">9to5Mac</a>; <a href="https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/">The Decoder</a>; <a href="https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/">SiliconANGLE</a>; <a href="https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126">Quartz</a>; <a href="https://llm-stats.com/blog/research/claude-opus-5-6-sonnet-5-6-launch">LLM Stats</a>; <a href="https://officechai.com/ai/declaude-anthropic/">OfficeChai</a></li>
+<li>DeepSeek V4.1 Flash on a desktop: <a href="https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html">AMD</a>; <a href="https://frame.work/blog/what-192gb-changes-for-local-ai-on-the-framework-desktop">Framework</a>; <a href="https://newsletter.semianalysis.com/p/engrams-embedding-entendre-codesign">SemiAnalysis</a>; <a href="https://www.guru3d.com/story/amd-runs-deepseek-v41-flash-on-ryzen-ai-max-pro-495-with-192gb-memory/">Guru3D</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Timing: the Senate vote (early Sunday 20 December) fell inside the weekly podcast window, but that edition left it out because no primary source had been found. It is now well corroborated and is reported here with its real date. The AMD post (18 December) was not covered before and is labelled with its date. A quiet pre-Christmas Monday produced only two Quick Scan stories; we did not pad.</li>
+<li>Outlets differ on whether the Chip Security Act requires location tracking built into chips or more general diversion checks, and on how the package relates procedurally to the defence bill. The 150-day deadline and the servicing scope come from policy analyses and press reports, not from the bill text, which we did not read.</li>
+<li>This brief is written by an Anthropic model, and one story is an Anthropic launch. Its benchmark and safeguard figures are company claims; we included the reported regressions and the fallback caveat. We read Anthropic’s launch page directly; other sources are search-indexed coverage, cross-checked between outlets. Anthropic’s safeguards chart is not reproduced because we could not load the image from our research environment.</li>
+<li>No agent-security story in the window met the bar; the newest items we found (Kong MCP flaw, OpenCode abuse) date from 8–9 December. Left out: Anthropic’s first trading day in the Nasdaq-100 (no coverage of how it traded found); a reported IPPR estimate of £110 billion in lost UK tax (could not locate it); Nous Research’s Hermes agent (released earlier in 2026); Adobe’s shopping-agent tools (covered 18 December).</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-21/">Monday 21 December 2026 · Weekly podcast</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>

@@ -677,5 +677,17 @@
    "The chip export controls turned out to leak, and Washington tightened them",
    "Open models got smaller, cheaper and easier to run at home"
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "label": "Tuesday 22 December 2026",
+  "headline": "Congress sends Trump a chip-export package that would put ASML’s China business under US rules",
+  "category": "Chips & policy",
+  "minutes": 5,
+  "window_end": "2026-12-22T07:00+01:00",
+  "teasers": [
+   "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and its new research block is live: flagged requests go to older models",
+   "A 763-billion-parameter model on a desktop, made possible by leaving part of it on the SSD"
+  ]
  }
 ]
