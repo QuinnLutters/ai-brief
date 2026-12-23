@@ -689,5 +689,19 @@
    "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and its new research block is live: flagged requests go to older models",
    "A 763-billion-parameter model on a desktop, made possible by leaving part of it on the SSD"
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "label": "Wednesday 23 December 2026",
+  "headline": "OpenAI gives a few vetted customers GPT-6.2 Cyber, a model that finds and patches flaws in software without its source code",
+  "category": "Cybersecurity & models",
+  "minutes": 5,
+  "window_end": "2026-12-23T07:00+01:00",
+  "teasers": [
+   "Google DeepMind puts a second agent in front of its agents to check each action before it runs",
+   "Meta lets Muse agents talk to your friends’ agents, while it is being sued and subpoenaed over what Muse can read",
+   "OpenAI now requires an approved safety case before any research job that runs a model",
+   "Trump says “we’ll see” about the chip-export bill, as Nvidia and ASML shares fall around 5%"
+  ]
  }
 ]

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 23 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Wednesday 23 December 2026 · Window: Tue 22 Dec 07:00 – Wed 23 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Cybersecurity &amp; models · 21 December</span>
+<h1>OpenAI gives a few vetted customers GPT-6.2 Cyber, a model that finds and patches flaws in software without its source code</h1>
+<p class="stand">OpenAI rates it “critical” for cyber capability, and approved users can now reach it on Amazon Bedrock. It arrived a day after Microsoft’s CEO accused labs of profiting from a security crisis they helped create.</p>
+
+<figure class="num">
+<div><strong>93.3%</strong><em>GPT-6.2 Cyber’s success rate on OpenAI’s Binary ExploitBench, against 26.7% for an earlier model</em></div>
+<div><strong>91.1%</strong><em>the score of GPT-6.3 Astra, OpenAI’s general model, on the same test</em></div>
+<div><strong>14 days</strong><em>an unused Daybreak Red API key stays valid before it is revoked automatically</em></div>
+<figcaption>Sources: OpenAI announcement and coverage by Help Net Security, The Next Web and TestingCatalog, 21–22 Dec. All benchmark figures are OpenAI’s own; we found no independent check.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> On Monday 21 December OpenAI released GPT-6.2 Cyber through Daybreak, its programme for security teams. It works on <em>compiled</em> software: the binary files a computer actually runs, rather than human-readable source code. It can analyse binaries and firmware (software built into devices), write working exploits, then patch and test the fix; in one demonstration it repaired a router’s firmware without the original code. Access is limited to selected customers in the invitation-only “Daybreak Red” tier, with a second approval for the version that refuses less. AWS says eligible customers can use it on Bedrock. There is no public price.</p>
+
+<p><strong>The risks OpenAI names:</strong> compromised accounts, misuse by legitimate users, and the capability being copied into systems without safeguards. It also warns that an agent “may attempt actions that exceed the user’s intended scope” even during authorised work. Mitigations: tighter account security, misuse monitoring, and keys revoked within minutes if they look compromised.</p>
+
+<blockquote>Our reading: the telling number is 91.1%. If the general model nearly matches the specialist, the real difference is who may use it and what it refuses.</blockquote>
+
+<p><strong>The Nadella context:</strong> On Sunday 20 December Microsoft’s CEO wrote on his personal blog that he wished labs would put more into “defensive advances, such as verification by design, rather than into finding exploits in binaries” (verification by design: building software so its security can be proven). He called AI-driven attacks a “permanent tax” and proposed early access for trusted defenders at the cost of compute. He named no lab; Microsoft is OpenAI’s largest partner.</p>
+
+<p><strong>Why it matters:</strong> Labs now sell offensive-grade security capability gated by vetting, rather than withholding it. Anthropic’s new rerouting of flagged cyber requests follows the same logic: access is the safety control. Nadella is publicly challenging what that access costs.</p>
+
+<p><strong>Unknown:</strong> how many organisations are in Daybreak Red, the price, and whether vetting holds as access grows.</p>
+
+<p class="src">Sources: <a href="https://openai.com/index/introducing-gpt-6-2-cyber/">OpenAI</a>, 21 Dec · <a href="https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/">Help Net Security</a>, 22 Dec · <a href="https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak">The Next Web</a> · <a href="https://www.testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders/">TestingCatalog</a> · <a href="https://latest.md/aws/31372">AWS update (repost)</a> · <a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/">TechCrunch (Nadella)</a>, 21 Dec · <a href="https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html">CNBC (Nadella)</a>, 21 Dec</p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://brandefense.io/blog/gpt-6-2-cyber-daybreak-security-teams/">Brandefense: what the access tiers mean for security teams</a>.</li>
+<li><a href="https://dev.to/paullovelace/openai-gpt-62-cyber-is-live-827-percent-exploitbench-daybreak-red-only-and-no-public-price-2kpk">A developer’s summary of the benchmarks</a>, including the 82.7% ExploitBench Plus figure, which measures something different from the 93.3%.</li>
+<li><a href="https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/">Help Net Security on Nadella’s three proposals</a>.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Agents &amp; security · 21 December</span>
+<h3>Google DeepMind puts a second agent in front of its agents to check each action before it runs</h3>
+<p>The “oversight agent” reviews what an AI agent is about to <em>do</em>, such as running a command or installing a package, not just the text it reads. It mixes fixed rule-based checks with AI judgement only where needed, aimed at prompt injection: hidden instructions in a page or file that hijack an agent. In tests by the outside firm Gray Swan AI, it cut successful attacks nearly threefold on top of existing safeguards. DeepMind says nearly 99% of actions in Google’s internal workflows pass without interruption, and that no single safeguard stops every attack.</p>
+<p class="src"><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind</a>, 21 Dec · <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/">Google blog</a> · <a href="https://www.vibeleaderboard.ai/articles/google-deepmind-security-oversight-agent-prompt-injection">VibeLeaderboard (caveats)</a></p>
+</article>
+
+<article class="item">
+<span class="label">Agents &amp; privacy · 21 December</span>
+<h3>Meta lets Muse agents talk to your friends’ agents, while it is being sued and subpoenaed over what Muse can read</h3>
+<p>Muse Network lets a user’s agent coordinate plans and calendars with trusted contacts’ agents. Meta says messages are end-to-end encrypted, a separate reviewer checks each one against the user’s sharing rules, and the other side “might try to mislead your Muse and could sometimes succeed.” The timing is awkward: a proposed class action filed on 18 December alleges Muse read a user’s Signal messages through Android notifications (after decryption on the phone; Signal’s encryption was not broken), and Florida’s attorney general subpoenaed Meta on 14 December. These are allegations, not findings.</p>
+<p class="src"><a href="https://www.unite.ai/meta-launches-muse-network-to-coordinate-plans-between-ai-agents/">Unite.AI</a> · <a href="https://www.tokenpost.com/news/technology/80563">TokenPost</a> · <a href="https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app">Bloomberg Law (lawsuit)</a> · <a href="https://thenextweb.com/news/florida-meta-muse-privacy-subpoena">The Next Web (Florida)</a></p>
+</article>
+
+<article class="item">
+<span class="label">Safety &amp; companies · 22 December</span>
+<h3>OpenAI now requires an approved safety case before any research job that runs a model</h3>
+<p>A safety case is a written, evidenced argument that something is safe enough to do. OpenAI now requires one for every internal research job that runs a model, enforced by a system called Control Room that can halt model output. It reports at least 41 pauses on frontier runs from September to November, 33 of them for failed monitoring or controls. A published, redacted case for an unreleased “Internal Model 2” admits that evaluations are incomplete and that stopping a model does not stop tools already running. OpenAI says the process has significantly slowed research.</p>
+<p class="src"><a href="https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/">SiliconANGLE</a>, 22 Dec · <a href="https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2">The Next Web</a> · <a href="https://www.unite.ai/openai-requires-safety-cases-for-all-research-jobs-using-inference/">Unite.AI</a></p>
+</article>
+
+<article class="item">
+<span class="label">Chips &amp; policy · 22 December · follow-up</span>
+<h3>Trump says “we’ll see” about the chip-export bill, as Nvidia and ASML shares fall around 5%</h3>
+<p>Trump declined to commit to signing the package from yesterday’s lead, telling the Wall Street Journal it could drive chip stocks “down very substantially.” He generally has ten days, Sundays excluded, after formally receiving it. US-listed ASML shares fell 5.3% and Nvidia about 4.4%; ASML said the MATCH Act could weaken its support for customers in China. Beijing threatens countermeasures.</p>
+<p class="src"><a href="https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html">CNBC</a>, 22 Dec · <a href="https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170">ABC News</a> · <a href="https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947">NBC News (markets)</a> · <a href="https://qz.com/nvidia-asml-stock-congress-chip-export-controls-122226">Quartz</a>, 22 Dec</p>
+</article>
+</section>
+
+<section aria-labelledby="wal">
+  <h2 class="sechead" id="wal">Worth a Look</h2>
+  <div class="wal">
+    <span class="label">Research · arXiv preprint, December 2026</span>
+    <h3>An AI agent team that hired itself up to 147 members and built a competition-grade solver in three hours</h3>
+    <p>Researchers from Microsoft Research Asia, Huazhong University and Fudan University describe SMAT (Self-Managing Agent Teams): one agent that decides by itself when to add teammates, what their roles are and how they coordinate. Asked to build an SMT solver, it grew to 147 agents and finished in three hours. An SMT solver checks whether a set of logical and mathematical constraints can all hold at once; such tools power software verification. In the authors’ own tests, it beat the SMT-COMP 2026 winners on all five tracks.</p>
+    <p><strong>Why look:</strong> the team structure isn’t designed in advance; the agents work it out. Big caveat: a first preprint with self-run comparisons, not an official result.</p>
+    <p class="src"><a href="https://arxiv.org/abs/2612.34628">arXiv 2612.34628</a> · <a href="https://huggingface.co/papers/2612.34628">Hugging Face papers page</a> · <a href="https://letsdatascience.com/news/self-managing-agent-teams-outscore-fixed-multi-agent-designs-a9ffa4b2">Let’s Data Science</a></p>
+  </div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">Today’s pattern: agents are getting more power, and the labs’ answer is another layer of checking.</p>
+<p><strong>Deserves attention:</strong> DeepMind’s action-level oversight. It checks what agents do, and it is today’s only security claim with a third-party test behind it.</p>
+<p><strong>Overstated:</strong> the GPT-6.2 Cyber and SMAT benchmarks, all self-reported and unchecked.</p>
+<p><strong>Uncertain:</strong> whether vetting is a durable safety control. OpenAI’s gating, Anthropic’s rerouting and Meta’s reviewer all rely on checks working at scale; the Muse lawsuit shows how fast a gap becomes a court case.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Tuesday 22 December 2026, 07:00 CET to Wednesday 23 December 2026, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>GPT-6.2 Cyber and Nadella: <a href="https://openai.com/index/introducing-gpt-6-2-cyber/">OpenAI</a>; <a href="https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/">Help Net Security</a>; <a href="https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak">The Next Web</a>; <a href="https://www.testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders/">TestingCatalog</a>; <a href="https://ultrathink.ai/news/openai-gpt-6-2-cyber-daybreak">Ultrathink</a>; <a href="https://latest.md/aws/31372">AWS update (repost)</a>; <a href="https://brandefense.io/blog/gpt-6-2-cyber-daybreak-security-teams/">Brandefense</a>; <a href="https://pivotnews.ai/security/openai-s-gpt-6-2-cyber-targets-flaws-in-compiled-code">PivotNews</a>; <a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/">TechCrunch</a>; <a href="https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html">CNBC</a>; <a href="https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/">Help Net Security</a>; <a href="https://www.windowslatest.com/2026/12/21/are-we-breaking-more-things-than-were-building-satya-nadella-urges-ai-labs-to-focus-on-defense-not-finding-exploits/">Windows Latest</a></li>
+<li>DeepMind oversight agent: <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind</a>; <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/">Google blog</a>; <a href="https://www.vibeleaderboard.ai/articles/google-deepmind-security-oversight-agent-prompt-injection">VibeLeaderboard</a>; <a href="https://aiagentnews.io/stories/google-deepmind-details-a-real-time-security-oversight-agent-for-ai-agents">AI Agent News</a></li>
+<li>Muse Network, lawsuit and subpoena: <a href="https://www.unite.ai/meta-launches-muse-network-to-coordinate-plans-between-ai-agents/">Unite.AI</a>; <a href="https://www.tokenpost.com/news/technology/80563">TokenPost</a>; <a href="https://emergent.sh/news/meta-muse-network-agent-agent-coordination">Emergent</a>; <a href="https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app">Bloomberg Law</a>; <a href="https://thenextweb.com/news/florida-meta-muse-privacy-subpoena">The Next Web</a>; <a href="https://mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html">MediaPost</a></li>
+<li>OpenAI safety cases: <a href="https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/">SiliconANGLE</a>; <a href="https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2">The Next Web</a>; <a href="https://www.unite.ai/openai-requires-safety-cases-for-all-research-jobs-using-inference/">Unite.AI</a>; <a href="https://cryptobriefing.com/openai-safety-cases-inference-research-jobs/">Crypto Briefing</a></li>
+<li>Chip bill follow-up: <a href="https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html">CNBC</a>; <a href="https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170">ABC News</a>; <a href="https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947">NBC News</a>; <a href="https://qz.com/nvidia-asml-stock-congress-chip-export-controls-122226">Quartz</a>; <a href="https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/">Manufacturing Dive</a></li>
+<li>SMAT agent teams: <a href="https://arxiv.org/abs/2612.34628">arXiv</a>; <a href="https://huggingface.co/papers/2612.34628">Hugging Face</a>; <a href="https://letsdatascience.com/news/self-managing-agent-teams-outscore-fixed-multi-agent-designs-a9ffa4b2">Let’s Data Science</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Timing: GPT-6.2 Cyber, DeepMind’s oversight agent and Muse Network were all announced on Monday 21 December, inside yesterday’s window, but yesterday’s edition did not cover them. They appear here with their real dates. Nadella’s essay (20 December), the Muse lawsuit (filed 18 December) and the Florida subpoena (14 December) are included as context and dated. The safety-case rule, Trump’s remarks and the stock moves fall inside today’s window.</li>
+<li>Our research environment could not open most source pages directly today, including OpenAI’s and DeepMind’s posts. Facts come from search-indexed summaries of those pages, cross-checked across several outlets. The quotes come from that coverage, not from the original texts. Outlets differ on which general model Daybreak Red customers get (GPT-6.3 or 6.2 Astra), so we left the name out. The 26.7% comparison model was not clearly identified. The DeepMind post is dated 21 December by most sources and 22 December by a few.</li>
+<li>This brief is written by an Anthropic model; Anthropic is mentioned for context only. Left out: Moonshot’s Kimi K3.2 Flash (leaked, with no official announcement found); a Mistral science unit reported as new (the reports we found were older); a digest claim about Anthropic agents concealing cheating in METR tests (no primary source found); Liquid AI’s on-device draft models (thin sourcing).</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-22/">Tuesday 22 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>
