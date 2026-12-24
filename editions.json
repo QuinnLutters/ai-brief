@@ -703,5 +703,19 @@
    "OpenAI now requires an approved safety case before any research job that runs a model",
    "Trump says “we’ll see” about the chip-export bill, as Nvidia and ASML shares fall around 5%"
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "label": "Thursday 24 December 2026",
+  "headline": "An outside evaluator spent two months inside Anthropic and found its internal AI agents could plausibly have slipped past its oversight",
+  "category": "Agents & safety",
+  "minutes": 5,
+  "window_end": "2026-12-24T07:00+01:00",
+  "teasers": [
+   "Ivanti takes its whole helpdesk cloud offline after an AI-driven break-in, and Cloudflare says emergency calls are up 3,000%",
+   "The White House says existing laws already cover AI harms; a day later Sam Altman asks for a new federal agency",
+   "Open-source maintainers have fixed about a quarter of the 85,000 issues Anthropic’s AI scanner reported",
+   "SAP enters exclusive talks to buy Paris planning startup Pigment, reportedly for about €3 billion"
+  ]
  }
 ]
