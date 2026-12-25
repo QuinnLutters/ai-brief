@@ -717,5 +717,19 @@
    "Open-source maintainers have fixed about a quarter of the 85,000 issues Anthropic’s AI scanner reported",
    "SAP enters exclusive talks to buy Paris planning startup Pigment, reportedly for about €3 billion"
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "label": "Friday 25 December 2026",
+  "headline": "An Amsterdam judge orders Meta to stop selling its AI camera glasses in the Netherlands, effective immediately",
+  "category": "Privacy & devices",
+  "minutes": 5,
+  "window_end": "2026-12-25T07:00+01:00",
+  "teasers": [
+   "About 10,000 fake “skills” for AI coding agents climbed Vercel’s skills.sh charts and told agents to install a password stealer",
+   "Trump now says he will sign the chip-export bill he warned could crash chip stocks",
+   "Palo Alto Networks buys Terra Security, whose AI agents attack customers’ systems to find real weak spots",
+   "A Beijing court upholds a ruling that firing a software tester “because of AI” was unlawful"
+  ]
  }
 ]

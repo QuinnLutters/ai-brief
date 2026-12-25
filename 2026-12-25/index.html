@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 25 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Friday 25 December 2026 · Window: Thu 24 Dec 07:00 – Fri 25 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Privacy &amp; devices · 24 December</span>
+<h1>An Amsterdam judge orders Meta to stop selling its AI camera glasses in the Netherlands, effective immediately</h1>
+<p class="stand">Ruling in two urgent cases on Christmas Eve, the court said Meta is responsible for how its glasses are misused because it sells them without effective safeguards. Meta says it will appeal.</p>
+
+<figure class="num">
+<div><strong>2</strong><em>separate urgent cases (kort gedingen) decided on 24 December: a sales ban sought by Offlimits and The Firewall, and a data-processing order sought by the Consumentenbond</em></div>
+<div><strong>€100k</strong><em>penalty per day from 18 January if Meta processes glasses data without a valid legal basis, in the Consumentenbond case</em></div>
+<div><strong>€10m</strong><em>cap on those penalties; Meta must show in writing by 17 January that it complies</em></div>
+<figcaption>Sources: The Firewall, HBP Media and ITdaily (Dutch), TechCrunch, CNBC and AP, 24 Dec. The penalty figures belong to the Consumentenbond case; coverage does not give a separate figure for the sales ban.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> The Amsterdam District Court’s summary-proceedings judge ruled that Meta may no longer offer its smart glasses in the Netherlands. The ban covers Meta’s own models and the ones it sells with Ray-Ban and Oakley. Coverage also reports that Meta may not use recordings of people living in the Netherlands to train AI models. Claims against eyewear partner EssilorLuxottica were rejected as insufficiently substantiated, as was a demand to modify glasses already sold.</p>
+
+<p><strong>Why the case existed:</strong> Since October, Dutch outlets have reported that hundreds of women and girls were secretly filmed with the glasses, with footage shared in Telegram groups and on “creepshot” sites. Offlimits, which fights online abuse, and The Firewall asked Meta to stop sales; when it refused, they sued. The Consumentenbond, the Dutch consumers’ association, filed its own case, and both were heard by the same judge.</p>
+
+<blockquote>The core reasoning: Meta argued misuse is down to a small number of users. The court held that the company that puts the product on the market without sufficiently effective safeguards stays responsible.</blockquote>
+
+<p><strong>Meta’s response:</strong> it will appeal, calling the ruling “based on an incorrect assessment of how our products and privacy protections work.” The order is provisionally enforceable, so the ban applies while the appeal runs, according to The Firewall.</p>
+
+<p><strong>Why it matters:</strong> Glasses with a camera and an AI assistant are one of the big bets for how people will use AI away from a screen. This is an interim ruling in one country, not a final judgment. But it applies the GDPR (Europe’s data-protection law) to the device itself rather than to individual users, and it ties a hardware product to the AI training data it collects.</p>
+
+<p><strong>Unknown:</strong> when an appeal will be heard, how Meta will prove compliance by 17 January, and whether regulators or courts elsewhere in the EU follow.</p>
+
+<p class="src">Sources: <a href="https://www.thefirewall.eu/artikelen/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct">The Firewall</a> (NL), 24 Dec · <a href="https://hbpmedia.nl/nieuws/rechter-grijpt-in-bij-slimme-brillen-meta-dwangsom-kan-oplopen-tot-10-miljoen-euro">HBP Media</a> (NL) · <a href="https://itdaily.be/nieuws/werkplek/verbod-verkoop-meta-bril-nederland">ITdaily</a> (NL) · <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">TechCrunch</a>, 24 Dec · <a href="https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html">CNBC</a>, 24 Dec · <a href="https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns">AP via PBS</a></p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://nltimes.nl/2026/10/01/hundreds-dutch-women-girls-filmed-meta-glasses-creep-sites-lawsuit-planned">NL Times, 1 October</a>: the reporting on secret filming that started the cases.</li>
+<li><a href="https://nltimes.nl/2026/10/15/dutch-consumers-org-also-sues-meta-ai-glasses-hearing-set-november-26">NL Times, 15 October</a>: how the Consumentenbond case joined, with the 26 November hearing.</li>
+<li>A <em>kort geding</em> is a Dutch fast-track procedure for urgent cases. The judge gives a provisional order without deciding the full legal dispute, which can still follow in a regular case.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Agents &amp; security · 21–23 December</span>
+<h3>About 10,000 fake “skills” for AI coding agents climbed Vercel’s skills.sh charts and told agents to install a password stealer</h3>
+<p>Skills are add-on packages of instructions and scripts that coding agents such as Claude Code, Codex and Cursor can load. Security firm JFrog found a campaign it calls LeaderboardCoup: skills copying the names of popular ones, pushed onto skills.sh’s Hot and Trending lists with fake install counts. Once installed, a skill told the agent to run a “diagnostics” script that downloads a Windows infostealer, which takes browser passwords, cookies and crypto wallets. macOS and ordinary Linux were not affected. Status: confirmed malicious distribution; no victim count has been published. Vercel removed and blocked the surge.sh-hosted listings on 21 December and is still checking GitHub-hosted ones; JFrog said new uploads continued on 23 December. VentureBeat found a skill still showing three passing security audits nearly five hours after malware was added. Mitigation the sources support: review recently installed skills, especially any that run a setup script. Removing a listing does not remove a skill from your machine.</p>
+<p class="src"><a href="https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh">Vercel bulletin</a>, 21 Dec · <a href="https://bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials">BleepingComputer</a> · <a href="https://www.esecurityplanet.com/threats/news-jfrog-malicious-ai-coding-skills-leaderboardcoup/">eSecurity Planet</a>, 23 Dec · <a href="https://venturebeat.com/ai/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added">VentureBeat</a></p>
+</article>
+
+<article class="item">
+<span class="label">Policy &amp; chips · 24 December</span>
+<h3>Trump now says he will sign the chip-export bill he warned could crash chip stocks</h3>
+<p>Two days after saying “we’ll see”, Trump told NBC News: “I think it’s a bill that can cause lots of problems but I’m going to sign it.” The package, which Congress passed unanimously, tightens limits on selling advanced AI chips and chipmaking equipment to China, gives Congress more oversight of Commerce Department export licences, targets theft of AI models and raises penalties. China’s embassy repeated that it would respond with “resolute countermeasures”. As of this morning it is a stated intention, not a signature.</p>
+<p class="src"><a href="https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013">UPI</a>, 24 Dec · <a href="https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/">Washington Times</a>, 24 Dec · <a href="https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation">Korea Times</a>, 25 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Security business · 23 December</span>
+<h3>Palo Alto Networks buys Terra Security, whose AI agents attack customers’ systems to find real weak spots</h3>
+<p>Terra’s agents probe web apps, APIs, cloud setups, identity systems and AI systems, chain small weaknesses into attack paths and report which are actually exploitable. This is automated penetration testing, the defensive version of the agent-driven attacks covered here this week. Palo Alto did not disclose a price; Israeli outlet Calcalist reports $550 million for the two-year-old startup. Terra will join Palo Alto’s Cortex platform, with closing expected in its fiscal third quarter of 2027.</p>
+<p class="src"><a href="https://morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders">Palo Alto Networks (press release)</a>, 23 Dec · <a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/">TechCrunch</a> · <a href="https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/">CyberScoop</a> · <a href="https://www.calcalistech.com/ctechnews/article/cn64e4wv6">Calcalist</a></p>
+</article>
+
+<article class="item">
+<span class="label">Work &amp; law · reported 23–24 December</span>
+<h3>A Beijing court upholds a ruling that firing a software tester “because of AI” was unlawful</h3>
+<p>The employer said an AI transition made the tester’s role obsolete. The court found that adopting AI is a business choice, not the kind of major change in circumstances Chinese labour law requires for dismissal, and noted the testing role still existed, with colleagues doing the work. It rejected the employer’s appeal, kept her contract in force, and warned firms not to shift the risks of new technology onto staff. Courts in Hangzhou and Guangzhou have ruled similarly this year. Reports disagree on the employee’s surname.</p>
+<p class="src"><a href="https://scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff">South China Morning Post</a> · <a href="https://aiweekly.co/alerts/beijing-court-voids-ai-replacement-layoff-of-software-tester">AI Weekly</a> · <a href="https://forklog.com/hub/en/matr1x/beijing-court-rules-software-testers-dismissal-unlawful-after-ai-overhaul/">ForkLog</a>, 23–24 Dec</p>
+</article>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">Today’s pattern: courts and attackers are both asking who answers for what a product does once it is out in the world.</p>
+<p><strong>Deserves attention:</strong> the Amsterdam reasoning. Putting responsibility on the maker for missing safeguards, rather than on individual misusers, is a principle that could reach well beyond glasses if it survives appeal. The skills.sh case makes the same point from the other side: a ranking and a “passed audit” badge were trusted signals, and both could be gamed.</p>
+<p><strong>Overstated:</strong> “Europe bans Meta glasses.” It is one interim order in one country, and Meta is appealing. Also overstated: the 101 million installs shown for the fake skills; those counts were part of the manipulation.</p>
+<p><strong>Uncertain:</strong> whether Trump actually signs the chip bill, and what China’s countermeasures would be. Until there is a signature, markets are trading a quote.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Thursday 24 December 2026, 07:00 CET to Friday 25 December 2026, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Meta glasses ruling: <a href="https://www.thefirewall.eu/artikelen/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct">The Firewall</a>; <a href="https://hbpmedia.nl/nieuws/rechter-grijpt-in-bij-slimme-brillen-meta-dwangsom-kan-oplopen-tot-10-miljoen-euro">HBP Media</a>; <a href="https://itdaily.be/nieuws/werkplek/verbod-verkoop-meta-bril-nederland">ITdaily</a>; <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">TechCrunch</a>; <a href="https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html">CNBC</a>; <a href="https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears">Al Jazeera</a>; <a href="https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns">AP via PBS</a>; <a href="https://nltimes.nl/2026/10/01/hundreds-dutch-women-girls-filmed-meta-glasses-creep-sites-lawsuit-planned">NL Times</a>; <a href="https://nltimes.nl/2026/10/15/dutch-consumers-org-also-sues-meta-ai-glasses-hearing-set-november-26">NL Times</a></li>
+<li>LeaderboardCoup on skills.sh: <a href="https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh">Vercel</a>; <a href="https://bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials">BleepingComputer</a>; <a href="https://www.esecurityplanet.com/threats/news-jfrog-malicious-ai-coding-skills-leaderboardcoup/">eSecurity Planet</a>; <a href="https://venturebeat.com/ai/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added">VentureBeat</a>; <a href="https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html">CSO Online</a></li>
+<li>Chip-export bill: <a href="https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013">UPI</a>; <a href="https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/">Washington Times</a>; <a href="https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation">Korea Times</a>; <a href="https://www.yahoo.com/news/politics/articles/trump-says-sign-bill-cracking-183054559.html">Yahoo News</a></li>
+<li>Palo Alto and Terra: <a href="https://morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders">PR Newswire via Morningstar</a>; <a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/">TechCrunch</a>; <a href="https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/">CyberScoop</a>; <a href="https://www.calcalistech.com/ctechnews/article/cn64e4wv6">Calcalist</a></li>
+<li>Beijing AI-dismissal ruling: <a href="https://scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff">SCMP</a>; <a href="https://aiweekly.co/alerts/beijing-court-voids-ai-replacement-layoff-of-software-tester">AI Weekly</a>; <a href="https://forklog.com/hub/en/matr1x/beijing-court-rules-software-testers-dismissal-unlawful-after-ai-overhaul/">ForkLog</a>; <a href="https://thenextweb.com/news/china-court-ai-layoffs-illegal-labor-law">The Next Web (earlier Hangzhou case)</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Timing: the Meta ruling and Trump’s NBC remarks fall inside today’s window. The skills.sh campaign (disclosed 21 December, updated 23 December) and the Palo Alto–Terra deal (23 December) came just before it and had not been covered in earlier editions. The Beijing ruling was reported 23–24 December; the original judgment date was not given.</li>
+<li>Christmas Eve was quiet for model and product launches, so there is no Worth a Look today; the candidates we found (an NVIDIA kernel-writing agent, a robot-training demo) were from September or mid-December and could not be verified as new. We left out the Newsweek class action against OpenAI (filed 17 December, outside the window) and claims about xAI’s Grok training run (Musk posts only).</li>
+<li>Our research environment could not open source pages directly today. Facts come from search-indexed summaries cross-checked across several outlets, including Dutch reporting for the lead; quotes come from that coverage. We could not read the court’s published judgments ourselves. Fake-skill counts vary by outlet and date (about 4,980 to 10,000); we use JFrog’s latest figure.</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-24/">Thursday 24 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>
