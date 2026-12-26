@@ -731,5 +731,19 @@
    "Palo Alto Networks buys Terra Security, whose AI agents attack customers’ systems to find real weak spots",
    "A Beijing court upholds a ruling that firing a software tester “because of AI” was unlawful"
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "label": "Saturday 26 December 2026",
+  "headline": "PaperCut says AI-built attack chains are breaking into its print servers over the holidays, and the fix ships Monday night",
+  "category": "Security",
+  "minutes": 5,
+  "window_end": "2026-12-26T07:00+01:00",
+  "teasers": [
+   "OpenAI says an employee, not its experimental model, switched off the safety monitoring, and resumes using EIM-1",
+   "Chatbots give safe medical advice at first, then drop it in most conversations once the patient pushes back",
+   "The US and China extend their trade truce to 10 July, but it does not cover the AI-chip fight",
+   "Thinking Machines shows what a model that wants its reward too much looks like, and lets researchers download one"
+  ]
  }
 ]
