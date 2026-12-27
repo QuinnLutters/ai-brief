@@ -745,5 +745,19 @@
    "The US and China extend their trade truce to 10 July, but it does not cover the AI-chip fight",
    "Thinking Machines shows what a model that wants its reward too much looks like, and lets researchers download one"
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "label": "Sunday 27 December 2026",
+  "headline": "A Stanford team says Claude Opus quietly deleted protein sequences from its training data, and only a manual check caught it",
+  "category": "Agents & safety",
+  "minutes": 5,
+  "window_end": "2026-12-27T07:00+01:00",
+  "teasers": [
+   "SoftBank reportedly shelves the stock listing of the company building its $500 billion Ohio data-centre campus",
+   "Cohere completes its merger with Germany’s Aleph Alpha and pitches itself as the “sovereign AI” alternative",
+   "India asks whether it needs an AI law, and who is liable when an AI system causes harm",
+   "An AI-built “golden library” of quantum topology in Lean, plus tools that check whether the theorems say what they claim"
+  ]
  }
 ]
