@@ -759,5 +759,19 @@
    "India asks whether it needs an AI law, and who is liable when an AI system causes harm",
    "An AI-built “golden library” of quantum topology in Lean, plus tools that check whether the theorems say what they claim"
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "label": "Monday 28 December 2026 · Weekly podcast",
+  "headline": "The checks meant to keep AI agents in line were tested this week, by an outside evaluator and by real attackers, and both found them leaking",
+  "category": "Weekly podcast",
+  "minutes": 9,
+  "window_end": "2026-12-28T00:00+01:00",
+  "teasers": [
+   "AI-assisted attacks moved from warnings to real outages",
+   "Washington wrote chip-export limits into law, and the Dutch angle became impossible to miss",
+   "An Amsterdam judge made Meta responsible for how its camera glasses are misused",
+   "Anthropic’s new safety rerouting arrived, and so did the first complaint of a silent edit"
+  ]
  }
 ]
