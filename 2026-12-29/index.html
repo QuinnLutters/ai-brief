@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 29 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Tuesday 29 December 2026 · Window: Mon 28 Dec 00:00 – Tue 29 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Privacy &amp; agents · confirmed and removed 28 December</span>
+<h1>Anthropic pulls a hidden device-scanning module from Claude Desktop after outside developers took the app apart</h1>
+<p class="stand">Anthropic calls “Umber Finch” a limited test against account resellers. The bigger issue is that users of an app that increasingly acts on their computer had no way to know it was there, or to turn it off.</p>
+
+<figure class="num">
+<div><strong>136</strong><em>fields in the report the module produced in an offline test by outside developers (from 153 system queries). Anthropic has not said what it actually collected</em></div>
+<div><strong>0</strong><em>settings to switch it off, according to the developers who found it. Anthropic’s servers decided when it ran</em></div>
+<div><strong>20.3155.2</strong><em>the Claude Desktop version in which the module no longer appears; one analysis found it in the 18 and 21 December Windows installers</em></div>
+<figcaption>Sources: LiteLoaderCC developers’ analysis as reported by Wccftech, SecurityOnline, Android Authority and CyberInsider, 27–28 Dec.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> Developers behind LiteLoaderCC, an unofficial plugin tool for Claude Desktop, reverse-engineered the Windows app and found an encrypted, undocumented module named Umber Finch. In their test it gathered machine identifiers, hardware details and security settings. That is device fingerprinting: a profile that recognises one computer across accounts. Reports disagree on whether it counted key presses in the Claude window (never which keys).</p>
+
+<p><strong>Anthropic’s account:</strong> Addy Osmani, who works on Claude Code, confirmed the module was a test to “catch account farms and people who resell access to Claude”, that it ran only on a subset of installations and that it did not read chats. Anthropic has since said the code was broader than the test needed, removed it in updates on 28–29 December and is deleting the collected data, except what it must legally keep. It has not said how many users were included or which fields it stored.</p>
+
+<blockquote>“Finding nothing isn’t proof that nothing happened. Logs get rotated and records can be deleted.” — the author of a community script that checks machines for traces of the module</blockquote>
+
+<p><strong>Why it matters:</strong> Desktop AI clients are becoming agent runtimes, with access to files, tools and the terminal. A server-switched, encrypted component without disclosure undermines trust, whatever its purpose. In Europe, collecting device data without clear notice also raises questions under the GDPR and the ePrivacy rules; no regulator has commented yet.</p>
+
+<p><strong>What you can do:</strong> update Claude Desktop to the current version. The terminal version of Claude Code reportedly never included the module.</p>
+
+<p class="src">Sources: <a href="https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/">SiliconANGLE</a>, 28 Dec · <a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">BleepingComputer</a> · <a href="https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/">Android Authority</a> · <a href="https://securityonline.info/claude-desktop-device-check-umber-finch/">SecurityOnline</a> · <a href="https://wccftech.com/anthropics-claude-desktop-caught-probing-pcs-with-hidden-device-check-module-153-system-queries-uncovered-before-company-pulls-the-plug/">Wccftech</a></p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/">CyberInsider on the fingerprinting details</a>, including which installers contained the module.</li>
+<li><a href="https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/">Cybernews on the spyware claims</a> and where they go further than the evidence.</li>
+<li><a href="https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/">Search Engine Journal on the backlash</a> after Anthropic’s confirmation.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Companies &amp; money · reported 28 December</span>
+<h3>OpenAI burned $13.5 billion in a quarter and missed its own fourth-quarter targets, the FT reports</h3>
+<p>This adds a hard number to the slowdown covered here on 5 December. The FT says OpenAI burned $13.5 billion in cash in its latest quarter while committed to about $600 billion of computing spend through 2030; some outlets describe the figure as spending rather than net burn. OpenAI declined to comment. Supplier shares (Nebius, CoreWeave, Oracle) fell; investors now question a 2027 listing.</p>
+<p class="src">Financial Times via <a href="https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-fall-4-openai-141209273.html">Yahoo Finance</a> · <a href="https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan">SiliconANGLE</a> · <a href="https://gizmodo.com/investors-finally-start-to-question-if-openai-is-worth-its-trillion-dollar-valuation-2000857231">Gizmodo</a>, 28 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Policy &amp; chips · announced 27 December</span>
+<h3>Trump says he will not sign the chip-export bill but will let it become law, with China weighing a rare-earth response</h3>
+<p>A reversal from his 24 December promise to sign. The Export Controls Modernization Act, which keeps chips like Nvidia’s Blackwell out of China and gives Congress oversight of export licences, becomes law without a signature unless vetoed; reports put the date at 1 January. Reuters reported on 23 December that Beijing is weighing rare-earth curbs, possibly a ban, possibly reaching foreign chipmaking equipment containing Chinese rare earths. Options, not a decision, but suppliers like ASML would be in range.</p>
+<p class="src"><a href="https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html">CNBC</a>, 27 Dec · <a href="https://www.techspot.com/news/115123-trump-ai-chip-export-bill-become-law-but.html">TechSpot</a> · <a href="https://qz.com/trump-sign-ai-chip-export-bill-become-law-122826">Quartz</a> · <a href="https://rocketnews.com/2026/12/china-reportedly-considering-rare-earth-export-ban-after-us-curbs-on-ai-chips/">Guardian/Reuters via RocketNews</a></p>
+</article>
+
+<article class="item">
+<span class="label">Agent security · reported 28 December</span>
+<h3>An intruder got into some of Mistral’s Vibe coding sandboxes; users are told to rotate their keys</h3>
+<p>Vibe is Mistral’s coding agent, which works in cloud sandboxes: temporary machines holding your code. In emails from 24 December, first reported by Bloomberg on 28 December, Mistral said an unidentified third party reached a limited number of sandboxes created on 3–4 November and still running at the time. They may have held GitHub code, uploaded files, session history and stored credentials. Mistral cannot say what was copied. Confirmed intrusion; mitigation: revoke or rotate any secrets used there.</p>
+<p class="src"><a href="https://www.technology.org/2026/12/28/mistral-vibe-breach-coding-sandboxes-november-github-tokens/">Technology.org</a>, 28 Dec · <a href="https://aiweekly.co/alerts/mistral-says-intruder-accessed-vibe-sandboxes-on-nov-3-4">AI Weekly</a> · <a href="https://www.aiaffairs.com/news/mistral-ai-vibe-sandbox-breach-rotate-credentials/">AI Affairs</a></p>
+</article>
+
+<article class="item">
+<span class="label">Agent security · reported 28 December</span>
+<h3>Attackers exploit ByteDance’s abandoned UI-TARS agent tools, and npm still serves the vulnerable version</h3>
+<p>CVE-2026-81735 (severity 10 of 10) affects MCP servers shipped with UI-TARS-desktop. MCP is the common way agents connect to tools. The servers listened on every network interface without a password, so anyone who could reach the machine could run commands. ByteDance fixed the default in source in July but, per Pluto Security, never published it to npm and archived the project in November. VulnCheck lists it as exploited since 26 December. Mitigation Pluto supports: run the servers over stdio (drop <code>--port</code> and <code>--host</code>) or remove them.</p>
+<p class="src"><a href="https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution">VulnCheck advisory</a> · <a href="https://www.unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars/">Unite.AI on Pluto’s research</a>, 28 Dec · <a href="https://www.rapid7.com/db/vulnerabilities/cve-2026-81735/">Rapid7</a></p>
+</article>
+
+<article class="item">
+<span class="label">Policy · session opened 28 December</span>
+<h3>China’s legislature begins reading its first comprehensive AI law</h3>
+<p>The NPC Standing Committee meets from 28 to 31 December and is considering a State Council draft. Secondary outlets describe 81 articles, risk tiers, liability for safety failures and special rules for “key” AI; the text is not public, so treat those details as unconfirmed. Laws usually get three readings before a vote.</p>
+<p class="src"><a href="https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html">CGTN</a>, 24 Dec · <a href="https://global.chinadaily.com.cn/a/202612/22/WS6b29d148e4b03ebf851a3ab0.html">China Daily</a>, 22 Dec · <a href="https://fourweekmba.com/china-draft-ai-law-81-articles-six-chapters-first-reading-npc-december-28-2026/">FourWeekMBA</a>, 28 Dec</p>
+</article>
+</section>
+
+<section aria-labelledby="wal">
+  <h2 class="sechead" id="wal">Worth a Look</h2>
+  <div class="wal">
+    <span class="label">Research · posted 24 December</span>
+    <h3>WorldShop: editing a generated 3D world after you have walked through it</h3>
+    <p>World models turn a single image into an explorable environment, generating new scenery as you move. Kiymet Akdemir, Yusuf Dalva and Pinar Yanardag treat the model’s memory of what it has already shown as an editing surface: replace, insert, remove or restyle objects with a text prompt or a reference image, without retraining.</p>
+    <p><strong>Why look:</strong> it is a concrete interaction idea for generated spaces, closer to a photo editor than a prompt box. Results are the authors’ own; we could not confirm the official arXiv listing.</p>
+    <p class="src"><a href="https://deeplearn.org/arxiv/904492/worldshop:-training-free-scene-editing-for-interactive-world-models">Paper abstract (deeplearn.org mirror)</a>, 24 Dec</p>
+  </div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">The agent era’s weak spot is not the model. It is the software around it that nobody reads.</p>
+<p><strong>Deserves attention:</strong> Umber Finch, Vibe and UI-TARS are the same lesson three ways: a hidden module, a breached sandbox, a default nobody shipped a fix for. Agent tools now hold code, credentials and machine access. Check what you have installed and what keys it holds.</p>
+<p><strong>Overstated:</strong> “Spyware” headlines about Claude Desktop. The evidence supports undisclosed device fingerprinting, not chat or keystroke-content theft. Also overstated: a Chinese rare-earth ban as a done deal.</p>
+<p><strong>Uncertain:</strong> how many Claude users were fingerprinted and whether a European regulator asks; what was copied from Vibe; whether OpenAI’s 2027 listing slips. Watch 1 January for the chip law and 31 December for the end of China’s legislative session.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Monday 28 December 2026, 00:00 CET to Tuesday 29 December 2026, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Claude Desktop module: <a href="https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/">SiliconANGLE</a>; <a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">BleepingComputer</a>; <a href="https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/">Android Authority</a>; <a href="https://securityonline.info/claude-desktop-device-check-umber-finch/">SecurityOnline</a>; <a href="https://wccftech.com/anthropics-claude-desktop-caught-probing-pcs-with-hidden-device-check-module-153-system-queries-uncovered-before-company-pulls-the-plug/">Wccftech</a>; <a href="https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/">CyberInsider</a>; <a href="https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/">Cybernews</a>; <a href="https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash">Interesting Engineering</a>; <a href="https://aiweekly.co/alerts/umber-finch-check-scans-claude-desktop-for-pulled-device-module">AI Weekly (check script)</a></li>
+<li>OpenAI finances: <a href="https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-fall-4-openai-141209273.html">Yahoo Finance</a>; <a href="https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan">SiliconANGLE</a>; <a href="https://gizmodo.com/investors-finally-start-to-question-if-openai-is-worth-its-trillion-dollar-valuation-2000857231">Gizmodo</a>; <a href="https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/">StockAnalysis</a></li>
+<li>Chip-export law and rare earths: <a href="https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html">CNBC</a>; <a href="https://www.techspot.com/news/115123-trump-ai-chip-export-bill-become-law-but.html">TechSpot</a>; <a href="https://qz.com/trump-sign-ai-chip-export-bill-become-law-122826">Quartz</a>; <a href="https://rocketnews.com/2026/12/china-reportedly-considering-rare-earth-export-ban-after-us-curbs-on-ai-chips/">RocketNews (Guardian/Reuters)</a>; <a href="https://theoutpost.ai/news-story/china-weighs-rare-earth-export-curbs-possibly-a-ban-over-us-chip-bill-37235/">The Outpost</a></li>
+<li>Mistral Vibe: <a href="https://www.technology.org/2026/12/28/mistral-vibe-breach-coding-sandboxes-november-github-tokens/">Technology.org</a>; <a href="https://aiweekly.co/alerts/mistral-says-intruder-accessed-vibe-sandboxes-on-nov-3-4">AI Weekly</a>; <a href="https://www.aiaffairs.com/news/mistral-ai-vibe-sandbox-breach-rotate-credentials/">AI Affairs</a></li>
+<li>UI-TARS: <a href="https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution">VulnCheck</a>; <a href="https://www.rapid7.com/db/vulnerabilities/cve-2026-81735/">Rapid7</a>; <a href="https://www.unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars/">Unite.AI</a></li>
+<li>China AI law: <a href="https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html">CGTN</a>; <a href="https://global.chinadaily.com.cn/a/202612/22/WS6b29d148e4b03ebf851a3ab0.html">China Daily</a>; <a href="https://fourweekmba.com/china-draft-ai-law-81-articles-six-chapters-first-reading-npc-december-28-2026/">FourWeekMBA</a>; <a href="https://particle.news/story/china-submits-81article-draft-ai-law-to-top-legislature-for-first-reading">Particle</a></li>
+<li>WorldShop: <a href="https://deeplearn.org/arxiv/904492/worldshop:-training-free-scene-editing-for-interactive-world-models">deeplearn.org mirror</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Window: the previous edition was the Monday podcast source, which covered the week to Sunday 23:59. Today’s window therefore starts Monday 00:00 and is slightly longer than usual.</li>
+<li>Timing: Trump’s decision (Sunday 27 December) and the Reuters rare-earth report (23 December) fall before this window but were not in earlier editions, which said he would sign; they are included as an update. Mistral’s customer emails began 24 December; public reporting started 28 December. WorldShop was posted 24 December.</li>
+<li>Design: the Monday podcast page is text-only, so this edition follows the layout of the last daily edition (27 December).</li>
+<li>Left out: unverified aggregator claims about Nvidia becoming a frontier-model company and a rumoured Grok release; Singapore’s charges against Megaspeed, whose court outcome on 28 December could not be confirmed.</li>
+<li>Our research environment could not open most source pages directly today. Facts come from search-indexed summaries cross-checked across several outlets.</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-28/">Monday 28 December 2026 · Weekly podcast</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>

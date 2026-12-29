@@ -773,5 +773,19 @@
    "An Amsterdam judge made Meta responsible for how its camera glasses are misused",
    "Anthropic’s new safety rerouting arrived, and so did the first complaint of a silent edit"
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "label": "Tuesday 29 December 2026",
+  "headline": "Anthropic pulls a hidden device-scanning module from Claude Desktop after outside developers took the app apart",
+  "category": "Privacy & agents",
+  "minutes": 5,
+  "window_end": "2026-12-29T07:00+01:00",
+  "teasers": [
+   "OpenAI burned $13.5 billion in a quarter and missed its own fourth-quarter targets, the FT reports",
+   "Trump says he will not sign the chip-export bill but will let it become law, with China weighing a rare-earth response",
+   "An intruder got into some of Mistral’s Vibe coding sandboxes; users are told to rotate their keys",
+   "Attackers exploit ByteDance’s abandoned UI-TARS agent tools, and npm still serves the vulnerable version"
+  ]
  }
 ]
