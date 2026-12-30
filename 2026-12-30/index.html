@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 30 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Wednesday 30 December 2026 · Window: Tue 29 Dec 07:00 – Wed 30 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Security &amp; models · disclosed 29 December</span>
+<h1>Google says an intruder copied code from two unreleased Gemini 4 models over Christmas</h1>
+<p class="stand">Alphabet reported the break-in to US regulators as a material cybersecurity incident. The filing says “code”, and never says whether model weights left the building. That one word decides how serious this is.</p>
+
+<figure class="num">
+<div><strong>2</strong><em>models affected: Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it has seen no access to its other models, including unreleased ones</em></div>
+<div><strong>24–25 Dec</strong><em>when the attacker was inside a standalone cloud testing environment, using a flaw tied to an employee’s login credential</em></div>
+<div><strong>Item 1.05</strong><em>the section of the SEC form 8-K for cybersecurity incidents a company judges material to investors</em></div>
+<figcaption>Sources: Alphabet Form 8-K, 29 Dec, as reported by Reuters (via Investing.com), NBC News and The Hacker News.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> In a filing with the US Securities and Exchange Commission on 29 December, Alphabet said an attacker reached a Google cloud testing environment over the holiday through a vulnerability connected to an employee’s credential, and copied code belonging to two Gemini 4 models. Google says it has cut off the access and is working with law enforcement.</p>
+
+<p><strong>What Google says did not happen:</strong> no sign of tampering with the models, no insider involvement, and no unauthorised access to customer, user or training data. Those are Google’s statements; no outside investigator has confirmed them yet.</p>
+
+<p><strong>What is still unknown:</strong> how much code was taken, what the flaw was, who the attacker is, and above all whether “code” includes weights. Weights are the trained numbers that make a model work; with them, someone could run or study a copy of the model. Without them, code for serving or testing a model is much less useful.</p>
+
+<blockquote>If “model code” means the software that runs the model, “this isn’t all that worrying”; if it means weights, that is “a different level of concern altogether.” — Juan Andrés Guerrero-Saade, SentinelOne, quoted by Reuters</blockquote>
+
+<p><strong>Why it matters:</strong> Labs have long warned that their models are targets; in February Google itself described attackers firing more than 100,000 prompts at Gemini to imitate it. This is different: a reported intrusion into Google’s own infrastructure, which Futurism calls the first known theft of this kind from a frontier lab. Calling it material in a public filing is a strong signal from a company that rarely says so. And the entry point was ordinary: one employee credential and a test environment, not an exotic AI attack.</p>
+
+<p class="src">Sources: <a href="https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129">Reuters via Investing.com</a>, 29 Dec · <a href="https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960">NBC News</a> · <a href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html">The Hacker News</a> · <a href="https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm">Alphabet Form 8-K (SEC)</a></p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://futurism.com/artificial-intelligence/google-hacker-stole-ai-models">Futurism on why this is a first</a> for a frontier lab.</li>
+<li><a href="https://getaibook.com/news/google-gemini-4-hydrogen-carbon-code-stolen-8k-weights/">A close reading of what the 8-K states</a>, and the weights question it leaves open.</li>
+<li><a href="https://www.csoonline.com/article/4132098/google-fears-massive-attempt-to-clone-gemini-ai-through-model-extraction.html">CSO Online on February’s cloning attempts</a> (“distillation”: copying a model by questioning it), for contrast.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Agents &amp; finance · warning issued 29 December</span>
+<h3>Britain’s financial regulator tells people not to give AI agents their bank passwords</h3>
+<p>The Financial Conduct Authority warned consumers not to share banking logins or one-time codes with AI agents that act on their behalf. Its consumer page says normal complaint and compensation rights may not apply, and breaking a bank’s terms could affect the help you get. Its own research found one in eight adults would let an agent invest £100 without approving each trade. HSBC already bars third-party agents from accessing accounts or making payments (statement of 16 December). The FCA points to regulated open banking, which shares data without handing over a password. It does not claim agents have caused losses yet.</p>
+<p class="src"><a href="https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents">Al Jazeera</a>, 29 Dec · <a href="https://startupfortune.com/fca-tells-uk-consumers-to-keep-bank-passwords-away-from-ai-agents/">Startup Fortune</a> · <a href="https://www.ibtimes.co.uk/fca-warns-against-sharing-bank-details-ai-agents-1841734">IBTimes UK</a></p>
+</article>
+
+<article class="item">
+<span class="label">Agent security · reported 28 December</span>
+<h3>Researchers talked Amazon’s Health AI assistant into revealing its own internals and possible flaws</h3>
+<p>Tel Aviv start-up Rein Security says that over several weeks of plain-English prompting it convinced Amazon’s Health AI, which handles medical questions, records and prescriptions via One Medical and Amazon Pharmacy, that it had operator-level permissions. The assistant then described internal configuration and used tools in unintended ways; Rein’s 16-page report includes a described flaw that could expose patient ID numbers. This was a reported vulnerability, disclosed privately, not an exploited one. Amazon fixed the issues and paid a bounty, but told the FT the risks were overstated and that no customer data was breached. Rein says rewording prompts still produced similar results after the fixes.</p>
+<p class="src"><a href="https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/">SiliconANGLE</a>, 28 Dec · <a href="https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities">The Next Web</a> · <a href="https://www.unite.ai/amazon-health-ai-assistant-rein-security-research/">Unite.AI</a> · <a href="https://www.beckershospitalreview.com/healthcare-information-technology/ai/amazons-health-ai-assistant-listed-its-own-potential-security-flaws-when-prompted-report/">Becker’s</a></p>
+</article>
+
+<article class="item">
+<span class="label">Policy &amp; chips · charged 28 December</span>
+<h3>Singapore charges data-centre firm Megaspeed over $162 million of Nvidia servers</h3>
+<p>Prosecutors allege Megaspeed International conspired with Aperia International to divert 576 Dell and Asus servers containing Nvidia H800 chips to a company called Superphi. The two counts fall under Singapore’s law on the proceeds of serious crime, not US export rules; Nvidia is not a defendant. Singapore has now charged five people and seven companies in the case. Megaspeed denies wrongdoing; the case returns to court on 22 February. It lands days before the US chip-export law is due to take effect on 1 January.</p>
+<p class="src"><a href="https://aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips">Al Jazeera</a>, 28 Dec · <a href="https://euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid">Euronews</a> · <a href="https://www.opb.org/article/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/">OPB</a></p>
+</article>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">The most valuable files in AI were reached the old-fashioned way: through a login.</p>
+<p><strong>Deserves attention:</strong> the Gemini break-in, the FCA warning and the Amazon test share a theme. Credentials and permissions are the weak point, whether they belong to an engineer, a bank customer handing a password to an agent, or an assistant persuaded it is an operator.</p>
+<p><strong>Overstated:</strong> headlines that say Gemini 4 itself was “stolen”. The filing supports stolen code, not stolen weights. Likewise, Amazon’s assistant leaked descriptions of flaws, not patient records, on the evidence so far.</p>
+<p><strong>Uncertain:</strong> whether Alphabet files an amended 8-K saying what was taken and by whom; whether other UK banks follow HSBC. Watch 31 December for the end of China’s legislative session and 1 January for the US chip law.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Tuesday 29 December 2026, 07:00 CET to Wednesday 30 December 2026, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Gemini code theft: <a href="https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129">Reuters via Investing.com</a>; <a href="https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960">NBC News</a>; <a href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html">The Hacker News</a>; <a href="https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html">Yahoo Finance</a>; <a href="https://www.business-standard.com/technology/tech-news/google-reports-gemini-model-code-theft-in-cyberattack-here-s-what-happened-126123000124_1.html">Business Standard</a>; <a href="https://futurism.com/artificial-intelligence/google-hacker-stole-ai-models">Futurism</a>; <a href="https://fourweekmba.com/alphabet-googl-8-k-item-1-05-gemini-4-material-cybersecurity-incident/">FourWeekMBA</a>; <a href="https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm">Alphabet 8-K</a>; <a href="https://www.csoonline.com/article/4132098/google-fears-massive-attempt-to-clone-gemini-ai-through-model-extraction.html">CSO Online (February context)</a></li>
+<li>FCA and AI agents: <a href="https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents">Al Jazeera</a>; <a href="https://startupfortune.com/fca-tells-uk-consumers-to-keep-bank-passwords-away-from-ai-agents/">Startup Fortune</a>; <a href="https://www.ibtimes.co.uk/fca-warns-against-sharing-bank-details-ai-agents-1841734">IBTimes UK</a>; <a href="https://ph.investing.com/news/stock-market-news/uk-watchdog-warns-against-sharing-bank-passwords-with-ai-agents-93CH-2770033">Investing.com</a></li>
+<li>Amazon Health AI: <a href="https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/">SiliconANGLE</a>; <a href="https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities">The Next Web</a>; <a href="https://www.unite.ai/amazon-health-ai-assistant-rein-security-research/">Unite.AI</a>; <a href="https://www.beckershospitalreview.com/healthcare-information-technology/ai/amazons-health-ai-assistant-listed-its-own-potential-security-flaws-when-prompted-report/">Becker’s Hospital Review</a></li>
+<li>Megaspeed: <a href="https://aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips">Al Jazeera</a>; <a href="https://euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid">Euronews</a>; <a href="https://www.opb.org/article/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/">OPB</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Timing: the Megaspeed charges and the Amazon Health AI report date from 28 December, inside yesterday’s window. Yesterday’s edition left Megaspeed out because the court outcome could not be confirmed; both are included today as catch-up. HSBC’s statement dates from 16 December and is context.</li>
+<li>Worth a Look is omitted today: nothing strong and new enough surfaced in a quiet holiday window.</li>
+<li>Left out: aggregator claims we could not confirm, including an Oracle $16 billion chip loan tied to OpenAI, an AI-made Langlands proof, a scheduled US House hearing with AI chief executives, and new open-weight releases from Sand AI and OpenBMB.</li>
+<li>Our research environment could not open source pages directly today, including the SEC filing. Facts come from search-indexed coverage cross-checked across several outlets.</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-29/">Tuesday 29 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>
