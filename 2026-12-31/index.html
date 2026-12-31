@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 31 December 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Thursday 31 December 2026 · Window: Wed 30 Dec 07:00 – Thu 31 Dec 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Security &amp; policy · announced 30 December</span>
+<h1>US agencies finally name the encryption at risk from AI labs’ discoveries, and NIST pulls its deadline for P-256 forward by eight years</h1>
+<p class="stand">Four weeks after a vague warning, five agencies have published a list. It covers the elliptic-curve cryptography behind much of the web, from HTTPS certificates to passkeys. They still will not say what the AI labs found.</p>
+
+<figure class="num">
+<div><strong>2027</strong><em>after the end of 2027, NIST will no longer allow new P-256 or Ed25519 signatures, or new P-256 key exchange</em></div>
+<div><strong>8 years</strong><em>earlier than NIST’s October plan, which deprecated these methods after 2030 and disallowed them after 2035</em></div>
+<div><strong>0</strong><em>labs named and attack methods described. The agencies say their view of the risk “has not changed” since 2 December</em></div>
+<figcaption>Sources: joint statement of 30 December, as reported by CyberScoop, The Hacker News, Gizmodo and Reuters (via US News).</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> On 30 December the Office of the Director of National Intelligence, the Office of the National Cyber Director, the NSA, the cyber agency CISA and the standards body NIST issued a joint follow-up to the NSA’s 2 December advisory (our <a href="../2026-12-04/">4 December edition</a>). That warning cited private “discoveries” by AI companies but named nothing. The new statement says some systems should be “mitigated immediately”: DSA, deprecated Diffie-Hellman groups and pairing-based cryptography. It also tells organisations to move elliptic curves other than the larger P-384 and P-521, plus the EdDSA signature family, to post-quantum cryptography on an accelerated timeline. That category includes P-256, X25519 and Ed25519, the workhorse curves of web security. (Post-quantum means designed to resist future quantum computers.)</p>
+
+<p><strong>The concrete change:</strong> NIST says it will disallow new P-256 and Ed25519 signatures, and new P-256 key establishment (the step where two machines agree on a secret key), after 2027. Verifying old signatures and decrypting data that is already protected stays allowed as “legacy use”. The default replacements are ML-KEM-768 for key exchange and ML-DSA-65 for signatures. “Hybrid” key exchange that pairs X25519 with ML-KEM, so an attacker must break both, remains permitted.</p>
+
+<p><strong>What the agencies do not say:</strong> how the algorithms are weakened, by how much, or which labs found it. They repeat that the findings do not pose “an immediate and widespread threat.” Cryptographer Filippo Valsorda reads the list as a hint that 256-bit curves may be weaker than assumed, with no quantum computer needed. That is his inference, and the agencies have not confirmed it.</p>
+
+<p><strong>Why it matters:</strong> This is the first time a government has changed a cryptography timeline because of what AI systems found, not because of quantum hardware. P-256 is the default curve for passkeys and many TLS certificates, so the deadline is now months away, and the agencies want action before showing evidence.</p>
+
+<p class="src">Sources: <a href="https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/">CyberScoop</a>, 30 Dec · <a href="https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html">The Hacker News</a> · <a href="https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164">Gizmodo</a> · <a href="https://money.usnews.com/investing/news/articles/2026-12-30/after-weeks-of-speculation-nsa-identifies-vulnerable-cryptographic-algorithms">Reuters via US News</a>, 30 Dec</p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://postquantum.com/security-pqc/nist-deprecates-p256-ed25519/">PostQuantum.com on the NIST cutoff</a>: what “legacy use” still allows.</li>
+<li><a href="https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027">The Next Web on how much of the web relies on these curves</a>.</li>
+<li><a href="https://symbolic.software/blog/2026-12-31-usg-post-quantum-follow-up/">Symbolic Software’s reading of the follow-up guidance</a>, including what the wording leaves out.</li>
+<li><a href="https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers">VentureBeat on the case that no quantum computer is needed</a> (from the first warning).</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Companies &amp; models · reported 30 December</span>
+<h3>SpaceX engineers used Claude to help train Grok, the New York Times reports; Musk says he cut Anthropic off, not the other way round</h3>
+<p>Citing unnamed sources, the Times says SpaceX staff used Anthropic’s Claude through personal accounts and third-party services to produce training data for Grok, SpaceX’s chatbot. One project reportedly aimed to collect a million examples of Claude completing coding tasks. Training one model on another’s answers is called distillation, and Anthropic’s terms forbid it. Anthropic responded by cutting off access. Grok-training staff are reportedly barred for good, and Anthropic gained a right to audit SpaceX’s use. Musk did not deny the practice. He called the amount tiny, wrote “they did not cut us off, I cut them off,” and said Tesla has a long-term deal with Anthropic. Reports disagree on when the cutoff happened.</p>
+<p class="src"><a href="https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/">Forbes</a>, 30 Dec · <a href="https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation">The Next Web</a> · <a href="https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html">Yahoo Finance</a></p>
+</article>
+
+<article class="item">
+<span class="label">Money &amp; chips · reported 29–30 December</span>
+<h3>Broadcom is the lender behind Oracle’s credit line of up to $15.7 billion for OpenAI’s custom chips, The Information reports</h3>
+<p>Oracle and Broadcom filed matching terms with regulators: a credit line of up to $15.7 billion that Oracle can draw until March 2029 at a fixed 5.5%. Neither filing names the other side; Oracle’s calls the lender “a supplier”. The Information reports that the money is for OpenAI’s custom “Jalapeño” chips, which Broadcom helps build, and that Oracle could buy them and lease them to OpenAI. That contradicts an earlier Semafor report naming Nvidia as the lender. None of the companies has confirmed the link. Note the pattern: a chip supplier lending money so a customer can buy its chips for a third company.</p>
+<p class="src"><a href="https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html">CNBC</a>, 30 Dec · <a href="https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips">The Next Web</a> · <a href="https://www.unite.ai/oracle-reportedly-secures-up-to-15-7b-broadcom-loan-for-openai-chips/">Unite.AI</a></p>
+</article>
+
+<article class="item">
+<span class="label">Policy · first reading 28 December</span>
+<h3>China’s first comprehensive AI law gets its first reading; no vote is expected as the session closes today</h3>
+<p>The State Council, China’s cabinet, submitted a draft Artificial Intelligence Law to the National People’s Congress Standing Committee on 28 December. Reports describe six chapters and 81 articles, with oversight tiered by risk and special rules for key AI technologies. The session runs until today. Chinese laws usually pass after two or three readings, so expect committee revisions and a later vote. No date has been given, and the full text is not yet public.</p>
+<p class="src"><a href="https://scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law">SCMP</a>, 28 Dec · <a href="https://en.people.cn/n3/2026/1228/c90000-20533589.html">People’s Daily</a>, 28 Dec · <a href="https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/share_amp.html">CGTN</a>, 24 Dec</p>
+</article>
+</section>
+
+<section aria-labelledby="wal">
+<h2 class="sechead" id="wal">Worth a Look</h2>
+<div class="wal">
+<span class="label">Creative tools · released 30 December</span>
+<h3>Qwen-Image-3.5 is built for editing an image a hundred times without it drifting</h3>
+<p>Ask an image model for edit after edit and things you didn’t touch slowly drift. Alibaba’s Qwen team says its new hosted model keeps untouched areas consistent down to the pixel for more than 100 sequential edits. It also takes up to 10 reference images and can output transparent images; reported price is about $0.012 per 1K image. The 100-round figure is Alibaba’s own, and no one has tested it independently yet. No downloadable weights are mentioned. As an interaction idea, it treats an image like a document with undo history, not a new roll of the dice each time.</p>
+<p class="src"><a href="https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/">MarkTechPost</a>, 30 Dec · <a href="https://www.i-scoop.eu/qwen-image-3-5/">i-SCOOP</a> · <a href="https://datanorth.ai/news/qwen-image-3-5-100-edits">DataNorth</a></p>
+</div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">Governments are acting on AI discoveries they will not describe, and companies are fighting over AI outputs they treat as property.</p>
+<p><strong>Deserves attention:</strong> the NIST date. A 2027 cutoff for new P-256 signatures is a planning deadline that will reach certificate authorities, passkey providers and US government suppliers.</p>
+<p><strong>Overstated:</strong> headlines that say P-256 is “broken”. The agencies explicitly deny an immediate, widespread threat, and the only claim of a classical break is an outside expert’s inference. Likewise, the Grok story rests on unnamed sources, and its own reporting disagrees on dates.</p>
+<p><strong>Uncertain:</strong> whether the labs’ findings are ever published, and whether other governments follow NIST’s timeline. The US chip-export law takes effect tomorrow, 1 January.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Wednesday 30 December 2026, 07:00 CET to Thursday 31 December 2026, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Encryption list and NIST timeline: <a href="https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/">CyberScoop</a>; <a href="https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html">The Hacker News</a>; <a href="https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164">Gizmodo</a>; <a href="https://money.usnews.com/investing/news/articles/2026-12-30/after-weeks-of-speculation-nsa-identifies-vulnerable-cryptographic-algorithms">Reuters via US News</a>; <a href="https://postquantum.com/security-pqc/nist-deprecates-p256-ed25519/">PostQuantum.com</a>; <a href="https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027">The Next Web</a>; <a href="https://symbolic.software/blog/2026-12-31-usg-post-quantum-follow-up/">Symbolic Software</a>; <a href="https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures/">Quantum Computing Report</a>; <a href="https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers">VentureBeat</a></li>
+<li>SpaceX, Claude and Grok: <a href="https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/">Forbes</a>; <a href="https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation">The Next Web</a>; <a href="https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html">Yahoo Finance</a>; <a href="https://seekingalpha.com/news/4687601-anthropic-cuts-off-spacex-tesla-access-to-ai-models-over-alleged-misuse-report">Seeking Alpha</a></li>
+<li>Oracle and Broadcom: <a href="https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html">CNBC</a>; <a href="https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips">The Next Web</a>; <a href="https://www.unite.ai/oracle-reportedly-secures-up-to-15-7b-broadcom-loan-for-openai-chips/">Unite.AI</a>; <a href="https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html">Yahoo Finance</a></li>
+<li>China draft AI law: <a href="https://scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law">SCMP</a>; <a href="https://en.people.cn/n3/2026/1228/c90000-20533589.html">People’s Daily</a>; <a href="https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/share_amp.html">CGTN</a>; <a href="https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm">Tech Times</a></li>
+<li>Qwen-Image-3.5: <a href="https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/">MarkTechPost</a>; <a href="https://www.i-scoop.eu/qwen-image-3-5/">i-SCOOP</a>; <a href="https://datanorth.ai/news/qwen-image-3-5-100-edits">DataNorth</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>Timing: the China draft law (28 December) and The Information’s Oracle report (29 December) fall just before today’s window. Both are included as catch-up: China’s session ends today, and yesterday’s edition left out an unconfirmed “$16 billion” version of the Oracle story that matching filings now support.</li>
+<li>Conflicting dates: one outlet (Quantum Computing Report) gives broader deprecation dates of 2028 and 2032 for quantum-vulnerable algorithms in general, and sources differ on whether NIST has formally written the 2027 cutoff into a numbered publication yet. The lead uses the 2027 date reported consistently by several outlets for P-256 and Ed25519.</li>
+<li>Left out: the Halo2Shell exploit against HaloPSA (27–28 December, not AI-specific, exploitation disputed); Google’s cryptanalysis safeguards for Gemini (27 December); Anthropic’s weeks-old claim about porting to AMD chips; aggregator lists of agent CVEs we could not check against official advisories; and single-source aggregator lines about Anthropic blocking break-in attempts, Samsung’s internal agent and an Indian government AI advisory.</li>
+<li>Our research environment could not open source pages directly today, including the joint statement on nist.gov. Facts come from search-indexed coverage cross-checked across several outlets.</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-30/">Wednesday 30 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>

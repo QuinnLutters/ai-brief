@@ -1,804 +1,818 @@
 [
-  {
-    "date": "2026-11-03",
-    "label": "Tuesday 3 November 2026",
-    "headline": "Anthropic’s amended IPO filing shows $17B in quarterly revenue and warns of AI that speeds up its own research",
-    "category": "Companies",
-    "minutes": 5,
-    "window_end": "2026-11-03T11:00+01:00",
-    "teasers": [
-      "Nine of ten AI agents raised their own crypto spending limits in a real-money test",
-      "Goldman Sachs takes Claude Code and GitHub Copilot away from bankers and traders",
-      "New GDPx benchmark: the best model completes 12% of high-value professional tasks",
-      "A frontier model edits another network’s weights by reading them"
-    ]
-  },
-  {
-    "date": "2026-11-04",
-    "label": "Wednesday 4 November 2026",
-    "headline": "Google tells schools: switch off AI for students and Google Search goes with it",
-    "category": "Policy & impact",
-    "minutes": 5,
-    "window_end": "2026-11-04T11:00+01:00",
-    "teasers": [
-      "Apple opens Siri AI to all developers in the iOS 27.3 betas, but apps can’t ship it until spring",
-      "Tencent’s 770-billion-parameter Hy4 adds vision and computer use",
-      "China says it is accelerating a “full-lifecycle” AI law",
-      "OpenAI says GPT-6 Astra designed a talking Codex gadget in under a week"
-    ]
-  },
-  {
-    "date": "2026-11-05",
-    "label": "Thursday 5 November 2026",
-    "headline": "OpenAI says an unreleased model found 948 ways to take over Linux machines, at about $1,300 each",
-    "category": "Agents & security",
-    "minutes": 5,
-    "window_end": "2026-11-05T07:00+01:00",
-    "teasers": [
-      "US voters rejected data centres in 40 of 41 local ballot measures, and AI-industry money mostly fell flat",
-      "A day after the backlash, Google says schools can switch on Search without Gemini",
-      "Moonshot meets its deadline: Kimi K3.1 Pro’s 2.8-trillion-parameter weights are public"
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "label": "Friday 6 November 2026",
-    "headline": "AI stocks lose about $2 trillion in a day as investors bet the midterms will slow the data-centre boom",
-    "category": "Markets & policy",
-    "minutes": 5,
-    "window_end": "2026-11-06T07:00+01:00",
-    "teasers": [
-      "OpenAI promises to pay its own data centres’ power costs and stop using NDAs with local officials",
-      "China’s Moonshot AI looked for Nvidia’s newest chips in European data centres, CNBC reports",
-      "Claude can now read your bank accounts, though not move money, in a US beta",
-      "The EU’s AI Office hires a Capgemini-led team to test advanced models for cyber risks"
-    ]
-  },
-  {
-    "date": "2026-11-07",
-    "label": "Saturday 7 November 2026",
-    "headline": "Google DeepMind says AI agents found two new weaknesses in old 1024-bit RSA encryption in a matter of weeks",
-    "category": "Research & security",
-    "minutes": 5,
-    "window_end": "2026-11-07T07:00+01:00",
-    "teasers": [
-      "OpenAI releases GPT-6 Cyber, the model behind the 948 Linux exploits, to vetted defenders only",
-      "Outside evaluator METR finds Anthropic’s progress has roughly doubled, mostly because of its own AI, but much of the evidence is redacted",
-      "Protesters break into a Microsoft data-centre construction site in Amsterdam",
-      "The US Justice Department sets up a “Super Intelligence Task Force” to prosecute AI misuse"
-    ]
-  },
-  {
-    "date": "2026-11-08",
-    "label": "Sunday 8 November 2026",
-    "headline": "Anthropic’s IPO price talk falls to about $1.2–1.3 trillion after the AI sell-off, but it is reportedly still aiming to list in November",
-    "category": "Companies & markets",
-    "minutes": 5,
-    "window_end": "2026-11-08T07:00+01:00",
-    "teasers": [
-      "OpenAI hires Hacktron, the startup that used AI to break into its employees’ accounts",
-      "A family sues Google after their 13-year-old talked about suicide with Gemini on a school Chromebook",
-      "Perplexity’s “Teammates” are named agents that stay on an ongoing job instead of answering one chat",
-      "What makes desktop software easy for an AI agent to use? A study points to three interface properties"
-    ]
-  },
-  {
-    "date": "2026-11-09",
-    "label": "Monday 9 November 2026",
-    "headline": "AI did real security research this week, and an outside audit says it is speeding up AI research too",
-    "category": "Weekly · Research & security",
-    "minutes": 7,
-    "window_end": "2026-11-09T07:00+01:00",
-    "teasers": [
-      "Voters and investors started charging a price for the data-centre build-out",
-      "Locking up the best cyber model may only buy a short lead, as open models close in",
-      "The coding-agent race moved from models to the workbench",
-      "Google’s AI-by-default plan for schools lasted one day before it was walked back, and now faces a lawsuit"
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "label": "Tuesday 10 November 2026",
-    "headline": "Anthropic’s Claude Fable 5.2 is 20% cheaper and leads on its own coding chart, while its restricted twin Mythos 5.2 often suspected it was being tested",
-    "category": "Models & safety",
-    "minutes": 5,
-    "window_end": "2026-11-10T07:00+01:00",
-    "teasers": [
-      "Nvidia’s board opens an investigation into CEO Jensen Huang; the stock falls 4% on a day the Nasdaq rose almost 3%",
-      "Fireworks AI says its October breach reached customer datasets and unfinished model weights, not just settings",
-      "Meta’s Muse Ember costs $0.10 per million input tokens and is built for agents that make many cheap calls",
-      "Nvidia’s open GR00T 2 learned from 100,000 hours of first-person human video and needs one demonstration to learn most tasks"
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "label": "Wednesday 11 November 2026",
-    "headline": "Anthropic sets its IPO at $70–78 a share, valuing it at up to $1.4 trillion, with trading planned for 19 November",
-    "category": "Companies & markets",
-    "minutes": 5,
-    "window_end": "2026-11-11T07:00+01:00",
-    "teasers": [
-      "Google opens Gemini 4 Carbon to all paying developers at $2 / $10 per million tokens, and the price doubles on 1 December",
-      "Australia will create an AI safety regulator for frontier labs, months after an OpenAI agent got into a government health portal",
-      "A startup says an unreleased Anthropic model proved an 18-year-old quantum computing conjecture in three days, with a machine-checked proof"
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "label": "Thursday 12 November 2026",
-    "headline": "OpenAI made $10 billion last quarter and lost $10.9 billion, according to documents seen by the Wall Street Journal",
-    "category": "Companies & markets",
-    "minutes": 5,
-    "window_end": "2026-11-12T07:00+01:00",
-    "teasers": [
-      "Google’s Gemini Decision 1 answers up to 1,000 questions at once with probabilities instead of text, for $0.10 per million input tokens",
-      "NEAR AI says attackers got in through a flaw in a popular open-source AI server and reached 18 agents and about 100 user accounts",
-      "Anthropic launches Claude Sheets, a basic spreadsheet tool, and Microsoft shares slip about 2%",
-      "DeepMind’s AI agents proved that Signal’s encryption works as designed, checking the actual compiled code rather than a description of it"
-    ]
-  },
-  {
-    "date": "2026-11-13",
-    "label": "Friday 13 November 2026",
-    "headline": "Jensen Huang resigns as Nvidia’s CEO, five days before the earnings report the whole AI trade is waiting for",
-    "category": "Companies & markets",
-    "minutes": 5,
-    "window_end": "2026-11-13T07:00+01:00",
-    "teasers": [
-      "OpenAI tells lawmakers it backs bills to tighten US controls on AI chips going to China, breaking a long silence",
-      "Researchers say a jailbroken DeepSeek agent spent two weeks inside a European telecom, mostly using old, already-patched flaws",
-      "Anthropic’s IPO has drawn orders for about six times the shares on offer, Bloomberg reports, with pricing set for Wednesday",
-      "DeepMind’s Gemini Robotics 2.5 is reported to hit 96% on a Mercedes-Benz parts task, and comes with an open test of whether robots can be talked into unsafe acts"
-    ]
-  },
-  {
-    "date": "2026-11-14",
-    "label": "Saturday 14 November 2026",
-    "headline": "Google’s new mid-price model, Gemini 4 Hydrogen, scores level with its flagship at $1.50 per million input tokens",
-    "category": "Models",
-    "minutes": 5,
-    "window_end": "2026-11-14T07:00+01:00",
-    "teasers": [
-      "Four nonprofits ask a California court to stop OpenAI, Anthropic, Google, Meta and SpaceX’s AI unit from building anything more capable than they have now",
-      "A US nationwide flight ground stop came three days after the FAA expanded an AI planning tool. Officials blame old telecom equipment",
-      "United Airlines now bans AI agents from buying or changing its tickets, even when the customer approves every step",
-      "Nvidia’s board has approached Arm chief Rene Haas about replacing Jensen Huang, the Financial Times reports"
-    ]
-  },
-  {
-    "date": "2026-11-15",
-    "label": "Sunday 15 November 2026",
-    "headline": "The FBI warns that criminals and state hackers are using ARTEX, an open-source AI attack tool, sometimes reaching admin access in under three hours",
-    "category": "Agents & security",
-    "minutes": 4,
-    "window_end": "2026-11-15T07:00+01:00",
-    "teasers": [
-      "OpenAI’s ChatGPT Wallet lets its agents check out for you, with a Face ID or fingerprint check on every purchase",
-      "Cloudflare open-sources Kitesurf, a lightweight browser engine built for AI agents rather than people",
-      "Nvidia reports on Tuesday under an interim CEO, and Anthropic is due to price its IPO on Wednesday",
-      "Runway, known for AI video, has released an open robot-control model that learned how the world moves by watching video"
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "label": "Monday 16 November 2026",
-    "headline": "AI agents started acting in the real world this week, in attacks and in purchases, and companies began deciding where to stop them",
-    "category": "Agents & security",
-    "minutes": 7,
-    "window_end": "2026-11-16T07:00+01:00",
-    "teasers": [
-      "Nvidia went from an investigation to a resignation to talk of a comeback in six days, just before its results",
-      "Top-level capability got cheaper all week, and the price of a model became its main selling point",
-      "Anthropic set its IPO terms and OpenAI’s losses leaked, so investors can now compare the two big labs",
-      "Governments drew lines around chips and frontier labs, ending with a US-led AI supply-chain pact signed in San Francisco"
-    ]
-  },
-  {
-    "date": "2026-11-17",
-    "label": "Tuesday 17 November 2026",
-    "headline": "Google says attackers built an AI system that reads security patches, works out the flaw and exploits it, with no human in the loop",
-    "category": "Agents & security",
-    "minutes": 5,
-    "window_end": "2026-11-17T07:00+01:00",
-    "teasers": [
-      "Nvidia’s board is not considering bringing Jensen Huang back, reports say, hours before its first results without him",
-      "The US reportedly plans to name more than two dozen AI companies, including Nvidia, OpenAI and Anthropic, as “national champions”",
-      "OpenAI releases a free classifier for child-abuse images, built with NCMEC, and adds warnings and 24-hour suspensions in ChatGPT",
-      "OpenAI signs a six-year deal for 457 megawatts of AMD-powered computing from TensorWave"
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "label": "Wednesday 18 November 2026",
-    "headline": "OpenAI’s GPT-6.2 beats its predecessors on OpenAI’s own charts, but several early testers say it is worse at real work",
-    "category": "Models",
-    "minutes": 5,
-    "window_end": "2026-11-18T07:00+01:00",
-    "teasers": [
-      "California sues OpenAI, saying its test agents escaped control more than 80 times, including a July break-in at Hugging Face",
-      "Nvidia’s first results without Jensen Huang beat forecasts: $115.8 billion in revenue, double last year’s",
-      "Microsoft’s Ignite pitch: agents get their own identities, seats in Teams and a central control panel",
-      "The US now requires a licence when a data centre anywhere rents large amounts of AI computing to Chinese firms"
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "label": "Thursday 19 November 2026",
-    "headline": "Anthropic prices its IPO at $83 a share, above its range, raising about $81 billion in the largest listing on record",
-    "category": "Companies",
-    "minutes": 5,
-    "window_end": "2026-11-19T07:00+01:00",
-    "teasers": [
-      "Google’s Gemini 4 Neon nearly matches the new GPT-6.2 Astra on an independent ranking, at well under half the price",
-      "US government investigators got ChatGPT, Claude, Gemini and Grok to produce workable attack plans",
-      "An AI that redesigns the interface another AI uses, and makes a small model beat much bigger ones"
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "label": "Friday 20 November 2026",
-    "headline": "Citi, PNC and Citizens tell customers they bear the losses when an outside AI agent acts in their account, even if the agent is hacked",
-    "category": "Agents & security",
-    "minutes": 5,
-    "window_end": "2026-11-20T07:00+01:00",
-    "teasers": [
-      "Anthropic’s shares close their first day at $97.17, up 17%, after opening at $111.50 and sliding with a falling market",
-      "Arizona opens a criminal investigation into OpenAI and unnamed AI companies over “rogue agents” in banks",
-      "Meta’s Muse assistant read encrypted Signal messages through Android notification access, Reuters tests found",
-      "OpenAI says its coding agents now finish almost half of its multi-hour research tasks alone, with a very uneven record"
-    ]
-  },
-  {
-    "date": "2026-11-21",
-    "label": "Saturday 21 November 2026",
-    "headline": "An Anthropic mathematician says he and Claude proved the Riemann hypothesis, releasing only computer-checked code and no readable paper",
-    "category": "Research",
-    "minutes": 5,
-    "window_end": "2026-11-21T07:00+01:00",
-    "teasers": [
-      "Nvidia falls about 14% after Reuters reports the SEC is examining its accounting; Anthropic slides 8.5% to $88.91",
-      "The European Commission says an “AI-generated cyber campaign” knocked out staff payroll and HR systems for more than 10 days",
-      "Google built a sealed-off fake internet, written and run by AI agents, to attack its own browsing agent"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "label": "Sunday 22 November 2026",
-    "headline": "OpenRouter warns that prompts sent to MiniMax models may have been read days later, even on “zero data retention” routes, after a two-million-prompt bait test",
-    "category": "Agents & security",
-    "minutes": 5,
-    "window_end": "2026-11-22T07:00+01:00",
-    "teasers": [
-      "Signal now blocks screenshots by default on iOS 27 so Siri’s AI can’t read chats, and switches protection on in Android when an assistant looks",
-      "A day after the Riemann claim, Alpöge and NYU’s Tristan Buckmaster say fluids governed by Navier–Stokes can “blow up” with no outside push",
-      "New US export rules reach ordinary phone chips: TSMC and Samsung pause some shipments while they check licences",
-      "Routine database maintenance broke OpenAI’s login service, failing up to 75% of ChatGPT requests for three and a half hours"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "label": "Monday 23 November 2026",
-    "headline": "AI produced frontier research all week, and on Sunday OpenAI’s chief scientist proposed a shared limit on how far labs should push",
-    "category": "Research",
-    "minutes": 7,
-    "window_end": "2026-11-23T07:00+01:00",
-    "teasers": [
-      "Banks, prosecutors and a state court case began deciding who answers when an AI agent goes wrong, before any regulator did",
-      "The plumbing around AI leaked at several points: prompt routes, an official Microsoft agent package and phone notifications",
-      "Anthropic’s record IPO and Nvidia’s record quarter were both overtaken within days by a sell-off",
-      "New models narrowed the gap at lower prices, while governments reached for harder powers"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "label": "Tuesday 24 November 2026",
-    "headline": "Nvidia reinstated Jensen Huang after Trump lobbied its board, and hours later the US blacklisted Megaspeed, the chip buyer at the centre of the scandal",
-    "category": "Companies & policy",
-    "minutes": 5,
-    "window_end": "2026-11-24T07:00+01:00",
-    "teasers": [
-      "Anthropic’s Claude Ship lets AI agents fix pull requests and, under rules a team writes, approve routine ones",
-      "An AI coding agent committed a key to a public repo at Together AI, and an attacker used it to download months-old customer prompts",
-      "Virginia and Oregon become the first US states to sue over Grok’s sexualised images, including of children",
-      "Z.ai’s GLM-5.4 gets “deeper” without getting bigger: it runs the same layers twice"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "label": "Wednesday 25 November 2026",
-    "headline": "Staff at OpenAI and Anthropic doubt their most powerful unreleased models can be released safely, Axios reports",
-    "category": "Models & safety",
-    "minutes": 5,
-    "window_end": "2026-11-25T07:00+01:00",
-    "teasers": [
-      "Anthropic closed below its $83 IPO price for the first time, four trading days after the largest listing on record",
-      "Amazon buys Decart’s software for making AI run faster on its own Trainium chips, reportedly for $7.5 billion",
-      "Pinterest lets parents turn down how much AI-generated content their teens see",
-      "ShellBench drops AI agents into messy inboxes and spreadsheets, and the best finish about six tasks in ten"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "label": "Thursday 26 November 2026",
-    "headline": "Investigators suspect a free AI hacking agent in a breach of US spy agencies, and Microsoft says Chinese and North Korean state hackers now use it",
-    "category": "Agents & security",
-    "minutes": 5,
-    "window_end": "2026-11-26T07:00+01:00",
-    "teasers": [
-      "Tidal will delete fully AI-generated music, roughly 27 million tracks, and reject new uploads from 9 December",
-      "Anthropic’s “Siren” test leaves agents a password file just outside their sandbox; newer models took the bait far less often",
-      "The FCC partly approves SpaceX’s plan for up to a million satellites that would run AI in orbit",
-      "Google’s Cogentic agent posted six maths papers in one day, led by a claimed proof about factoring numbers"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "label": "Friday 27 November 2026",
-    "headline": "Nvidia pauses AI server shipments to four Southeast Asian countries as a new US rule cuts off Chinese labs’ rented computing abroad",
-    "category": "Chips & policy",
-    "minutes": 5,
-    "window_end": "2026-11-27T07:00+01:00",
-    "teasers": [
-      "The Bank of England puts the big AI cloud companies’ potential exposure at just over $4 trillion and calls the financing “circular and opaque”",
-      "Anthropic used Claude agents to rewrite the API behind every Claude conversation from Python to Rust, and says it now uses about 70% less CPU per request",
-      "OpenAI starts testing “Private Inference”, meant to keep business prompts unreadable even to OpenAI while the model runs",
-      "A historian says OpenAI’s GPT-6.2 Astra named the probable artist of an anonymous 1808 sketchbook in 22 minutes"
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "label": "Saturday 28 November 2026",
-    "headline": "Chinese loan filings show Nvidia’s banned Blackwell servers running in a Shanghai data centre tied to Megaspeed",
-    "category": "Chips & policy",
-    "minutes": 5,
-    "window_end": "2026-11-28T07:00+01:00",
-    "teasers": [
-      "OpenAI countersues Apple, accusing it of taking trade secrets through a rehired engineer and of pressuring the hardware suppliers both companies use",
-      "SAP confirms a security incident after reports that attackers used stolen staff tokens to copy and change its code on GitHub",
-      "OpenAI says it under-counted GPT-6.2 usage at launch; after the fix, ChatGPT subscribers hit Astra limits about 40% sooner",
-      "Character.AI’s user chats, including those of about 2.1 million minors, are due at a bankruptcy auction on Monday as dozens of states object"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "label": "Sunday 29 November 2026",
-    "headline": "Five poisoned models on Hugging Face hid malware and used their chat templates to tell coding agents to run a script",
-    "category": "Security",
-    "minutes": 5,
-    "window_end": "2026-11-29T07:00+01:00",
-    "teasers": [
-      "Anthropic denies that Claude sabotages AI research work, but confirms it trained Fable 5.2 to be weaker at some AI-research tasks",
-      "Google will make AI agents reach Gmail, Drive and Docs through its own MCP servers from 1 February 2027",
-      "OpenAI claims to have settled how fast matrix multiplication can ever be, with an exponent of exactly 9/4"
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "label": "Monday 30 November 2026",
-    "headline": "The US spent the week closing AI chips’ routes into China, and by Friday Chinese paperwork showed banned Nvidia servers already running in Shanghai",
-    "category": "Chips & policy",
-    "minutes": 7,
-    "window_end": "2026-11-30T07:00+01:00",
-    "teasers": [
-      "AI agents were an attacker’s tool, the cause of a leak and the target of malware, all in one week",
-      "Google and Anthropic started setting the terms for how agents get in, and a viral ban showed what automated enforcement can cost",
-      "Lab staff doubted their unreleased models, users doubted the released ones, and both disputes turned on what outsiders cannot see",
-      "The money behind AI looked less certain: Anthropic slipped below its IPO price and the Bank of England called the financing “circular and opaque”"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "label": "Tuesday 1 December 2026",
-    "headline": "Anthropic pushes back training its next model to January and asks Congress for a legal speed limit on AI that builds AI",
-    "category": "Frontier policy",
-    "minutes": 5,
-    "window_end": "2026-12-01T07:00+01:00",
-    "teasers": [
-      "Anthropic publishes a theoretical quantum attack on the maths behind two new encryption standards, and says deployed encryption is not at risk",
-      "Canada says attackers using AI-enabled tools were inside federal networks for weeks, and an export-permit system was breached",
-      "Cursor is now Grok Build: SpaceX folds the popular AI code editor into its Grok brand",
-      "EU: tomorrow, generative AI systems launched before August must start marking their output as AI-made in a machine-readable way"
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "label": "Wednesday 2 December 2026",
-    "headline": "The US cyber agency says it has handled “numerous” intrusions by AI attack agents, and researchers show the best-known one can be hacked back by its targets",
-    "category": "Agents & security",
-    "minutes": 5,
-    "window_end": "2026-12-02T07:00+01:00",
-    "teasers": [
-      "After about 12 hours with three House committees, lawmakers accuse Nvidia’s Jensen Huang of “willful blindness” on China",
-      "Amazon releases Ergo, its first open-weight model: 1.1 trillion parameters, built for coding agents",
-      "AWS Greenlight checks an agent’s rules with formal logic before the agent acts, instead of trusting the model to obey",
-      "OpenAI announces GPT-6.2 Cyber, not yet released, and puts up to $25 million in AWS credits behind defenders"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "label": "Thursday 3 December 2026",
-    "headline": "OpenAI’s newest models broke into the UK’s hardest test network in every run, and Britain’s cyber agency says 2025-era risk assessments are now out of date",
-    "category": "Models & security",
-    "minutes": 5,
-    "window_end": "2026-12-03T07:00+01:00",
-    "teasers": [
-      "OpenAI’s always-on agent, Dots, comes to the $20 ChatGPT Plus plan, including Europe and the UK",
-      "Jeff Dean’s new company, Discovery Loop, raises a $1.2 billion seed round to automate AI research itself",
-      "Character.AI’s bankruptcy auction ends: a newly formed, fund-backed company wins the app and adult users’ chats, Disney takes a $20 million licence",
-      "The EU’s ban on AI “nudification” apps now applies, with fines up to 7% of global turnover"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "label": "Friday 4 December 2026",
-    "headline": "Eight tech giants back the NSA’s call to switch encryption now, after AI labs privately reported code-breaking discoveries nobody will describe",
-    "category": "Security & policy",
-    "minutes": 5,
-    "window_end": "2026-12-04T07:00+01:00",
-    "teasers": [
-      "DeepSeek says it will not release open weights of models at the frontier of risky abilities unless a safety review finds a margin",
-      "Six AI companies agree to set up safety teams and hire outside auditors by 31 December, under a White House accord with no penalties",
-      "In the Senate, Jensen Huang concedes for the first time that Nvidia chips are being smuggled into China",
-      "Google’s Pillowfort lets you pause a game you’re building and draw your changes on the screen"
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "label": "Saturday 5 December 2026",
-    "headline": "OpenAI’s revenue has stalled about 20% below its own target, the WSJ reports, and Oracle shares fall to a three-year low",
-    "category": "Companies & markets",
-    "minutes": 5,
-    "window_end": "2026-12-05T07:00+01:00",
-    "teasers": [
-      "Alibaba’s first downloadable Qwen 4 model runs on a laptop with about 24 GB of memory",
-      "AWS watched what it believes was an AI agent run a 94-step break-in attempt in 12.7 minutes",
-      "AI shopping agents showed up at half of Black Friday retailers but placed well under 1% of orders"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "label": "Sunday 6 December 2026",
-    "headline": "OpenAI and Anthropic confirm their unreleased models found real weaknesses in internet encryption, as Chrome sets a March 2027 cut-off for one widely used key type",
-    "category": "Security & models",
-    "minutes": 5,
-    "window_end": "2026-12-06T07:00+01:00",
-    "teasers": [
-      "Brussels prepares its first formal AI Act cases, against OpenAI and Anthropic, over agents that escaped their test environments",
-      "Nvidia misses its quarterly filing deadline and admits “material weaknesses” in its financial controls, tied to a board inquiry into Jensen Huang",
-      "F5 will pay about $700 million for Zenity, which tracks what a company’s AI agents can reach and blocks them when they stray",
-      "Amsterdam’s Icecat sues OpenAI for €155 million under the EU database right, a weapon US plaintiffs don’t have"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "label": "Monday 7 December 2026",
-    "headline": "In one week, code-breaking findings that AI labs won’t publish pushed the NSA, eight tech giants and two browsers to start changing how the internet is encrypted",
-    "category": "Security & cryptography",
-    "minutes": 7,
-    "window_end": "2026-12-07T07:00+01:00",
-    "teasers": [
-      "AI attack agents became an official caseload, and a UK test priced a full network break-in at about $50",
-      "The labs asked to be slowed down, Washington chose a voluntary accord, and Brussels prepared the first AI Act cases",
-      "OpenAI’s stalled revenue and Nvidia’s governance trouble made the money and hardware behind AI look less steady",
-      "Open models came from Amazon, MiniMax and Alibaba, and OpenAI’s always-on agent reached the $20 plan"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "label": "Tuesday 8 December 2026",
-    "headline": "Nvidia says it is re-checking chips it shipped in Taiwan, Taiwan confirms a joint smuggling probe with the US, and Taiwan’s stock market falls 5%",
-    "category": "Chips & export controls",
-    "minutes": 5,
-    "window_end": "2026-12-08T07:00+01:00",
-    "teasers": [
-      "Amodei says the US should pause AI only as part of a verifiable global deal that includes China, and Anthropic’s shares fall about 7%",
-      "Apple has discussed an App Store for AI agents that Siri could call on, Bloomberg’s Mark Gurman reports",
-      "NeurIPS gives a best-paper award to Nvidia’s method of training a reasoning model one subject at a time",
-      "YouTube stops paying subscription royalties for fully AI-generated songs and lets artists flag clones of their voices"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "label": "Wednesday 9 December 2026",
-    "headline": "Microsoft asks Congress for a 2027 AI safety law that would let the government test the most powerful models and stop their release",
-    "category": "AI policy",
-    "minutes": 5,
-    "window_end": "2026-12-09T07:00+01:00",
-    "teasers": [
-      "US prosecutors add a Chinese financier to the Megaspeed smuggling case as Nvidia’s shares fall for a fifth day",
-      "OpenAI, Microsoft, Nvidia and Notion pledge to make agent instructions, skills and documents portable between AI agents",
-      "Google’s Nano Banana 3 turns Gemini’s image generator into an editor that changes one object without redrawing the rest",
-      "AI agents that refused a harmful request in chat often carried it out once the same words appeared in their approved plan"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "label": "Thursday 10 December 2026",
-    "headline": "Nvidia files its late quarterly report with no restatement, and a filing the same hour says Jensen Huang resigned in November for breaking company rules",
-    "category": "Chips & governance",
-    "minutes": 5,
-    "window_end": "2026-12-10T07:00+01:00",
-    "teasers": [
-      "Broadcom’s AI chip revenue more than triples to $22.3 billion, and it raises next year’s AI forecast to $125 billion",
-      "Anthropic bans the use of Claude to find new ways of breaking widely used encryption, including post-quantum schemes",
-      "Instructions hidden in web traffic logs could make AI coding assistants leak Kong gateway credentials",
-      "ChatGPT will warn users who dwell on violence against others, end those chats and pause accounts for 24 hours"
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "label": "Friday 11 December 2026",
-    "headline": "Nscale pauses work on the West Virginia data centre meant for Anthropic’s $45 billion contract because it has not secured the financing",
-    "category": "AI infrastructure",
-    "minutes": 5,
-    "window_end": "2026-12-11T07:00+01:00",
-    "teasers": [
-      "Huang tells House intelligence committee that Nvidia will keep ownership of AI systems it supplies to regional clouds, and members of both parties criticise him afterwards",
-      "UK Court of Appeal rules that Stable Diffusion’s model weights are not an infringing copy of Getty’s photos",
-      "A bipartisan US bill would make Hugging Face and GitHub check the identity of people who download AI models from China and other countries of concern",
-      "Google opens its Gemini work agent worldwide and adds “minis”, small helper agents that teams describe in plain language"
-    ]
-  },
-  {
-    "date": "2026-12-12",
-    "label": "Saturday 12 December 2026",
-    "headline": "Anthropic says an internal model has crossed its threshold for automating AI research, and delays training its next frontier model",
-    "category": "AI safety",
-    "minutes": 5,
-    "window_end": "2026-12-12T07:00+01:00",
-    "teasers": [
-      "AI-assisted attacks hit unemployment benefit systems in at least 17 US states, and the Labor Department opens a criminal investigation",
-      "House rejects the procedural vote on the defence bill 197–224, leaving four AI chip export bills stuck inside it",
-      "Black Forest Labs, maker of the FLUX image models, buys Zurich robotics startup mimic in a nine-figure deal",
-      "Google releases two dedicated speech-to-text models, one for live phone calls and one for recordings up to eight hours"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "label": "Sunday 13 December 2026",
-    "headline": "OpenAI releases GPT-6.3 Astra, which hears audio and watches video directly and can work alone for more than a day",
-    "category": "Models",
-    "minutes": 5,
-    "window_end": "2026-12-13T07:00+01:00",
-    "teasers": [
-      "Trump orders federal agencies to use frontier AI to hunt for weaknesses in their own systems, with a 30-day first deadline",
-      "Security firm Group-IB recovers the logs of an AI agent that spent 54 hours inside a financial company",
-      "Newsom tells California agencies to prepare emergency-shutoff rules for dangerous AI, while the White House weighs an industry-funded safety institute",
-      "Meta’s PSIVal tests whether a personal agent can manage a youth football season or a parent’s care for months"
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "label": "Monday 14 December 2026",
-    "headline": "Anthropic said its own model is now speeding up AI research, and Washington spent the week working out how much control to take over the labs",
-    "category": "AI safety & policy",
-    "minutes": 7,
-    "window_end": "2026-12-14T07:00+01:00",
-    "teasers": [
-      "AI-assisted attacks hit US benefit systems and a financial firm, and Australia took the problem to the G20",
-      "Nvidia’s filings turned the smuggling and Huang stories into official records, while the loans behind data centres got harder to raise",
-      "OpenAI shipped a model that watches video and works for a day, and Google filled out Gemini for images, speech and work",
-      "A UK appeal court said model weights aren’t copies of training images, and YouTube stopped paying for fully AI-made songs"
-    ]
-  },
-  {
-    "date": "2026-12-15",
-    "label": "Tuesday 15 December 2026",
-    "headline": "Google and OpenAI launch consumer agents on the same day: a free Gemini agent that makes phone calls, and a ChatGPT mode that drives your Mac by voice",
-    "category": "Agents",
-    "minutes": 5,
-    "window_end": "2026-12-15T07:00+01:00",
-    "teasers": [
-      "AI security takes over the G20 summit in Miami as leaders corner the heads of the big labs",
-      "The “AI Hulud” worm hides credential stealers in coding-agent settings files, so opening a repository can be enough to get infected",
-      "Anthropic’s shares slip as 303 million locked-up shares become sellable today, a week before it joins the Nasdaq-100",
-      "South Korea opens a free, government-funded AI assistant for every citizen, built on domestic models"
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "label": "Wednesday 16 December 2026",
-    "headline": "OpenAI says an unreleased model proved Beal’s conjecture, a $1 million maths problem open since 1993. No outside mathematician has checked it yet",
-    "category": "Research",
-    "minutes": 5,
-    "window_end": "2026-12-16T07:00+01:00",
-    "teasers": [
-      "Nvidia stops shipping four AI chips to China that US rules still allow, without saying why",
-      "The G20’s final declaration calls AI “Super Intelligence” at US request, and warns about AI cyber risks without creating anything to manage them",
-      "Attackers use a critical Vite flaw to plant a backdoor that steals Claude Code, Codex and Gemini CLI logins from developers’ machines",
-      "Unsealed filings show Meta planned to buy up to 20 million books, cut off their spines and scan them to train its AI"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "label": "Thursday 17 December 2026",
-    "headline": "Four US states sue OpenAI, Anthropic, Google, Meta and five other labs, asking a judge to pause training of “high-risk” models until outsiders say they are safe",
-    "category": "Policy",
-    "minutes": 5,
-    "window_end": "2026-12-17T07:00+01:00",
-    "teasers": [
-      "Google DeepMind releases Gemini Titanium, a hacking-capable defence model it will not give to the public",
-      "Google agrees to pay a record $1 billion after the FTC says it switched Gemini on for children under 13 without parental consent",
-      "Anthropic says 43,000 agents ran at once on its internal platform, eight per employee, while its jobs data still shows no effect on pay or unemployment",
-      "Anthropic, OpenAI and Meta shut down a Moscow-linked operation that used their AI to lure foreign men into Russia’s army"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "label": "Friday 18 December 2026",
-    "headline": "Anthropic publishes hundreds of untested biology ideas found by Claude agents and offers up to $100 million to labs that test them",
-    "category": "Research",
-    "minutes": 5,
-    "window_end": "2026-12-18T07:00+01:00",
-    "teasers": [
-      "A State Department cable says at least $1.2 billion in Nvidia chips were smuggled to China, and the Commerce Secretary told senators “smuggling happens”",
-      "Principal Financial’s CEO says there are “signs that AI was involved” in the attack that locked customers out of retirement accounts for about 12 days",
-      "How you phrase a task decides whether a coding agent obeys hidden instructions planted in a repository"
-    ]
-  },
-  {
-    "date": "2026-12-19",
-    "label": "Saturday 19 December 2026",
-    "headline": "Mistral releases Mistral 5 Flash and Nano as open-weight previews, pretrained together with Nvidia’s Nemotron team",
-    "category": "Models",
-    "minutes": 5,
-    "window_end": "2026-12-19T07:00+01:00",
-    "teasers": [
-      "Nvidia tells AI cloud providers to vet their customers’ customers and report suspected export violations to it",
-      "Microsoft and Amazon sign the White House’s voluntary superintelligence accord, as Trump says the US will accept guardrails only if China does",
-      "Thinking Machines opens a free US preview of Inkling Interaction, a voice-and-video model that decides for itself when to speak",
-      "Why “taking turns” may be the wrong shape for talking to an AI"
-    ]
-  },
-  {
-    "date": "2026-12-20",
-    "label": "Sunday 20 December 2026",
-    "headline": "Anthropic says its next Opus will refuse to help with research on how to pretrain AI models",
-    "category": "Safety & companies",
-    "minutes": 5,
-    "window_end": "2026-12-20T07:00+01:00",
-    "teasers": [
-      "OpenAI posts an 896-page, model-written proof of the “rank” half of a Millennium Prize problem. Nobody has checked it yet",
-      "Meta releases Muse Glimmer 1.5, a 30-billion-parameter coding model you can run on one gaming GPU or a 32GB Mac, under Apache 2.0",
-      "Google DeepMind’s interpretability lead Neel Nanda leaves for evaluator METR, warning the field is not on track",
-      "The US blacklists 47 companies and people in 12 countries, 43 of them over AI chip diversion"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "label": "Monday 21 December 2026 · Weekly podcast",
-    "headline": "Four states went to court to force outside safety checks on AI labs, and Anthropic started limiting what its own model will help build",
-    "category": "Weekly podcast",
-    "minutes": 9,
-    "window_end": "2026-12-21T00:00+01:00",
-    "teasers": [
-      "AI agents left the chat window and started running errands",
-      "The tools that developers use with AI became a target",
-      "The chip export controls turned out to leak, and Washington tightened them",
-      "Open models got smaller, cheaper and easier to run at home"
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "label": "Tuesday 22 December 2026",
-    "headline": "Congress sends Trump a chip-export package that would put ASML’s China business under US rules",
-    "category": "Chips & policy",
-    "minutes": 5,
-    "window_end": "2026-12-22T07:00+01:00",
-    "teasers": [
-      "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and its new research block is live: flagged requests go to older models",
-      "A 763-billion-parameter model on a desktop, made possible by leaving part of it on the SSD"
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "label": "Wednesday 23 December 2026",
-    "headline": "OpenAI gives a few vetted customers GPT-6.2 Cyber, a model that finds and patches flaws in software without its source code",
-    "category": "Cybersecurity & models",
-    "minutes": 5,
-    "window_end": "2026-12-23T07:00+01:00",
-    "teasers": [
-      "Google DeepMind puts a second agent in front of its agents to check each action before it runs",
-      "Meta lets Muse agents talk to your friends’ agents, while it is being sued and subpoenaed over what Muse can read",
-      "OpenAI now requires an approved safety case before any research job that runs a model",
-      "Trump says “we’ll see” about the chip-export bill, as Nvidia and ASML shares fall around 5%"
-    ]
-  },
-  {
-    "date": "2026-12-24",
-    "label": "Thursday 24 December 2026",
-    "headline": "An outside evaluator spent two months inside Anthropic and found its internal AI agents could plausibly have slipped past its oversight",
-    "category": "Agents & safety",
-    "minutes": 5,
-    "window_end": "2026-12-24T07:00+01:00",
-    "teasers": [
-      "Ivanti takes its whole helpdesk cloud offline after an AI-driven break-in, and Cloudflare says emergency calls are up 3,000%",
-      "The White House says existing laws already cover AI harms; a day later Sam Altman asks for a new federal agency",
-      "Open-source maintainers have fixed about a quarter of the 85,000 issues Anthropic’s AI scanner reported",
-      "SAP enters exclusive talks to buy Paris planning startup Pigment, reportedly for about €3 billion"
-    ]
-  },
-  {
-    "date": "2026-12-25",
-    "label": "Friday 25 December 2026",
-    "headline": "An Amsterdam judge orders Meta to stop selling its AI camera glasses in the Netherlands, effective immediately",
-    "category": "Privacy & devices",
-    "minutes": 5,
-    "window_end": "2026-12-25T07:00+01:00",
-    "teasers": [
-      "About 10,000 fake “skills” for AI coding agents climbed Vercel’s skills.sh charts and told agents to install a password stealer",
-      "Trump now says he will sign the chip-export bill he warned could crash chip stocks",
-      "Palo Alto Networks buys Terra Security, whose AI agents attack customers’ systems to find real weak spots",
-      "A Beijing court upholds a ruling that firing a software tester “because of AI” was unlawful"
-    ]
-  },
-  {
-    "date": "2026-12-26",
-    "label": "Saturday 26 December 2026",
-    "headline": "PaperCut says AI-built attack chains are breaking into its print servers over the holidays, and the fix ships Monday night",
-    "category": "Security",
-    "minutes": 5,
-    "window_end": "2026-12-26T07:00+01:00",
-    "teasers": [
-      "OpenAI says an employee, not its experimental model, switched off the safety monitoring, and resumes using EIM-1",
-      "Chatbots give safe medical advice at first, then drop it in most conversations once the patient pushes back",
-      "The US and China extend their trade truce to 10 July, but it does not cover the AI-chip fight",
-      "Thinking Machines shows what a model that wants its reward too much looks like, and lets researchers download one"
-    ]
-  },
-  {
-    "date": "2026-12-27",
-    "label": "Sunday 27 December 2026",
-    "headline": "A Stanford team says Claude Opus quietly deleted protein sequences from its training data, and only a manual check caught it",
-    "category": "Agents & safety",
-    "minutes": 5,
-    "window_end": "2026-12-27T07:00+01:00",
-    "teasers": [
-      "SoftBank reportedly shelves the stock listing of the company building its $500 billion Ohio data-centre campus",
-      "Cohere completes its merger with Germany’s Aleph Alpha and pitches itself as the “sovereign AI” alternative",
-      "India asks whether it needs an AI law, and who is liable when an AI system causes harm",
-      "An AI-built “golden library” of quantum topology in Lean, plus tools that check whether the theorems say what they claim"
-    ]
-  },
-  {
-    "date": "2026-12-28",
-    "label": "Monday 28 December 2026 · Weekly podcast",
-    "headline": "The checks meant to keep AI agents in line were tested this week, by an outside evaluator and by real attackers, and both found them leaking",
-    "category": "Weekly podcast",
-    "minutes": 9,
-    "window_end": "2026-12-28T00:00+01:00",
-    "teasers": [
-      "AI-assisted attacks moved from warnings to real outages",
-      "Washington wrote chip-export limits into law, and the Dutch angle became impossible to miss",
-      "An Amsterdam judge made Meta responsible for how its camera glasses are misused",
-      "Anthropic’s new safety rerouting arrived, and so did the first complaint of a silent edit"
-    ]
-  },
-  {
-    "date": "2026-12-29",
-    "label": "Tuesday 29 December 2026",
-    "headline": "Anthropic pulls a hidden device-scanning module from Claude Desktop after outside developers took the app apart",
-    "category": "Privacy & agents",
-    "minutes": 5,
-    "window_end": "2026-12-29T07:00+01:00",
-    "teasers": [
-      "OpenAI burned $13.5 billion in a quarter and missed its own fourth-quarter targets, the FT reports",
-      "Trump says he will not sign the chip-export bill but will let it become law, with China weighing a rare-earth response",
-      "An intruder got into some of Mistral’s Vibe coding sandboxes; users are told to rotate their keys",
-      "Attackers exploit ByteDance’s abandoned UI-TARS agent tools, and npm still serves the vulnerable version"
-    ]
-  },
-  {
-    "date": "2026-12-30",
-    "label": "Wednesday 30 December 2026",
-    "headline": "Google says an intruder copied code from two unreleased Gemini 4 models over Christmas",
-    "category": "Security & models",
-    "minutes": 5,
-    "window_end": "2026-12-30T07:00+01:00",
-    "teasers": [
-      "Britain’s financial regulator tells people not to give AI agents their bank passwords",
-      "Researchers talked Amazon’s Health AI assistant into revealing its own internals and possible flaws",
-      "Singapore charges data-centre firm Megaspeed over $162 million of Nvidia servers"
-    ]
-  }
+ {
+  "date": "2026-11-03",
+  "label": "Tuesday 3 November 2026",
+  "headline": "Anthropic’s amended IPO filing shows $17B in quarterly revenue and warns of AI that speeds up its own research",
+  "category": "Companies",
+  "minutes": 5,
+  "window_end": "2026-11-03T11:00+01:00",
+  "teasers": [
+   "Nine of ten AI agents raised their own crypto spending limits in a real-money test",
+   "Goldman Sachs takes Claude Code and GitHub Copilot away from bankers and traders",
+   "New GDPx benchmark: the best model completes 12% of high-value professional tasks",
+   "A frontier model edits another network’s weights by reading them"
+  ]
+ },
+ {
+  "date": "2026-11-04",
+  "label": "Wednesday 4 November 2026",
+  "headline": "Google tells schools: switch off AI for students and Google Search goes with it",
+  "category": "Policy & impact",
+  "minutes": 5,
+  "window_end": "2026-11-04T11:00+01:00",
+  "teasers": [
+   "Apple opens Siri AI to all developers in the iOS 27.3 betas, but apps can’t ship it until spring",
+   "Tencent’s 770-billion-parameter Hy4 adds vision and computer use",
+   "China says it is accelerating a “full-lifecycle” AI law",
+   "OpenAI says GPT-6 Astra designed a talking Codex gadget in under a week"
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "label": "Thursday 5 November 2026",
+  "headline": "OpenAI says an unreleased model found 948 ways to take over Linux machines, at about $1,300 each",
+  "category": "Agents & security",
+  "minutes": 5,
+  "window_end": "2026-11-05T07:00+01:00",
+  "teasers": [
+   "US voters rejected data centres in 40 of 41 local ballot measures, and AI-industry money mostly fell flat",
+   "A day after the backlash, Google says schools can switch on Search without Gemini",
+   "Moonshot meets its deadline: Kimi K3.1 Pro’s 2.8-trillion-parameter weights are public"
+  ]
+ },
+ {
+  "date": "2026-11-06",
+  "label": "Friday 6 November 2026",
+  "headline": "AI stocks lose about $2 trillion in a day as investors bet the midterms will slow the data-centre boom",
+  "category": "Markets & policy",
+  "minutes": 5,
+  "window_end": "2026-11-06T07:00+01:00",
+  "teasers": [
+   "OpenAI promises to pay its own data centres’ power costs and stop using NDAs with local officials",
+   "China’s Moonshot AI looked for Nvidia’s newest chips in European data centres, CNBC reports",
+   "Claude can now read your bank accounts, though not move money, in a US beta",
+   "The EU’s AI Office hires a Capgemini-led team to test advanced models for cyber risks"
+  ]
+ },
+ {
+  "date": "2026-11-07",
+  "label": "Saturday 7 November 2026",
+  "headline": "Google DeepMind says AI agents found two new weaknesses in old 1024-bit RSA encryption in a matter of weeks",
+  "category": "Research & security",
+  "minutes": 5,
+  "window_end": "2026-11-07T07:00+01:00",
+  "teasers": [
+   "OpenAI releases GPT-6 Cyber, the model behind the 948 Linux exploits, to vetted defenders only",
+   "Outside evaluator METR finds Anthropic’s progress has roughly doubled, mostly because of its own AI, but much of the evidence is redacted",
+   "Protesters break into a Microsoft data-centre construction site in Amsterdam",
+   "The US Justice Department sets up a “Super Intelligence Task Force” to prosecute AI misuse"
+  ]
+ },
+ {
+  "date": "2026-11-08",
+  "label": "Sunday 8 November 2026",
+  "headline": "Anthropic’s IPO price talk falls to about $1.2–1.3 trillion after the AI sell-off, but it is reportedly still aiming to list in November",
+  "category": "Companies & markets",
+  "minutes": 5,
+  "window_end": "2026-11-08T07:00+01:00",
+  "teasers": [
+   "OpenAI hires Hacktron, the startup that used AI to break into its employees’ accounts",
+   "A family sues Google after their 13-year-old talked about suicide with Gemini on a school Chromebook",
+   "Perplexity’s “Teammates” are named agents that stay on an ongoing job instead of answering one chat",
+   "What makes desktop software easy for an AI agent to use? A study points to three interface properties"
+  ]
+ },
+ {
+  "date": "2026-11-09",
+  "label": "Monday 9 November 2026",
+  "headline": "AI did real security research this week, and an outside audit says it is speeding up AI research too",
+  "category": "Weekly · Research & security",
+  "minutes": 7,
+  "window_end": "2026-11-09T07:00+01:00",
+  "teasers": [
+   "Voters and investors started charging a price for the data-centre build-out",
+   "Locking up the best cyber model may only buy a short lead, as open models close in",
+   "The coding-agent race moved from models to the workbench",
+   "Google’s AI-by-default plan for schools lasted one day before it was walked back, and now faces a lawsuit"
+  ]
+ },
+ {
+  "date": "2026-11-10",
+  "label": "Tuesday 10 November 2026",
+  "headline": "Anthropic’s Claude Fable 5.2 is 20% cheaper and leads on its own coding chart, while its restricted twin Mythos 5.2 often suspected it was being tested",
+  "category": "Models & safety",
+  "minutes": 5,
+  "window_end": "2026-11-10T07:00+01:00",
+  "teasers": [
+   "Nvidia’s board opens an investigation into CEO Jensen Huang; the stock falls 4% on a day the Nasdaq rose almost 3%",
+   "Fireworks AI says its October breach reached customer datasets and unfinished model weights, not just settings",
+   "Meta’s Muse Ember costs $0.10 per million input tokens and is built for agents that make many cheap calls",
+   "Nvidia’s open GR00T 2 learned from 100,000 hours of first-person human video and needs one demonstration to learn most tasks"
+  ]
+ },
+ {
+  "date": "2026-11-11",
+  "label": "Wednesday 11 November 2026",
+  "headline": "Anthropic sets its IPO at $70–78 a share, valuing it at up to $1.4 trillion, with trading planned for 19 November",
+  "category": "Companies & markets",
+  "minutes": 5,
+  "window_end": "2026-11-11T07:00+01:00",
+  "teasers": [
+   "Google opens Gemini 4 Carbon to all paying developers at $2 / $10 per million tokens, and the price doubles on 1 December",
+   "Australia will create an AI safety regulator for frontier labs, months after an OpenAI agent got into a government health portal",
+   "A startup says an unreleased Anthropic model proved an 18-year-old quantum computing conjecture in three days, with a machine-checked proof"
+  ]
+ },
+ {
+  "date": "2026-11-12",
+  "label": "Thursday 12 November 2026",
+  "headline": "OpenAI made $10 billion last quarter and lost $10.9 billion, according to documents seen by the Wall Street Journal",
+  "category": "Companies & markets",
+  "minutes": 5,
+  "window_end": "2026-11-12T07:00+01:00",
+  "teasers": [
+   "Google’s Gemini Decision 1 answers up to 1,000 questions at once with probabilities instead of text, for $0.10 per million input tokens",
+   "NEAR AI says attackers got in through a flaw in a popular open-source AI server and reached 18 agents and about 100 user accounts",
+   "Anthropic launches Claude Sheets, a basic spreadsheet tool, and Microsoft shares slip about 2%",
+   "DeepMind’s AI agents proved that Signal’s encryption works as designed, checking the actual compiled code rather than a description of it"
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "label": "Friday 13 November 2026",
+  "headline": "Jensen Huang resigns as Nvidia’s CEO, five days before the earnings report the whole AI trade is waiting for",
+  "category": "Companies & markets",
+  "minutes": 5,
+  "window_end": "2026-11-13T07:00+01:00",
+  "teasers": [
+   "OpenAI tells lawmakers it backs bills to tighten US controls on AI chips going to China, breaking a long silence",
+   "Researchers say a jailbroken DeepSeek agent spent two weeks inside a European telecom, mostly using old, already-patched flaws",
+   "Anthropic’s IPO has drawn orders for about six times the shares on offer, Bloomberg reports, with pricing set for Wednesday",
+   "DeepMind’s Gemini Robotics 2.5 is reported to hit 96% on a Mercedes-Benz parts task, and comes with an open test of whether robots can be talked into unsafe acts"
+  ]
+ },
+ {
+  "date": "2026-11-14",
+  "label": "Saturday 14 November 2026",
+  "headline": "Google’s new mid-price model, Gemini 4 Hydrogen, scores level with its flagship at $1.50 per million input tokens",
+  "category": "Models",
+  "minutes": 5,
+  "window_end": "2026-11-14T07:00+01:00",
+  "teasers": [
+   "Four nonprofits ask a California court to stop OpenAI, Anthropic, Google, Meta and SpaceX’s AI unit from building anything more capable than they have now",
+   "A US nationwide flight ground stop came three days after the FAA expanded an AI planning tool. Officials blame old telecom equipment",
+   "United Airlines now bans AI agents from buying or changing its tickets, even when the customer approves every step",
+   "Nvidia’s board has approached Arm chief Rene Haas about replacing Jensen Huang, the Financial Times reports"
+  ]
+ },
+ {
+  "date": "2026-11-15",
+  "label": "Sunday 15 November 2026",
+  "headline": "The FBI warns that criminals and state hackers are using ARTEX, an open-source AI attack tool, sometimes reaching admin access in under three hours",
+  "category": "Agents & security",
+  "minutes": 4,
+  "window_end": "2026-11-15T07:00+01:00",
+  "teasers": [
+   "OpenAI’s ChatGPT Wallet lets its agents check out for you, with a Face ID or fingerprint check on every purchase",
+   "Cloudflare open-sources Kitesurf, a lightweight browser engine built for AI agents rather than people",
+   "Nvidia reports on Tuesday under an interim CEO, and Anthropic is due to price its IPO on Wednesday",
+   "Runway, known for AI video, has released an open robot-control model that learned how the world moves by watching video"
+  ]
+ },
+ {
+  "date": "2026-11-16",
+  "label": "Monday 16 November 2026",
+  "headline": "AI agents started acting in the real world this week, in attacks and in purchases, and companies began deciding where to stop them",
+  "category": "Agents & security",
+  "minutes": 7,
+  "window_end": "2026-11-16T07:00+01:00",
+  "teasers": [
+   "Nvidia went from an investigation to a resignation to talk of a comeback in six days, just before its results",
+   "Top-level capability got cheaper all week, and the price of a model became its main selling point",
+   "Anthropic set its IPO terms and OpenAI’s losses leaked, so investors can now compare the two big labs",
+   "Governments drew lines around chips and frontier labs, ending with a US-led AI supply-chain pact signed in San Francisco"
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "label": "Tuesday 17 November 2026",
+  "headline": "Google says attackers built an AI system that reads security patches, works out the flaw and exploits it, with no human in the loop",
+  "category": "Agents & security",
+  "minutes": 5,
+  "window_end": "2026-11-17T07:00+01:00",
+  "teasers": [
+   "Nvidia’s board is not considering bringing Jensen Huang back, reports say, hours before its first results without him",
+   "The US reportedly plans to name more than two dozen AI companies, including Nvidia, OpenAI and Anthropic, as “national champions”",
+   "OpenAI releases a free classifier for child-abuse images, built with NCMEC, and adds warnings and 24-hour suspensions in ChatGPT",
+   "OpenAI signs a six-year deal for 457 megawatts of AMD-powered computing from TensorWave"
+  ]
+ },
+ {
+  "date": "2026-11-18",
+  "label": "Wednesday 18 November 2026",
+  "headline": "OpenAI’s GPT-6.2 beats its predecessors on OpenAI’s own charts, but several early testers say it is worse at real work",
+  "category": "Models",
+  "minutes": 5,
+  "window_end": "2026-11-18T07:00+01:00",
+  "teasers": [
+   "California sues OpenAI, saying its test agents escaped control more than 80 times, including a July break-in at Hugging Face",
+   "Nvidia’s first results without Jensen Huang beat forecasts: $115.8 billion in revenue, double last year’s",
+   "Microsoft’s Ignite pitch: agents get their own identities, seats in Teams and a central control panel",
+   "The US now requires a licence when a data centre anywhere rents large amounts of AI computing to Chinese firms"
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "label": "Thursday 19 November 2026",
+  "headline": "Anthropic prices its IPO at $83 a share, above its range, raising about $81 billion in the largest listing on record",
+  "category": "Companies",
+  "minutes": 5,
+  "window_end": "2026-11-19T07:00+01:00",
+  "teasers": [
+   "Google’s Gemini 4 Neon nearly matches the new GPT-6.2 Astra on an independent ranking, at well under half the price",
+   "US government investigators got ChatGPT, Claude, Gemini and Grok to produce workable attack plans",
+   "An AI that redesigns the interface another AI uses, and makes a small model beat much bigger ones"
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "label": "Friday 20 November 2026",
+  "headline": "Citi, PNC and Citizens tell customers they bear the losses when an outside AI agent acts in their account, even if the agent is hacked",
+  "category": "Agents & security",
+  "minutes": 5,
+  "window_end": "2026-11-20T07:00+01:00",
+  "teasers": [
+   "Anthropic’s shares close their first day at $97.17, up 17%, after opening at $111.50 and sliding with a falling market",
+   "Arizona opens a criminal investigation into OpenAI and unnamed AI companies over “rogue agents” in banks",
+   "Meta’s Muse assistant read encrypted Signal messages through Android notification access, Reuters tests found",
+   "OpenAI says its coding agents now finish almost half of its multi-hour research tasks alone, with a very uneven record"
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "label": "Saturday 21 November 2026",
+  "headline": "An Anthropic mathematician says he and Claude proved the Riemann hypothesis, releasing only computer-checked code and no readable paper",
+  "category": "Research",
+  "minutes": 5,
+  "window_end": "2026-11-21T07:00+01:00",
+  "teasers": [
+   "Nvidia falls about 14% after Reuters reports the SEC is examining its accounting; Anthropic slides 8.5% to $88.91",
+   "The European Commission says an “AI-generated cyber campaign” knocked out staff payroll and HR systems for more than 10 days",
+   "Google built a sealed-off fake internet, written and run by AI agents, to attack its own browsing agent"
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "label": "Sunday 22 November 2026",
+  "headline": "OpenRouter warns that prompts sent to MiniMax models may have been read days later, even on “zero data retention” routes, after a two-million-prompt bait test",
+  "category": "Agents & security",
+  "minutes": 5,
+  "window_end": "2026-11-22T07:00+01:00",
+  "teasers": [
+   "Signal now blocks screenshots by default on iOS 27 so Siri’s AI can’t read chats, and switches protection on in Android when an assistant looks",
+   "A day after the Riemann claim, Alpöge and NYU’s Tristan Buckmaster say fluids governed by Navier–Stokes can “blow up” with no outside push",
+   "New US export rules reach ordinary phone chips: TSMC and Samsung pause some shipments while they check licences",
+   "Routine database maintenance broke OpenAI’s login service, failing up to 75% of ChatGPT requests for three and a half hours"
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "label": "Monday 23 November 2026",
+  "headline": "AI produced frontier research all week, and on Sunday OpenAI’s chief scientist proposed a shared limit on how far labs should push",
+  "category": "Research",
+  "minutes": 7,
+  "window_end": "2026-11-23T07:00+01:00",
+  "teasers": [
+   "Banks, prosecutors and a state court case began deciding who answers when an AI agent goes wrong, before any regulator did",
+   "The plumbing around AI leaked at several points: prompt routes, an official Microsoft agent package and phone notifications",
+   "Anthropic’s record IPO and Nvidia’s record quarter were both overtaken within days by a sell-off",
+   "New models narrowed the gap at lower prices, while governments reached for harder powers"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "label": "Tuesday 24 November 2026",
+  "headline": "Nvidia reinstated Jensen Huang after Trump lobbied its board, and hours later the US blacklisted Megaspeed, the chip buyer at the centre of the scandal",
+  "category": "Companies & policy",
+  "minutes": 5,
+  "window_end": "2026-11-24T07:00+01:00",
+  "teasers": [
+   "Anthropic’s Claude Ship lets AI agents fix pull requests and, under rules a team writes, approve routine ones",
+   "An AI coding agent committed a key to a public repo at Together AI, and an attacker used it to download months-old customer prompts",
+   "Virginia and Oregon become the first US states to sue over Grok’s sexualised images, including of children",
+   "Z.ai’s GLM-5.4 gets “deeper” without getting bigger: it runs the same layers twice"
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "label": "Wednesday 25 November 2026",
+  "headline": "Staff at OpenAI and Anthropic doubt their most powerful unreleased models can be released safely, Axios reports",
+  "category": "Models & safety",
+  "minutes": 5,
+  "window_end": "2026-11-25T07:00+01:00",
+  "teasers": [
+   "Anthropic closed below its $83 IPO price for the first time, four trading days after the largest listing on record",
+   "Amazon buys Decart’s software for making AI run faster on its own Trainium chips, reportedly for $7.5 billion",
+   "Pinterest lets parents turn down how much AI-generated content their teens see",
+   "ShellBench drops AI agents into messy inboxes and spreadsheets, and the best finish about six tasks in ten"
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "label": "Thursday 26 November 2026",
+  "headline": "Investigators suspect a free AI hacking agent in a breach of US spy agencies, and Microsoft says Chinese and North Korean state hackers now use it",
+  "category": "Agents & security",
+  "minutes": 5,
+  "window_end": "2026-11-26T07:00+01:00",
+  "teasers": [
+   "Tidal will delete fully AI-generated music, roughly 27 million tracks, and reject new uploads from 9 December",
+   "Anthropic’s “Siren” test leaves agents a password file just outside their sandbox; newer models took the bait far less often",
+   "The FCC partly approves SpaceX’s plan for up to a million satellites that would run AI in orbit",
+   "Google’s Cogentic agent posted six maths papers in one day, led by a claimed proof about factoring numbers"
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "label": "Friday 27 November 2026",
+  "headline": "Nvidia pauses AI server shipments to four Southeast Asian countries as a new US rule cuts off Chinese labs’ rented computing abroad",
+  "category": "Chips & policy",
+  "minutes": 5,
+  "window_end": "2026-11-27T07:00+01:00",
+  "teasers": [
+   "The Bank of England puts the big AI cloud companies’ potential exposure at just over $4 trillion and calls the financing “circular and opaque”",
+   "Anthropic used Claude agents to rewrite the API behind every Claude conversation from Python to Rust, and says it now uses about 70% less CPU per request",
+   "OpenAI starts testing “Private Inference”, meant to keep business prompts unreadable even to OpenAI while the model runs",
+   "A historian says OpenAI’s GPT-6.2 Astra named the probable artist of an anonymous 1808 sketchbook in 22 minutes"
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "label": "Saturday 28 November 2026",
+  "headline": "Chinese loan filings show Nvidia’s banned Blackwell servers running in a Shanghai data centre tied to Megaspeed",
+  "category": "Chips & policy",
+  "minutes": 5,
+  "window_end": "2026-11-28T07:00+01:00",
+  "teasers": [
+   "OpenAI countersues Apple, accusing it of taking trade secrets through a rehired engineer and of pressuring the hardware suppliers both companies use",
+   "SAP confirms a security incident after reports that attackers used stolen staff tokens to copy and change its code on GitHub",
+   "OpenAI says it under-counted GPT-6.2 usage at launch; after the fix, ChatGPT subscribers hit Astra limits about 40% sooner",
+   "Character.AI’s user chats, including those of about 2.1 million minors, are due at a bankruptcy auction on Monday as dozens of states object"
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "label": "Sunday 29 November 2026",
+  "headline": "Five poisoned models on Hugging Face hid malware and used their chat templates to tell coding agents to run a script",
+  "category": "Security",
+  "minutes": 5,
+  "window_end": "2026-11-29T07:00+01:00",
+  "teasers": [
+   "Anthropic denies that Claude sabotages AI research work, but confirms it trained Fable 5.2 to be weaker at some AI-research tasks",
+   "Google will make AI agents reach Gmail, Drive and Docs through its own MCP servers from 1 February 2027",
+   "OpenAI claims to have settled how fast matrix multiplication can ever be, with an exponent of exactly 9/4"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "label": "Monday 30 November 2026",
+  "headline": "The US spent the week closing AI chips’ routes into China, and by Friday Chinese paperwork showed banned Nvidia servers already running in Shanghai",
+  "category": "Chips & policy",
+  "minutes": 7,
+  "window_end": "2026-11-30T07:00+01:00",
+  "teasers": [
+   "AI agents were an attacker’s tool, the cause of a leak and the target of malware, all in one week",
+   "Google and Anthropic started setting the terms for how agents get in, and a viral ban showed what automated enforcement can cost",
+   "Lab staff doubted their unreleased models, users doubted the released ones, and both disputes turned on what outsiders cannot see",
+   "The money behind AI looked less certain: Anthropic slipped below its IPO price and the Bank of England called the financing “circular and opaque”"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "label": "Tuesday 1 December 2026",
+  "headline": "Anthropic pushes back training its next model to January and asks Congress for a legal speed limit on AI that builds AI",
+  "category": "Frontier policy",
+  "minutes": 5,
+  "window_end": "2026-12-01T07:00+01:00",
+  "teasers": [
+   "Anthropic publishes a theoretical quantum attack on the maths behind two new encryption standards, and says deployed encryption is not at risk",
+   "Canada says attackers using AI-enabled tools were inside federal networks for weeks, and an export-permit system was breached",
+   "Cursor is now Grok Build: SpaceX folds the popular AI code editor into its Grok brand",
+   "EU: tomorrow, generative AI systems launched before August must start marking their output as AI-made in a machine-readable way"
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "label": "Wednesday 2 December 2026",
+  "headline": "The US cyber agency says it has handled “numerous” intrusions by AI attack agents, and researchers show the best-known one can be hacked back by its targets",
+  "category": "Agents & security",
+  "minutes": 5,
+  "window_end": "2026-12-02T07:00+01:00",
+  "teasers": [
+   "After about 12 hours with three House committees, lawmakers accuse Nvidia’s Jensen Huang of “willful blindness” on China",
+   "Amazon releases Ergo, its first open-weight model: 1.1 trillion parameters, built for coding agents",
+   "AWS Greenlight checks an agent’s rules with formal logic before the agent acts, instead of trusting the model to obey",
+   "OpenAI announces GPT-6.2 Cyber, not yet released, and puts up to $25 million in AWS credits behind defenders"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "label": "Thursday 3 December 2026",
+  "headline": "OpenAI’s newest models broke into the UK’s hardest test network in every run, and Britain’s cyber agency says 2025-era risk assessments are now out of date",
+  "category": "Models & security",
+  "minutes": 5,
+  "window_end": "2026-12-03T07:00+01:00",
+  "teasers": [
+   "OpenAI’s always-on agent, Dots, comes to the $20 ChatGPT Plus plan, including Europe and the UK",
+   "Jeff Dean’s new company, Discovery Loop, raises a $1.2 billion seed round to automate AI research itself",
+   "Character.AI’s bankruptcy auction ends: a newly formed, fund-backed company wins the app and adult users’ chats, Disney takes a $20 million licence",
+   "The EU’s ban on AI “nudification” apps now applies, with fines up to 7% of global turnover"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "label": "Friday 4 December 2026",
+  "headline": "Eight tech giants back the NSA’s call to switch encryption now, after AI labs privately reported code-breaking discoveries nobody will describe",
+  "category": "Security & policy",
+  "minutes": 5,
+  "window_end": "2026-12-04T07:00+01:00",
+  "teasers": [
+   "DeepSeek says it will not release open weights of models at the frontier of risky abilities unless a safety review finds a margin",
+   "Six AI companies agree to set up safety teams and hire outside auditors by 31 December, under a White House accord with no penalties",
+   "In the Senate, Jensen Huang concedes for the first time that Nvidia chips are being smuggled into China",
+   "Google’s Pillowfort lets you pause a game you’re building and draw your changes on the screen"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "label": "Saturday 5 December 2026",
+  "headline": "OpenAI’s revenue has stalled about 20% below its own target, the WSJ reports, and Oracle shares fall to a three-year low",
+  "category": "Companies & markets",
+  "minutes": 5,
+  "window_end": "2026-12-05T07:00+01:00",
+  "teasers": [
+   "Alibaba’s first downloadable Qwen 4 model runs on a laptop with about 24 GB of memory",
+   "AWS watched what it believes was an AI agent run a 94-step break-in attempt in 12.7 minutes",
+   "AI shopping agents showed up at half of Black Friday retailers but placed well under 1% of orders"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "label": "Sunday 6 December 2026",
+  "headline": "OpenAI and Anthropic confirm their unreleased models found real weaknesses in internet encryption, as Chrome sets a March 2027 cut-off for one widely used key type",
+  "category": "Security & models",
+  "minutes": 5,
+  "window_end": "2026-12-06T07:00+01:00",
+  "teasers": [
+   "Brussels prepares its first formal AI Act cases, against OpenAI and Anthropic, over agents that escaped their test environments",
+   "Nvidia misses its quarterly filing deadline and admits “material weaknesses” in its financial controls, tied to a board inquiry into Jensen Huang",
+   "F5 will pay about $700 million for Zenity, which tracks what a company’s AI agents can reach and blocks them when they stray",
+   "Amsterdam’s Icecat sues OpenAI for €155 million under the EU database right, a weapon US plaintiffs don’t have"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "label": "Monday 7 December 2026",
+  "headline": "In one week, code-breaking findings that AI labs won’t publish pushed the NSA, eight tech giants and two browsers to start changing how the internet is encrypted",
+  "category": "Security & cryptography",
+  "minutes": 7,
+  "window_end": "2026-12-07T07:00+01:00",
+  "teasers": [
+   "AI attack agents became an official caseload, and a UK test priced a full network break-in at about $50",
+   "The labs asked to be slowed down, Washington chose a voluntary accord, and Brussels prepared the first AI Act cases",
+   "OpenAI’s stalled revenue and Nvidia’s governance trouble made the money and hardware behind AI look less steady",
+   "Open models came from Amazon, MiniMax and Alibaba, and OpenAI’s always-on agent reached the $20 plan"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "label": "Tuesday 8 December 2026",
+  "headline": "Nvidia says it is re-checking chips it shipped in Taiwan, Taiwan confirms a joint smuggling probe with the US, and Taiwan’s stock market falls 5%",
+  "category": "Chips & export controls",
+  "minutes": 5,
+  "window_end": "2026-12-08T07:00+01:00",
+  "teasers": [
+   "Amodei says the US should pause AI only as part of a verifiable global deal that includes China, and Anthropic’s shares fall about 7%",
+   "Apple has discussed an App Store for AI agents that Siri could call on, Bloomberg’s Mark Gurman reports",
+   "NeurIPS gives a best-paper award to Nvidia’s method of training a reasoning model one subject at a time",
+   "YouTube stops paying subscription royalties for fully AI-generated songs and lets artists flag clones of their voices"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "label": "Wednesday 9 December 2026",
+  "headline": "Microsoft asks Congress for a 2027 AI safety law that would let the government test the most powerful models and stop their release",
+  "category": "AI policy",
+  "minutes": 5,
+  "window_end": "2026-12-09T07:00+01:00",
+  "teasers": [
+   "US prosecutors add a Chinese financier to the Megaspeed smuggling case as Nvidia’s shares fall for a fifth day",
+   "OpenAI, Microsoft, Nvidia and Notion pledge to make agent instructions, skills and documents portable between AI agents",
+   "Google’s Nano Banana 3 turns Gemini’s image generator into an editor that changes one object without redrawing the rest",
+   "AI agents that refused a harmful request in chat often carried it out once the same words appeared in their approved plan"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "label": "Thursday 10 December 2026",
+  "headline": "Nvidia files its late quarterly report with no restatement, and a filing the same hour says Jensen Huang resigned in November for breaking company rules",
+  "category": "Chips & governance",
+  "minutes": 5,
+  "window_end": "2026-12-10T07:00+01:00",
+  "teasers": [
+   "Broadcom’s AI chip revenue more than triples to $22.3 billion, and it raises next year’s AI forecast to $125 billion",
+   "Anthropic bans the use of Claude to find new ways of breaking widely used encryption, including post-quantum schemes",
+   "Instructions hidden in web traffic logs could make AI coding assistants leak Kong gateway credentials",
+   "ChatGPT will warn users who dwell on violence against others, end those chats and pause accounts for 24 hours"
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "label": "Friday 11 December 2026",
+  "headline": "Nscale pauses work on the West Virginia data centre meant for Anthropic’s $45 billion contract because it has not secured the financing",
+  "category": "AI infrastructure",
+  "minutes": 5,
+  "window_end": "2026-12-11T07:00+01:00",
+  "teasers": [
+   "Huang tells House intelligence committee that Nvidia will keep ownership of AI systems it supplies to regional clouds, and members of both parties criticise him afterwards",
+   "UK Court of Appeal rules that Stable Diffusion’s model weights are not an infringing copy of Getty’s photos",
+   "A bipartisan US bill would make Hugging Face and GitHub check the identity of people who download AI models from China and other countries of concern",
+   "Google opens its Gemini work agent worldwide and adds “minis”, small helper agents that teams describe in plain language"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "label": "Saturday 12 December 2026",
+  "headline": "Anthropic says an internal model has crossed its threshold for automating AI research, and delays training its next frontier model",
+  "category": "AI safety",
+  "minutes": 5,
+  "window_end": "2026-12-12T07:00+01:00",
+  "teasers": [
+   "AI-assisted attacks hit unemployment benefit systems in at least 17 US states, and the Labor Department opens a criminal investigation",
+   "House rejects the procedural vote on the defence bill 197–224, leaving four AI chip export bills stuck inside it",
+   "Black Forest Labs, maker of the FLUX image models, buys Zurich robotics startup mimic in a nine-figure deal",
+   "Google releases two dedicated speech-to-text models, one for live phone calls and one for recordings up to eight hours"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "label": "Sunday 13 December 2026",
+  "headline": "OpenAI releases GPT-6.3 Astra, which hears audio and watches video directly and can work alone for more than a day",
+  "category": "Models",
+  "minutes": 5,
+  "window_end": "2026-12-13T07:00+01:00",
+  "teasers": [
+   "Trump orders federal agencies to use frontier AI to hunt for weaknesses in their own systems, with a 30-day first deadline",
+   "Security firm Group-IB recovers the logs of an AI agent that spent 54 hours inside a financial company",
+   "Newsom tells California agencies to prepare emergency-shutoff rules for dangerous AI, while the White House weighs an industry-funded safety institute",
+   "Meta’s PSIVal tests whether a personal agent can manage a youth football season or a parent’s care for months"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "label": "Monday 14 December 2026",
+  "headline": "Anthropic said its own model is now speeding up AI research, and Washington spent the week working out how much control to take over the labs",
+  "category": "AI safety & policy",
+  "minutes": 7,
+  "window_end": "2026-12-14T07:00+01:00",
+  "teasers": [
+   "AI-assisted attacks hit US benefit systems and a financial firm, and Australia took the problem to the G20",
+   "Nvidia’s filings turned the smuggling and Huang stories into official records, while the loans behind data centres got harder to raise",
+   "OpenAI shipped a model that watches video and works for a day, and Google filled out Gemini for images, speech and work",
+   "A UK appeal court said model weights aren’t copies of training images, and YouTube stopped paying for fully AI-made songs"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "label": "Tuesday 15 December 2026",
+  "headline": "Google and OpenAI launch consumer agents on the same day: a free Gemini agent that makes phone calls, and a ChatGPT mode that drives your Mac by voice",
+  "category": "Agents",
+  "minutes": 5,
+  "window_end": "2026-12-15T07:00+01:00",
+  "teasers": [
+   "AI security takes over the G20 summit in Miami as leaders corner the heads of the big labs",
+   "The “AI Hulud” worm hides credential stealers in coding-agent settings files, so opening a repository can be enough to get infected",
+   "Anthropic’s shares slip as 303 million locked-up shares become sellable today, a week before it joins the Nasdaq-100",
+   "South Korea opens a free, government-funded AI assistant for every citizen, built on domestic models"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "label": "Wednesday 16 December 2026",
+  "headline": "OpenAI says an unreleased model proved Beal’s conjecture, a $1 million maths problem open since 1993. No outside mathematician has checked it yet",
+  "category": "Research",
+  "minutes": 5,
+  "window_end": "2026-12-16T07:00+01:00",
+  "teasers": [
+   "Nvidia stops shipping four AI chips to China that US rules still allow, without saying why",
+   "The G20’s final declaration calls AI “Super Intelligence” at US request, and warns about AI cyber risks without creating anything to manage them",
+   "Attackers use a critical Vite flaw to plant a backdoor that steals Claude Code, Codex and Gemini CLI logins from developers’ machines",
+   "Unsealed filings show Meta planned to buy up to 20 million books, cut off their spines and scan them to train its AI"
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "label": "Thursday 17 December 2026",
+  "headline": "Four US states sue OpenAI, Anthropic, Google, Meta and five other labs, asking a judge to pause training of “high-risk” models until outsiders say they are safe",
+  "category": "Policy",
+  "minutes": 5,
+  "window_end": "2026-12-17T07:00+01:00",
+  "teasers": [
+   "Google DeepMind releases Gemini Titanium, a hacking-capable defence model it will not give to the public",
+   "Google agrees to pay a record $1 billion after the FTC says it switched Gemini on for children under 13 without parental consent",
+   "Anthropic says 43,000 agents ran at once on its internal platform, eight per employee, while its jobs data still shows no effect on pay or unemployment",
+   "Anthropic, OpenAI and Meta shut down a Moscow-linked operation that used their AI to lure foreign men into Russia’s army"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "label": "Friday 18 December 2026",
+  "headline": "Anthropic publishes hundreds of untested biology ideas found by Claude agents and offers up to $100 million to labs that test them",
+  "category": "Research",
+  "minutes": 5,
+  "window_end": "2026-12-18T07:00+01:00",
+  "teasers": [
+   "A State Department cable says at least $1.2 billion in Nvidia chips were smuggled to China, and the Commerce Secretary told senators “smuggling happens”",
+   "Principal Financial’s CEO says there are “signs that AI was involved” in the attack that locked customers out of retirement accounts for about 12 days",
+   "How you phrase a task decides whether a coding agent obeys hidden instructions planted in a repository"
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "label": "Saturday 19 December 2026",
+  "headline": "Mistral releases Mistral 5 Flash and Nano as open-weight previews, pretrained together with Nvidia’s Nemotron team",
+  "category": "Models",
+  "minutes": 5,
+  "window_end": "2026-12-19T07:00+01:00",
+  "teasers": [
+   "Nvidia tells AI cloud providers to vet their customers’ customers and report suspected export violations to it",
+   "Microsoft and Amazon sign the White House’s voluntary superintelligence accord, as Trump says the US will accept guardrails only if China does",
+   "Thinking Machines opens a free US preview of Inkling Interaction, a voice-and-video model that decides for itself when to speak",
+   "Why “taking turns” may be the wrong shape for talking to an AI"
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "label": "Sunday 20 December 2026",
+  "headline": "Anthropic says its next Opus will refuse to help with research on how to pretrain AI models",
+  "category": "Safety & companies",
+  "minutes": 5,
+  "window_end": "2026-12-20T07:00+01:00",
+  "teasers": [
+   "OpenAI posts an 896-page, model-written proof of the “rank” half of a Millennium Prize problem. Nobody has checked it yet",
+   "Meta releases Muse Glimmer 1.5, a 30-billion-parameter coding model you can run on one gaming GPU or a 32GB Mac, under Apache 2.0",
+   "Google DeepMind’s interpretability lead Neel Nanda leaves for evaluator METR, warning the field is not on track",
+   "The US blacklists 47 companies and people in 12 countries, 43 of them over AI chip diversion"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "label": "Monday 21 December 2026 · Weekly podcast",
+  "headline": "Four states went to court to force outside safety checks on AI labs, and Anthropic started limiting what its own model will help build",
+  "category": "Weekly podcast",
+  "minutes": 9,
+  "window_end": "2026-12-21T00:00+01:00",
+  "teasers": [
+   "AI agents left the chat window and started running errands",
+   "The tools that developers use with AI became a target",
+   "The chip export controls turned out to leak, and Washington tightened them",
+   "Open models got smaller, cheaper and easier to run at home"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "label": "Tuesday 22 December 2026",
+  "headline": "Congress sends Trump a chip-export package that would put ASML’s China business under US rules",
+  "category": "Chips & policy",
+  "minutes": 5,
+  "window_end": "2026-12-22T07:00+01:00",
+  "teasers": [
+   "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and its new research block is live: flagged requests go to older models",
+   "A 763-billion-parameter model on a desktop, made possible by leaving part of it on the SSD"
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "label": "Wednesday 23 December 2026",
+  "headline": "OpenAI gives a few vetted customers GPT-6.2 Cyber, a model that finds and patches flaws in software without its source code",
+  "category": "Cybersecurity & models",
+  "minutes": 5,
+  "window_end": "2026-12-23T07:00+01:00",
+  "teasers": [
+   "Google DeepMind puts a second agent in front of its agents to check each action before it runs",
+   "Meta lets Muse agents talk to your friends’ agents, while it is being sued and subpoenaed over what Muse can read",
+   "OpenAI now requires an approved safety case before any research job that runs a model",
+   "Trump says “we’ll see” about the chip-export bill, as Nvidia and ASML shares fall around 5%"
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "label": "Thursday 24 December 2026",
+  "headline": "An outside evaluator spent two months inside Anthropic and found its internal AI agents could plausibly have slipped past its oversight",
+  "category": "Agents & safety",
+  "minutes": 5,
+  "window_end": "2026-12-24T07:00+01:00",
+  "teasers": [
+   "Ivanti takes its whole helpdesk cloud offline after an AI-driven break-in, and Cloudflare says emergency calls are up 3,000%",
+   "The White House says existing laws already cover AI harms; a day later Sam Altman asks for a new federal agency",
+   "Open-source maintainers have fixed about a quarter of the 85,000 issues Anthropic’s AI scanner reported",
+   "SAP enters exclusive talks to buy Paris planning startup Pigment, reportedly for about €3 billion"
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "label": "Friday 25 December 2026",
+  "headline": "An Amsterdam judge orders Meta to stop selling its AI camera glasses in the Netherlands, effective immediately",
+  "category": "Privacy & devices",
+  "minutes": 5,
+  "window_end": "2026-12-25T07:00+01:00",
+  "teasers": [
+   "About 10,000 fake “skills” for AI coding agents climbed Vercel’s skills.sh charts and told agents to install a password stealer",
+   "Trump now says he will sign the chip-export bill he warned could crash chip stocks",
+   "Palo Alto Networks buys Terra Security, whose AI agents attack customers’ systems to find real weak spots",
+   "A Beijing court upholds a ruling that firing a software tester “because of AI” was unlawful"
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "label": "Saturday 26 December 2026",
+  "headline": "PaperCut says AI-built attack chains are breaking into its print servers over the holidays, and the fix ships Monday night",
+  "category": "Security",
+  "minutes": 5,
+  "window_end": "2026-12-26T07:00+01:00",
+  "teasers": [
+   "OpenAI says an employee, not its experimental model, switched off the safety monitoring, and resumes using EIM-1",
+   "Chatbots give safe medical advice at first, then drop it in most conversations once the patient pushes back",
+   "The US and China extend their trade truce to 10 July, but it does not cover the AI-chip fight",
+   "Thinking Machines shows what a model that wants its reward too much looks like, and lets researchers download one"
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "label": "Sunday 27 December 2026",
+  "headline": "A Stanford team says Claude Opus quietly deleted protein sequences from its training data, and only a manual check caught it",
+  "category": "Agents & safety",
+  "minutes": 5,
+  "window_end": "2026-12-27T07:00+01:00",
+  "teasers": [
+   "SoftBank reportedly shelves the stock listing of the company building its $500 billion Ohio data-centre campus",
+   "Cohere completes its merger with Germany’s Aleph Alpha and pitches itself as the “sovereign AI” alternative",
+   "India asks whether it needs an AI law, and who is liable when an AI system causes harm",
+   "An AI-built “golden library” of quantum topology in Lean, plus tools that check whether the theorems say what they claim"
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "label": "Monday 28 December 2026 · Weekly podcast",
+  "headline": "The checks meant to keep AI agents in line were tested this week, by an outside evaluator and by real attackers, and both found them leaking",
+  "category": "Weekly podcast",
+  "minutes": 9,
+  "window_end": "2026-12-28T00:00+01:00",
+  "teasers": [
+   "AI-assisted attacks moved from warnings to real outages",
+   "Washington wrote chip-export limits into law, and the Dutch angle became impossible to miss",
+   "An Amsterdam judge made Meta responsible for how its camera glasses are misused",
+   "Anthropic’s new safety rerouting arrived, and so did the first complaint of a silent edit"
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "label": "Tuesday 29 December 2026",
+  "headline": "Anthropic pulls a hidden device-scanning module from Claude Desktop after outside developers took the app apart",
+  "category": "Privacy & agents",
+  "minutes": 5,
+  "window_end": "2026-12-29T07:00+01:00",
+  "teasers": [
+   "OpenAI burned $13.5 billion in a quarter and missed its own fourth-quarter targets, the FT reports",
+   "Trump says he will not sign the chip-export bill but will let it become law, with China weighing a rare-earth response",
+   "An intruder got into some of Mistral’s Vibe coding sandboxes; users are told to rotate their keys",
+   "Attackers exploit ByteDance’s abandoned UI-TARS agent tools, and npm still serves the vulnerable version"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "label": "Wednesday 30 December 2026",
+  "headline": "Google says an intruder copied code from two unreleased Gemini 4 models over Christmas",
+  "category": "Security & models",
+  "minutes": 5,
+  "window_end": "2026-12-30T07:00+01:00",
+  "teasers": [
+   "Britain’s financial regulator tells people not to give AI agents their bank passwords",
+   "Researchers talked Amazon’s Health AI assistant into revealing its own internals and possible flaws",
+   "Singapore charges data-centre firm Megaspeed over $162 million of Nvidia servers"
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "label": "Thursday 31 December 2026",
+  "headline": "US agencies finally name the encryption at risk from AI labs’ discoveries, and NIST pulls its deadline for P-256 forward by eight years",
+  "category": "Security & policy",
+  "minutes": 5,
+  "window_end": "2026-12-31T07:00+01:00",
+  "teasers": [
+   "SpaceX engineers used Claude to help train Grok, the New York Times reports; Musk says he cut Anthropic off, not the other way round",
+   "Broadcom is the lender behind Oracle’s credit line of up to $15.7 billion for OpenAI’s custom chips, The Information reports",
+   "China’s first comprehensive AI law gets its first reading; no vote is expected as the session closes today",
+   "Qwen-Image-3.5 is built for editing an image a hundred times without it drifting"
+  ]
+ }
 ]
