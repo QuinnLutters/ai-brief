@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 1 January 2027</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Friday 1 January 2027 · Window: Thu 31 Dec 07:00 – Fri 1 Jan 07:00 CET · 4 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Chips &amp; policy · takes effect 1 January</span>
+<h1>The US chip-export law arrives without Trump’s signature: fines quadruple right away, and ASML’s 150-day clock starts</h1>
+<p class="stand">Congress passed the Export Controls Modernization Act unanimously in December. It becomes law at the turn of the year without a signature. Most of what it changes now depends on rules the Commerce Department has yet to write.</p>
+
+<figure class="num">
+<div><strong>4×</strong><em>higher maximum civil fines for export-control violations, plus a 10-year window to bring cases, from the day the law takes effect</em></div>
+<div><strong>150 days</strong><em>for allies such as the Netherlands and Japan to match US limits on chipmaking machines sold to China, until roughly the end of May</em></div>
+<div><strong>331–0</strong><em>the House vote on 21 December; the Senate passed it without objection a day earlier</em></div>
+<figcaption>Sources: Troutman Pepper Locke, EU Insider, CBS News and NBC News; timelines as reported, pending Commerce Department rules.</figcaption>
+</figure>
+
+<p><strong>What happened:</strong> On 27 December President Trump said he would neither sign nor veto the bill, calling it “not necessary” and harmful to relations with China (our <a href="../2026-12-29/">29 December edition</a>). Under the Constitution, a bill the president leaves alone for ten days, Sundays excluded, becomes law anyway. Reuters and most outlets put that date at 1 January; one law firm and a news aggregator say 2 January. Either way, no veto was reported before the deadline.</p>
+
+<p><strong>What changes now:</strong> The Commerce Department may no longer license the most powerful AI chips, such as Nvidia’s Blackwell class, to China and other “countries of concern”. Reported thresholds are a processing score of 21,000 or 6,500 gigabytes per second of memory bandwidth. Licences for less powerful “covered” chips stay possible, but Congress must get 15 days’ notice first. The law also explicitly lets Washington control remote access, meaning renting chips in data centres abroad instead of shipping them.</p>
+
+<p><strong>What comes later:</strong> The Commerce Department’s Bureau of Industry and Security (BIS) has to write most of the detail. One tracker lists remote-access rules at about 60 days, a list of key chipmaking machines at 90 days, and equipment rules at 150 days. Location checks on exported chips, meant to stop chips being diverted to banned buyers, are due within a year. The section called the MATCH Act gives ASML, Zeiss and Trumpf until about late May to stop certain lithography sales and servicing in China, unless their governments align first. ASML has said the rules would be complex to implement.</p>
+
+<p><strong>Why it matters:</strong> Until now, most US chip limits lived in Commerce rules that a president could loosen by himself. Putting the core of them into law makes them much harder to trade away in talks with Beijing, which is why Trump objected. China’s commerce ministry has promised “resolute countermeasures”. Reuters reported that Beijing is weighing wider rare-earth curbs, possibly an outright ban. No decision has been announced, and, according to one tracker, China’s pause on some of its own export controls runs out on 10 January.</p>
+
+<p class="src">Sources: <a href="https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/">Troutman Pepper Locke</a> · <a href="https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/">CBS News</a> · <a href="https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142">NBC News</a> · <a href="https://www.euinsider.eu/news/trump-unsigned-chip-law-asml-150-day-clock-january-2027">EU Insider</a> · <a href="https://www.techrepublic.com/article/news-us-ai-chip-export-controls-apac-china/">TechRepublic</a>, late December</p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/">Troutman Pepper Locke: “not just a chip law”</a>, on penalties, the look-back and remote access.</li>
+<li><a href="https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next">SCMP on what the law targets and how China might retaliate</a>.</li>
+<li><a href="https://fortune.com/article/trump-ai-chip-bill-beijing-broken-promises-export-controls/">Fortune opinion arguing for the law</a>, a view in favour, for contrast with Trump’s objections.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Policy &amp; design · in force 1 January</span>
+<h3>California’s new AI rules start today, including a right to reach a human within 15 minutes</h3>
+<p>Several California laws signed last autumn take effect today. The one shoppers will notice is AB 1609. Companies with over $500 million in annual revenue that serve Californians may not pass a customer-service chatbot off as human. They must also offer a simple way to ask for a person during business hours, and make a good-faith effort to connect within 15 minutes or book a call within one business day. Email, web forms and voicemail are exempt, and automated service itself stays legal. Also starting today: SB 1050 requires ads to disclose prominent AI-generated performers, and SB 1111 extends likeness protection to digital replicas. Reported fines for AB 1609 vary by source, up to $10,000 for repeat violations. For anyone designing support flows, “talk to a human” becomes a legal requirement, not just a nice extra.</p>
+<p class="src"><a href="https://natlawreview.com/article/californias-new-chatbot-law-requires-human-customer-service-access">National Law Review</a> · <a href="https://calawyers.org/privacy-law/ab-1609-and-customer-service-chatbots-californias-new-requirements-for-transparency-and-human-assistance/">California Lawyers Association</a> · <a href="https://www.nbclosangeles.com/news/local/new-california-laws-january-2027/3986401/">NBC Los Angeles</a>, late December</p>
+</article>
+
+<article class="item">
+<span class="label">Chips &amp; companies · reported 29–30 December</span>
+<h3>Google and Huawei both say they are now making AI chips at Nvidia-like scale</h3>
+<p>Reuters reported on 29 December, citing two unnamed people, that Google expects its manufacturers to make about as many AI chips (its TPUs) for it in 2027 as they make for Nvidia. Google declined to comment, and no unit count was given. Bank estimates put both at roughly 9 to 10 million chips. Matching volume is not matching power: reported specs give Nvidia’s next chip more compute per unit. A day later, Huawei chairman Eric Xu’s New Year letter said 2026 revenue would top 1 trillion yuan (about $150 billion) for the first time, and that Ascend 950 AI chips now serve model developers at scale. He also warned that supplies of advanced chipmaking would stay tight. Both are company or insider claims, not audited figures. Read alongside the lead, they show Nvidia’s two fastest-growing rivals are the ones US law cannot slow.</p>
+<p class="src"><a href="https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027">The Next Web</a> · <a href="https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/">TrendForce</a>, 30 Dec · <a href="https://www.huawei.com/en/special-release/new-year-message-2026">Huawei New Year message</a> · <a href="https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year">SCMP</a>, 30 Dec</p>
+</article>
+
+<article class="item">
+<span class="label">Security · reported 30 December</span>
+<h3>Anthropic also fended off break-in attempts around the time of Google’s Gemini code theft, Reuters reports</h3>
+<p>Following up our <a href="../2026-12-30/">30 December lead</a>: a single unnamed source told Reuters that Anthropic spotted and stopped hacking attempts at about the same time an intruder copied code for two unreleased Gemini 4 models from a Google test environment on 24–25 December. According to the source, no code, model weights, customer or employee data were affected. Reuters could not establish whether the same actor was behind both. Anthropic has not commented on the record or shared dates, methods or targets. Google had already said other AI companies saw similar attempts. This is the first report naming one.</p>
+<p class="src"><a href="https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters">The Next Web</a> · <a href="https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/">SiliconANGLE</a>, 30 Dec · <a href="https://live.euronext.com/en/financial-news/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai">Reuters via Euronext</a></p>
+</article>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">The year begins with rules taking effect, not products launching, and most of the rules still wait for their detail.</p>
+<p><strong>Deserves attention:</strong> the 150-day MATCH Act deadline. It is the part of the chip law that reaches Europe directly, through ASML in Veldhoven, and it has a date attached.</p>
+<p><strong>Overstated:</strong> talk of Google “matching” Nvidia. The claim is about chip counts from unnamed sources, not computing power or sales. And “Anthropic was hacked” would misread a one-source report saying the attempts failed.</p>
+<p><strong>Uncertain:</strong> whether Beijing answers with rare-earth curbs before or after 10 January, and how strictly Commerce writes the rules. Watch also for the text of China’s draft AI law, which usually appears for public comment after a first reading.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Thursday 31 December 2026, 07:00 CET to Friday 1 January 2027, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>US chip-export law: <a href="https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/">Troutman Pepper Locke</a>; <a href="https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/">CBS News</a>; <a href="https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142">NBC News</a>; <a href="https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507">ABC News</a>; <a href="https://www.euinsider.eu/news/trump-unsigned-chip-law-asml-150-day-clock-january-2027">EU Insider</a>; <a href="https://www.techrepublic.com/article/news-us-ai-chip-export-controls-apac-china/">TechRepublic</a>; <a href="https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next">SCMP</a>; <a href="https://particle.news/story/us-export-controls-on-advanced-ai-chips-set-to-take-effect-jan-2-2027">Particle (2 January date)</a>; <a href="https://asiaai.fyi/guides/chip-export-controls-tracker/">AsiaAI export-controls tracker</a>; <a href="https://fortune.com/article/trump-ai-chip-bill-beijing-broken-promises-export-controls/">Fortune</a></li>
+<li>California AI laws: <a href="https://natlawreview.com/article/californias-new-chatbot-law-requires-human-customer-service-access">National Law Review</a>; <a href="https://calawyers.org/privacy-law/ab-1609-and-customer-service-chatbots-californias-new-requirements-for-transparency-and-human-assistance/">California Lawyers Association</a>; <a href="https://www.nbclosangeles.com/news/local/new-california-laws-january-2027/3986401/">NBC Los Angeles</a>; <a href="https://ktla.com/news/california/new-california-law-targets-ai-chatbots-in-customer-service-requires-access-to-humans/amp/">KTLA</a>; <a href="https://www.sheppard.com/insights/blogs/california-enacts-ai-spokespeople-chatbots-and-content-disclosures-laws">Sheppard Mullin</a></li>
+<li>Google and Huawei chips: <a href="https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027">The Next Web</a>; <a href="https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/">TrendForce</a>; <a href="https://247wallst.com/investing/2026/12/30/google-now-expects-to-build-as-many-ai-chips-as-nvidia-in-2027/">24/7 Wall St.</a>; <a href="https://www.huawei.com/en/special-release/new-year-message-2026">Huawei</a>; <a href="https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year">SCMP</a>; <a href="https://www.yicaiglobal.com/news/chinas-huawei-expects-record-revenue-of-over-usd149-billion-in-2026">Yicai Global</a></li>
+<li>Anthropic break-in attempts: <a href="https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters">The Next Web</a>; <a href="https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/">SiliconANGLE</a>; <a href="https://live.euronext.com/en/financial-news/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai">Reuters via Euronext</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>A quiet holiday window. Nothing major was announced between New Year’s Eve morning and New Year’s morning, so this edition is shorter than usual. It includes three late-December reports that earlier editions had not covered (Google on 29 December, Huawei and the Anthropic report on 30 December); each is dated.</li>
+<li>Effective date: most outlets, including Reuters, say 1 January; one law firm and an aggregator say 2 January. At the time of writing we found no report confirming enactment or a veto. Timelines after enactment come from trackers and law firms and may change once Commerce publishes rules.</li>
+<li>California: sources disagree on when the “No Robo Bosses” workplace law (SB 947) starts, 1 January or 1 July 2027, so it is left out. Reported AB 1609 fines also vary.</li>
+<li>Worth a Look is left out today: we found no strong new paper, demo or creative build in the window.</li>
+<li>Also left out: a reported Microsoft AI forecast about loss-of-control risk (single aggregator source), year-end market moves, and a Codex usage-limit reset.</li>
+<li>Our research environment could not open source pages directly today. Facts come from search-indexed coverage, cross-checked across several outlets where possible.</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2026-12-31/">Thursday 31 December 2026</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>
