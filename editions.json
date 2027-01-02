@@ -827,5 +827,19 @@
       "Google and Huawei both say they are now making AI chips at Nvidia-like scale",
       "Anthropic also fended off break-in attempts around the time of Google’s Gemini code theft, Reuters reports"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "label": "Saturday 2 January 2027",
+    "headline": "Claude and ChatGPT desktop apps both sent data users thought stayed private, and both companies have now admitted it",
+    "category": "Privacy & security",
+    "minutes": 5,
+    "window_end": "2027-01-02T07:00+01:00",
+    "teasers": [
+      "China publishes its draft AI law: 81 articles, fines up to 10 million yuan, comments open until 29 January",
+      "New York’s RAISE Act is now in force: the biggest AI labs must report serious safety incidents within 72 hours",
+      "Grok 5 opens as a limited beta, priced at half of what its list price will be",
+      "Amodei says security comes first at Anthropic in 2027, even if new models arrive more slowly"
+    ]
   }
 ]

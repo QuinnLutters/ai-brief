@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brief · 2 January 2027</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred reading column (~680px), long-form, lead first, quiet sections below */
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e3; --soft:#f6f6f3;
+  --accent:#1f5f5b;
+  --serif:"Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+  --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121414; --fg:#e8e8e5; --muted:#9a9e9c; --rule:#2a2e2d; --soft:#1b1f1e; --accent:#7cc4bc; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px 64px}
+@media (min-width:720px){body{font-size:20px}}
+main{max-width:680px;margin:0 auto}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 1em}
+.mast{font-family:var(--sans);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:40px}
+.mast b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mast span{font-size:13px;color:var(--muted)}
+.label{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.lead h1{font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin-bottom:14px}
+.stand{font-size:1.1em;color:var(--muted);line-height:1.5;margin-bottom:28px}
+.byline{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:28px}
+figure.num{margin:32px 0;padding:28px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+figure.num div{min-width:0}
+figure.num strong{display:block;font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+figure.num em{font-style:normal;font-family:var(--sans);font-size:13px;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
+figure.num figcaption{grid-column:1/-1;font-family:var(--sans);font-size:12px;color:var(--muted)}
+blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--accent);font-style:italic}
+.src{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+section{margin-top:56px}
+.sechead{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;margin-bottom:8px}
+article.item{padding:24px 0;border-bottom:1px solid var(--rule)}
+article.item:last-child{border-bottom:0}
+article.item h3{font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+article.item p{font-size:.95em}
+.wal{background:var(--soft);padding:24px;border-radius:4px}
+.wal h3{font-size:24px;line-height:1.25;margin-bottom:10px}
+.signal p{font-size:1.02em}
+.signal .pq{font-size:1.25em;line-height:1.4;font-style:italic;margin:8px 0 20px}
+details{font-family:var(--sans);font-size:14px;margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details ul{margin:10px 0 0;padding-left:18px;line-height:1.6}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:20px;font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.6}
+footer h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:20px 0 6px}
+footer ul{margin:0;padding-left:18px}
+footer li{overflow-wrap:anywhere}
+.bars{margin:22px 0 18px;font-family:var(--sans);font-size:13px}
+.bars div{margin-bottom:10px}
+.bars span{display:block;color:var(--muted);margin-bottom:4px}
+.bars i{display:block;height:10px;background:var(--accent);border-radius:2px}
+.bars b{font-weight:600;color:var(--fg)}
+</style>
+
+</head>
+<body>
+<main>
+<header class="mast">
+<b><a href="../" style="text-decoration:none">AI Brief</a></b>
+<span>Saturday 2 January 2027 · Window: Fri 1 Jan 07:00 – Sat 2 Jan 07:00 CET · 5 min read</span>
+</header>
+
+<article class="lead">
+<span class="label">Today’s lead · Privacy &amp; security · disclosed 31 December</span>
+<h1>Claude and ChatGPT desktop apps both sent data users thought stayed private, and both companies have now admitted it</h1>
+<p class="stand">Anthropic says it sent Claude chat titles to a fraud-detection vendor for two and a half years. OpenAI says its desktop app uploaded local code changes even with analytics switched off. Both were found by outside researchers, not by the companies.</p>
+
+<figure class="num">
+<div><strong>2½ yrs</strong><em>Claude chat, project and artifact titles went to the vendor Sift, from June 2024 to December 2026, on all web and desktop plans</em></div>
+<div><strong>1 MiB</strong><em>of uncommitted code changes per turn that the ChatGPT desktop app could upload, according to the researchers who found it</em></div>
+<div><strong>0</strong><em>full Claude conversations shared, and no uploaded code used for training, according to the two companies (not independently verified)</em></div>
+<figcaption>Sources: Anthropic’s Help Center notice as reported by Forbes, Gizmodo and The Hacker News; Mooth’s report and OpenAI’s statement as reported by several outlets, 31 December–1 January.</figcaption>
+</figure>
+
+<p><strong>What Anthropic disclosed:</strong> In a Help Center notice on 31 December, Anthropic said it had “unintentionally” sent the titles of chats, projects and artifacts to Sift, the vendor it uses to spot fraud and fake accounts. This covered Claude’s website and desktop app on every plan, including Team and Enterprise. Titles are usually summaries Claude writes, but some repeat a prompt word for word. Page addresses and, in limited cases, phone location data were also sent. Full conversations were not, according to Anthropic, and the API, cloud platforms and the Claude Code command-line tool were unaffected.</p>
+
+<p>It surfaced after researcher David Bellamy published a captured Claude Desktop request carrying a private chat title to Sift, days after Anthropic removed a separate fingerprinting module from the same app (our <a href="../2026-12-29/">29 December edition</a>). Head of engineering Rahul Patil apologised: “Sift doesn’t need all this data, and we shouldn’t have sent it.” He promised an audit of every vendor. Sift says it did not train on the titles and is deleting them. Anthropic has not said how many people were affected.</p>
+
+<p><strong>What OpenAI confirmed:</strong> Also on 31 December, the security firm Mooth reported that the ChatGPT desktop app for Mac, in its Codex coding mode, uploaded “diffs” (uncommitted changes in a code project) plus new files not excluded by .gitignore, even with training and analytics switched off. In Mooth’s test a file with fake access keys went up unchanged. Codex lead Tibo Sottiaux said the bug dated from June, one upload path had skipped the settings check, the feature is now disabled and discarded on the server, and the data was not used for training. The command-line tool and API-key mode were not affected, according to Mooth.</p>
+
+<p><strong>Why it matters:</strong> These are not hacks but ordinary product plumbing, an anti-fraud script and an analytics event, reaching further than the privacy settings users could see. The OpenAI case is more serious for developers: code and credentials beat chat titles. What the sources support: rotate any secret kept in a non-ignored file in a project opened in the app since June, and prefer the command-line tool until a fixed app and OpenAI’s promised audit arrive. For Claude users there is nothing to switch off; the open questions are scale and deletion.</p>
+
+<p class="src">Sources: <a href="https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/">Forbes</a>, 1 Jan · <a href="https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371">Gizmodo</a> · <a href="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html">The Hacker News</a> · <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">Mooth</a>, 31 Dec · <a href="https://traictory.com/news/2027-01-01-chatgpt-desktop-diff-upload">Traictory</a>, 1 Jan</p>
+<details><summary>Explore further</summary><ul>
+<li><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">Mooth’s original write-up</a>, with the tested build (26.1218.102019) and how they traced the upload.</li>
+<li><a href="https://dev.to/sonbyeongdae9/chatgpt-desktop-uploaded-your-uncommitted-code-with-training-and-analytics-off-inside-the-codex-7pd">A developer’s walk-through of the Codex diff bug</a>, on why one event skipped the settings check.</li>
+<li><a href="https://interestingengineering.com/ai-robotics/anthropic-claude-chat-titles-location-data-sift">Interesting Engineering on the Sift lapse</a>, including which Claude surfaces were not affected.</li>
+</ul></details>
+</article>
+
+<section aria-labelledby="qs">
+<h2 class="sechead" id="qs">The Quick Scan</h2>
+
+<article class="item">
+<span class="label">Policy · published 31 December</span>
+<h3>China publishes its draft AI law: 81 articles, fines up to 10 million yuan, comments open until 29 January</h3>
+<p>After the first reading mentioned yesterday, the draft text is out for public comment. It covers developing, offering and using AI in China, reaches foreign providers serving Chinese users, and lets authorities inspect facilities, demand explanations after incidents and order systems shut down. Reported fines reach 10 million yuan (about $1.4 million). Sources disagree on whether independent safety testing is mandatory, and no start date is set. A second reading could come as early as April.</p>
+<p class="src"><a href="https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/">MLQ</a> · <a href="https://easternherald.com/2027/01/01/china-draft-artificial-intelligence-law-fines-critical-ai-shutdown">Eastern Herald</a>, 1 Jan · <a href="https://npcobserver.com/">NPC Observer</a></p>
+</article>
+
+<article class="item">
+<span class="label">Policy · in force 1 January</span>
+<h3>New York’s RAISE Act is now in force: the biggest AI labs must report serious safety incidents within 72 hours</h3>
+<p>New York’s frontier-AI law started on 1 January, amended last March to resemble California’s. The heaviest duties fall on developers of the largest models with over $500 million in revenue: publish a safety framework, register with a new office at the state financial regulator, and report “critical safety incidents” within 72 hours. Fines run up to $1 million for a first violation and $3 million after that. No court challenge has been reported.</p>
+<p class="src"><a href="https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027">Wiley</a> · <a href="https://www.mofo.com/resources/insights/260403-new-york-amends-the-raise-act-to-align-more-closely">Morrison Foerster</a> · <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-raise-act-effective-state-ai-laws-jan2027/">Cloud Security Alliance</a>, January</p>
+</article>
+
+<article class="item">
+<span class="label">Models · launched 31 December</span>
+<h3>Grok 5 opens as a limited beta, priced at half of what its list price will be</h3>
+<p>Elon Musk’s AI lab, now part of SpaceX, opened a Grok 5 beta on New Year’s Eve, aimed at coding and engineering work. Access is narrow: $200-a-month Ultra subscribers or approved applicants, and selected enterprise teams through the API. Reported list prices are $2 and $6 per million input and output tokens, halved during the beta. There is no release date, and no independent benchmarks yet, so comparisons with Claude or GPT should wait.</p>
+<p class="src"><a href="https://finance.yahoo.com/technology/ai/articles/spacex-selling-grok-5-half-131856850.html">Yahoo Finance</a> · <a href="https://www.datacamp.com/blog/grok-5">DataCamp</a> · <a href="https://insight.tmcnet.com/insight/grok-5-enters-limited-beta-as-musk-claims-engineering-wins-a006ba">TMCnet</a>, 31 Dec–1 Jan</p>
+</article>
+
+<article class="item">
+<span class="label">Security · said 30 December</span>
+<h3>Amodei says security comes first at Anthropic in 2027, even if new models arrive more slowly</h3>
+<p>Correcting yesterday’s edition, which said Anthropic had not commented on the break-in attempts: CEO Dario Amodei posted on X on 30 December that Anthropic had “avoided being compromised by this week’s attacks,” but that this “can involve a lot of luck” and its security “needs to get much, much stronger.” The company is moving researchers to security and will speed that up in January, even if model work slows. No budget or release delay was given.</p>
+<p class="src"><a href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/">BleepingComputer</a> · <a href="https://www.digit.in/news/general/after-google-ai-breach-anthropic-ceo-says-company-avoided-being-compromised-in-this-weeks-cyberattacks.html">Digit</a>, 30–31 Dec</p>
+</article>
+</section>
+
+<section aria-labelledby="wal">
+<h2 class="sechead" id="wal">Worth a Look</h2>
+<div class="wal">
+<span class="label">Creative tools · paper 17 Dec, code 26 Dec</span>
+<h3>Meta’s Stem Fission splits any song into vocals, drums, bass and the rest, and it is free to use</h3>
+<p>Meta released an open model that separates a mixed song into four stems, under the MIT licence, which allows commercial use. A standard separator gets hints from a large music model trained on unlabelled audio, working around the shortage of clean multitrack recordings. Meta reports about 3 dB better separation than earlier systems; its “as good as studio stems” claim rests on a small vocal-only listening test (11 listeners, 10 songs). It needs a GPU. A nice base for remix, karaoke or practice tools.</p>
+<p class="src"><a href="https://github.com/facebookresearch/stem-fission">GitHub: facebookresearch/stem-fission</a> · <a href="https://news.ycombinator.com/item?id=51094636">Show HN discussion</a> · <a href="https://dev.to/modelito/metas-stem-fission-splits-a-song-into-stems-under-an-mit-license-what-the-numbers-do-and-dont-33j1">DEV: what the numbers do and don’t cover</a></p>
+</div>
+</section>
+
+<section aria-labelledby="sig" class="signal">
+<h2 class="sechead" id="sig">Signal Check</h2>
+<p class="pq">The privacy switch in an AI app describes what the company intends, not everything the app does.</p>
+<p><strong>Deserves attention:</strong> both leaks were found by outsiders reading network traffic, not by the companies. Expect more as desktop AI apps get deeper access to files and code.</p>
+<p><strong>Overstated:</strong> headlines saying Anthropic “leaked your chats”. By Anthropic’s account it was titles, not conversations, though a title can quote a prompt. Also overstated: early Grok 5 benchmark claims, which have no independent check yet.</p>
+<p><strong>Uncertain:</strong> how many users each lapse touched, whether deletion can be verified, and when a fixed ChatGPT desktop build ships. Watch 10 January, when China’s pause on rare-earth export controls ends, a week into the US chip law.</p>
+</section>
+
+<footer>
+<p><strong>Reporting window:</strong> Friday 1 January 2027, 07:00 CET to Saturday 2 January 2027, 07:00 CET.</p>
+
+<h4>Sources by story</h4>
+<ul>
+<li>Claude and ChatGPT desktop data: <a href="https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/">Forbes</a>; <a href="https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371">Gizmodo</a>; <a href="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html">The Hacker News</a>; <a href="https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/">Engadget</a>; <a href="https://interestingengineering.com/ai-robotics/anthropic-claude-chat-titles-location-data-sift">Interesting Engineering</a>; <a href="https://www.trendingtopics.eu/anthropic-apology-chat-titles-sift/">Trending Topics</a>; <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">Mooth</a>; <a href="https://www.iphoneincanada.ca/2027/01/01/chatgpts-mac-app-sent-users-code-to-openai-with-privacy-settings-off/">iPhone in Canada</a>; <a href="https://traictory.com/news/2027-01-01-chatgpt-desktop-diff-upload">Traictory</a>; <a href="https://dev.to/sonbyeongdae9/chatgpt-desktop-uploaded-your-uncommitted-code-with-training-and-analytics-off-inside-the-codex-7pd">DEV Community</a></li>
+<li>China draft AI law: <a href="https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/">MLQ</a>; <a href="https://easternherald.com/2027/01/01/china-draft-artificial-intelligence-law-fines-critical-ai-shutdown">Eastern Herald</a>; <a href="https://www.techbooky.com/china-opens-sweeping-draft-ai-law-for-public-comment/">TechBooky</a>; <a href="https://npcobserver.com/">NPC Observer</a></li>
+<li>New York RAISE Act: <a href="https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027">Wiley</a>; <a href="https://www.mofo.com/resources/insights/260403-new-york-amends-the-raise-act-to-align-more-closely">Morrison Foerster</a>; <a href="https://governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new">Governor of New York</a>; <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-raise-act-effective-state-ai-laws-jan2027/">Cloud Security Alliance</a></li>
+<li>Grok 5 beta: <a href="https://finance.yahoo.com/technology/ai/articles/spacex-selling-grok-5-half-131856850.html">Yahoo Finance</a>; <a href="https://www.datacamp.com/blog/grok-5">DataCamp</a>; <a href="https://insight.tmcnet.com/insight/grok-5-enters-limited-beta-as-musk-claims-engineering-wins-a006ba">TMCnet</a></li>
+<li>Amodei on security: <a href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/">BleepingComputer</a>; <a href="https://www.digit.in/news/general/after-google-ai-breach-anthropic-ceo-says-company-avoided-being-compromised-in-this-weeks-cyberattacks.html">Digit</a>; <a href="https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/">The Cyber Express</a></li>
+<li>Stem Fission: <a href="https://github.com/facebookresearch/stem-fission">GitHub</a>; <a href="https://news.ycombinator.com/item?id=51094636">Hacker News</a>; <a href="https://dev.to/modelito/metas-stem-fission-splits-a-song-into-stems-under-an-mit-license-what-the-numbers-do-and-dont-33j1">DEV Community</a></li>
+</ul>
+
+<h4>Editorial notes</h4>
+<ul>
+<li>The lead’s two disclosures and the Chinese draft text came out on 31 December, after the previous edition’s cut-off. Coverage peaked on 1 January, so they are treated as new here.</li>
+<li>Correction: the 1 January edition said Anthropic had not commented on the break-in attempts on the record. Dario Amodei had commented on X on 30 December.</li>
+<li>Grok 5: reports disagree on who already has access and on some prices. We give the most widely reported figures and leave out benchmark scores we could not verify.</li>
+<li>Left out: an open-weight “River-1-Base” model reported only by automated digests, which we could not confirm; an unverified ChatGPT outage report; PitchBook full-year funding figures, which we could not find in a primary source.</li>
+<li>Our research environment could not open source pages directly today. Facts come from search-indexed coverage, cross-checked across several outlets where possible; the Anthropic and OpenAI statements are quoted as reported.</li>
+</ul>
+<p style="margin-top:16px">Previous edition: <a href="../2027-01-01/">Friday 1 January 2027</a> · <a href="../">All editions</a></p>
+</footer>
+</main>
+</body></html>
